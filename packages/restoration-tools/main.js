@@ -13,7 +13,7 @@ function onBuild(options,callback){
       const result=require('child_process').spawnSync(process.execPath,[script,options.dest],{cwd:project,env:Object.assign({},process.env,{ELECTRON_RUN_AS_NODE:'1'}),encoding:'utf8',windowsHide:true,maxBuffer:4*1024*1024});
       if(result.error)throw result.error;if(result.status!==0)throw new Error('Local packaging failed: '+(result.stderr||result.stdout||result.status));
       const report=JSON.parse(fs.readFileSync(require('path').join(project,'restoration/packaged-build.json'),'utf8'));
-      if(report.layout!=='single runtime resource bundle; no preview archive merge')throw new Error('Unexpected legacy packaging output');
+      if(report.packagerVersion!==3||report.layout!=='single runtime resource bundle; no preview archive merge')throw new Error('Unexpected legacy packaging output');
       console.log('[restoration-tools] fresh-process packaging completed: '+options.dest);
     }
     callback();

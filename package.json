@@ -5,6 +5,7 @@
     "build:local": "node tools/build-local.cjs web-desktop",
     "test:editor": "node tools/test-editor-warnings.cjs",
     "test:startup": "node tools/test-local-startup.cjs",
-    "test:build-hook": "node tools/test-build-hook.cjs"
+    "test:build-hook": "node tools/test-build-hook.cjs",
+    "deploy:local": "node tools/deploy-local.cjs"
   }
 }
