@@ -1,0 +1,30 @@
+[
+  {
+    "__type__": "cc.SpriteFrame",
+    "content": {
+      "name": "payline_9",
+      "rect": [
+        107,
+        37,
+        24,
+        34
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "originalSize": [
+        24,
+        34
+      ],
+      "rotated": 1,
+      "capInsets": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "texture": "e4942838-2e47-4223-a7d6-e3ebf7f15dc6"
+    }
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "name": "restoration-tools",
+  "version": "1.1.0",
+  "description": "Restore original serialized assets and local bootstrap",
+  "main": "main.js"
+}

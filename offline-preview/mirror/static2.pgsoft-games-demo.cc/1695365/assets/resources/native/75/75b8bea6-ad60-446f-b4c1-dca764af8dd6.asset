@@ -1,0 +1,68 @@
+[
+  {
+    "__type__": "cc.SpriteAtlas",
+    "_name": "turbo_vfx.plist",
+    "_spriteFrames": {
+      "turbo_lightning_00": {
+        "__uuid__": "4e6f9d8c-51ac-40a3-afe1-5985ce9aa615"
+      },
+      "turbo_lightning_01": {
+        "__uuid__": "1d078a10-775a-4756-b372-ab1c592ecf22"
+      },
+      "turbo_lightning_02": {
+        "__uuid__": "882ad5fd-ee03-4f25-9bc1-045c417ea153"
+      },
+      "turbo_lightning_03": {
+        "__uuid__": "34d414c4-e7ea-4494-8ac5-52ed53461620"
+      },
+      "turbo_lightning_04": {
+        "__uuid__": "2279daaf-4e76-4498-a2ed-579d49d79008"
+      },
+      "turbo_lightning_05": {
+        "__uuid__": "a4b6db67-7d14-4327-bc7b-52ea202cf2bc"
+      },
+      "turbo_lightning_06": {
+        "__uuid__": "a1c4ee50-8d38-4c7a-87c0-f4e4150b2151"
+      },
+      "turbo_lightning_07": {
+        "__uuid__": "46a2a4fc-2311-4516-8faa-dc5ea5b0122b"
+      },
+      "turbo_lightning_08": {
+        "__uuid__": "b0f2f437-3139-4760-82e6-85245e6e146d"
+      },
+      "turbo_lightning_09": {
+        "__uuid__": "5a1899a9-7dab-4e43-b8ef-5f562e041a76"
+      },
+      "turbo_lightning_10": {
+        "__uuid__": "39dbca9b-9c06-496e-923f-b55de0711775"
+      },
+      "turbo_lightning_11": {
+        "__uuid__": "23b28e3b-f0bb-433b-878b-871113e5335c"
+      },
+      "turbo_lightning_12": {
+        "__uuid__": "d98fae91-baad-4618-8113-b1dc0b5d3ac0"
+      },
+      "turbo_lightning_13": {
+        "__uuid__": "3c9e8b50-b0cc-4981-86d9-6c007051e1a4"
+      },
+      "turbo_lightning_14": {
+        "__uuid__": "9732d45f-bdf8-4e79-88f0-e9ee76d00b1c"
+      },
+      "turbo_trans_00": {
+        "__uuid__": "3d9d7ba8-1eed-4a3e-97d2-b5826a7b5335"
+      },
+      "turbo_trans_01": {
+        "__uuid__": "594f79ff-e82d-4c4b-8d2d-143add89c0f4"
+      },
+      "turbo_trans_02": {
+        "__uuid__": "b169269a-53b0-4380-9640-2436ccf93cbc"
+      },
+      "turbo_trans_03": {
+        "__uuid__": "c6662866-d39a-46ef-8bb9-cb75e9705462"
+      },
+      "turbo_trans_04": {
+        "__uuid__": "c4e4c24c-18dd-498c-878f-64515532bf2d"
+      }
+    }
+  }
+]

@@ -1,0 +1,314 @@
+{
+  "rulesLoaded": true,
+  "ruleTitle": true,
+  "controls": {
+    "start": 20,
+    "stage": "done",
+    "events": [
+      {
+        "name": "auto-start-and-advance",
+        "count": 8,
+        "spins": 22
+      },
+      {
+        "name": "auto-stop",
+        "count": -1
+      },
+      {
+        "name": "turbo-on-spin",
+        "turbo": true
+      }
+    ],
+    "errors": [
+      "TypeError: Cannot read properties of undefined (reading 'forEach')\n    at U_2.updateBetHistoryItemsModel (blob:http://127.0.0.1:7457/a3d0252a-5690-439d-a0e2-c48f0c3f7731:1:475243)\n    at X$M (blob:http://127.0.0.1:7457/a3d0252a-5690-439d-a0e2-c48f0c3f7731:1:485206)\n    at U3B.<computed> (blob:http://127.0.0.1:7457/a3d0252a-5690-439d-a0e2-c48f0c3f7731:1:479609)\n    at blob:http://127.0.0.1:7457/a3d0252a-5690-439d-a0e2-c48f0c3f7731:1:594580\n    at blob:http://127.0.0.1:7457/a3d0252a-5690-439d-a0e2-c48f0c3f7731:1:697553\n    at blob:http://127.0.0.1:7457/a3d0252a-5690-439d-a0e2-c48f0c3f7731:1:457617\n    at U$Q.<computed>.<computed> (blob:http://127.0.0.1:7457/bb969fb8-82b2-4025-937b-84814585cefa:1:554224)"
+    ],
+    "idle": 18,
+    "before": 22
+  },
+  "matrix": {
+    "started": "2026-12-15T04:09:23.565Z",
+    "creatorCompiled": true,
+    "cases": [
+      {
+        "name": "lose",
+        "queue": [
+          "lose"
+        ],
+        "count": 1,
+        "idleCalls": 0,
+        "start": 0,
+        "errors": 0,
+        "time": 1797307764136,
+        "result": "passed",
+        "responses": [
+          {
+            "scenario": "lose",
+            "index": 1,
+            "cost": 4,
+            "win": 0,
+            "balance": 99996,
+            "st": 1,
+            "nst": 1
+          }
+        ],
+        "elapsedMs": 10835,
+        "finalState": "Normal Game State"
+      },
+      {
+        "name": "win",
+        "queue": [
+          "win"
+        ],
+        "count": 1,
+        "idleCalls": 1,
+        "start": 1,
+        "errors": 0,
+        "time": 1797307775976,
+        "result": "passed",
+        "responses": [
+          {
+            "scenario": "win",
+            "index": 2,
+            "cost": 4,
+            "win": 20,
+            "balance": 100012,
+            "st": 1,
+            "nst": 1
+          }
+        ],
+        "elapsedMs": 13064,
+        "finalState": "Normal Game State"
+      },
+      {
+        "name": "multiplier",
+        "queue": [
+          "multiplier"
+        ],
+        "count": 1,
+        "idleCalls": 2,
+        "start": 2,
+        "errors": 0,
+        "time": 1797307790046,
+        "result": "passed",
+        "responses": [
+          {
+            "scenario": "multiplier",
+            "index": 3,
+            "cost": 4,
+            "win": 20,
+            "balance": 100028,
+            "st": 1,
+            "nst": 1
+          }
+        ],
+        "elapsedMs": 20099,
+        "finalState": "Normal Game State"
+      },
+      {
+        "name": "sure-win",
+        "queue": [
+          "sure-win"
+        ],
+        "count": 1,
+        "idleCalls": 3,
+        "start": 3,
+        "errors": 0,
+        "time": 1797307811145,
+        "result": "passed",
+        "responses": [
+          {
+            "scenario": "sure-win",
+            "index": 4,
+            "cost": 20,
+            "win": 20,
+            "balance": 100028,
+            "st": 1,
+            "nst": 1
+          }
+        ],
+        "elapsedMs": 13065,
+        "finalState": "Normal Game State"
+      },
+      {
+        "name": "free-cycle",
+        "queue": [
+          "free-entry",
+          "free-step",
+          "free-step",
+          "free-exit"
+        ],
+        "count": 4,
+        "idleCalls": 4,
+        "start": 4,
+        "errors": 0,
+        "time": 1797307825218,
+        "result": "passed",
+        "responses": [
+          {
+            "scenario": "free-entry",
+            "index": 5,
+            "cost": 4,
+            "win": 20,
+            "balance": 100044,
+            "st": 1,
+            "nst": 2
+          },
+          {
+            "scenario": "free-step",
+            "index": 6,
+            "cost": 0,
+            "win": 0,
+            "balance": 100044,
+            "st": 2,
+            "nst": 2
+          },
+          {
+            "scenario": "free-step",
+            "index": 7,
+            "cost": 0,
+            "win": 0,
+            "balance": 100044,
+            "st": 2,
+            "nst": 2
+          },
+          {
+            "scenario": "free-exit",
+            "index": 8,
+            "cost": 0,
+            "win": 20,
+            "balance": 100064,
+            "st": 2,
+            "nst": 1
+          }
+        ],
+        "elapsedMs": 69584,
+        "finalState": "Normal Game State"
+      },
+      {
+        "name": "tease",
+        "queue": [
+          "tease"
+        ],
+        "count": 1,
+        "idleCalls": 5,
+        "start": 8,
+        "errors": 0,
+        "time": 1797307895808,
+        "result": "passed",
+        "responses": [
+          {
+            "scenario": "tease",
+            "index": 9,
+            "cost": 4,
+            "win": 0,
+            "balance": 100060,
+            "st": 1,
+            "nst": 1
+          }
+        ],
+        "elapsedMs": 13046,
+        "finalState": "Normal Game State"
+      },
+      {
+        "name": "big-win",
+        "queue": [
+          "big-win"
+        ],
+        "count": 1,
+        "idleCalls": 6,
+        "start": 9,
+        "errors": 0,
+        "time": 1797307908861,
+        "result": "passed",
+        "responses": [
+          {
+            "scenario": "big-win",
+            "index": 10,
+            "cost": 4,
+            "win": 400,
+            "balance": 100456,
+            "st": 1,
+            "nst": 1
+          }
+        ],
+        "elapsedMs": 34764,
+        "finalState": "Normal Game State"
+      }
+    ],
+    "calls": {
+      "NormalGameState.getSpinState": 20,
+      "GRequestApiState.run": 23,
+      "GRequestApiState.onRun": 23,
+      "BaseUIHelper.preSpinningCleanup": 23,
+      "BaseUIHelper.extraPreSpinningCleanup": 23,
+      "GRequestApiState.spin": 23,
+      "GRequestApiState.startSlotController": 23,
+      "GRequestApiState.callApi": 23,
+      "GRequestApiState.Ee": 23,
+      "GRequestApiState.onDestroy": 23,
+      "NormalGameState.getResultState": 20,
+      "GResultState.resultDidStartRender": 23,
+      "GResultState.setSlotData": 23,
+      "GResultState.renderFeature": 23,
+      "BaseUIHelper.renderFeatureAfterResult": 20,
+      "GResultState.onDestroy": 23,
+      "NormalGameState.getPrizeState": 20,
+      "GPrizeState.renderPrize": 23,
+      "GPrizeState.renderFeatureBeforePrize": 23,
+      "BaseUIHelper.renderFeatureBeforePrize": 20,
+      "GPrizeState.renderLines": 23,
+      "GPrizeState.updateGameState": 23,
+      "GPrizeState.playPrize": 23,
+      "GPrizeState.renderFeatureAfterPrize": 23,
+      "BaseUIHelper.renderFeatureAfterPrize": 20,
+      "GPrizeState.onDestroy": 23,
+      "NormalGameState.completePrizeState": 20,
+      "NormalGameState.evaluateUIState": 80,
+      "NormalGameState.getIdleState": 20,
+      "BaseUIHelper.onStateFullyIdle": 11,
+      "GPrizeState.playAllLines": 10,
+      "BaseUIHelper.playAllLines": 10,
+      "BaseUIHelper.Xt": 10,
+      "BaseUIHelper.$t": 10,
+      "BaseUIHelper.getWinThreshold": 10,
+      "GPrizeState.runMediumPrizeState": 9,
+      "BaseUIHelper.playMediumWin": 9,
+      "BaseUIHelper.checkIfGotMultiplier": 10,
+      "BaseUIHelper.updateBalance": 10,
+      "BaseUIHelper.getMultiplierItem": 1,
+      "NormalGameState.onExit": 1,
+      "NormalGameState.onDestroy": 1,
+      "BaseUIHelper.destroy": 2,
+      "FreeSpinGameState.onReady": 1,
+      "FreeSpinGameState.onRun": 1,
+      "FreeSpinGameState.evaluateUIState": 12,
+      "FreeSpinGameState.getSpinState": 3,
+      "FreeSpinGameState.completeSpinState": 3,
+      "FreeSpinGameState.getResultState": 3,
+      "FreeSpinGameState.getPrizeState": 3,
+      "FreeSpinGameState.completePrizeState": 3,
+      "FreeSpinGameState.completeTransitionPrizeState": 3,
+      "FreeSpinGameState.onExit": 1,
+      "FreeSpinGameState.onDestroy": 1,
+      "NormalGameState.onReady": 1,
+      "Transitions.run": 1,
+      "Transitions.sM": 1,
+      "Transitions.$C": 1,
+      "Transitions.tM": 1,
+      "Transitions.iM": 1,
+      "Transitions.eM": 1,
+      "Transitions.nM": 1,
+      "Transitions.oM": 1,
+      "Transitions.destroy": 1,
+      "NormalGameState.onRun": 1,
+      "BaseUIHelper.renderTeaseBeforeResult": 1,
+      "GPrizeState.runBigPrizeState": 1,
+      "BaseUIHelper.playBigWin": 1
+    },
+    "done": true,
+    "finished": "2026-12-15T04:12:23.630Z",
+    "errors": [
+      "TypeError: Cannot read properties of undefined (reading 'forEach')\n    at U_2.updateBetHistoryItemsModel (blob:http://127.0.0.1:7457/a3d0252a-5690-439d-a0e2-c48f0c3f7731:1:475243)\n    at X$M (blob:http://127.0.0.1:7457/a3d0252a-5690-439d-a0e2-c48f0c3f7731:1:485206)\n    at U3B.<computed> (blob:http://127.0.0.1:7457/a3d0252a-5690-439d-a0e2-c48f0c3f7731:1:479609)\n    at blob:http://127.0.0.1:7457/a3d0252a-5690-439d-a0e2-c48f0c3f7731:1:594580\n    at blob:http://127.0.0.1:7457/a3d0252a-5690-439d-a0e2-c48f0c3f7731:1:697553\n    at blob:http://127.0.0.1:7457/a3d0252a-5690-439d-a0e2-c48f0c3f7731:1:457617\n    at U$Q.<computed>.<computed> (blob:http://127.0.0.1:7457/bb969fb8-82b2-4025-937b-84814585cefa:1:554224)"
+    ]
+  }
+}

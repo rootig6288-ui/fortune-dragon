@@ -1,0 +1,253 @@
+{
+  "checked": 2846,
+  "mismatch": [
+    {
+      "logical": "resources/_unmapped/29158224-f8dd-4661-a796-1ffab537140e",
+      "type": "cc.SpriteFrame",
+      "file": "assets/resources/original/resources/_unmapped/29158224-f8dd-4661-a796-1ffab537140e.asset",
+      "expected": "29158224-f8dd-4661-a796-1ffab537140e",
+      "actual": "11b41bf0-34e3-4b29-ab16-80f4bb276fd3",
+      "bundle": "resources"
+    },
+    {
+      "logical": "resources/_unmapped/e9ec654c-97a2-4787-9325-e6a10375219a",
+      "type": "cc.SpriteFrame",
+      "file": "assets/resources/original/resources/_unmapped/e9ec654c-97a2-4787-9325-e6a10375219a.asset",
+      "expected": "e9ec654c-97a2-4787-9325-e6a10375219a",
+      "actual": "06792d9c-a426-4d06-9ad3-fddc8af13b61",
+      "bundle": "resources"
+    },
+    {
+      "logical": "resources/_unmapped/f0048c10-f03e-4c97-b9d3-3506e1d58952",
+      "type": "cc.SpriteFrame",
+      "file": "assets/resources/original/resources/_unmapped/f0048c10-f03e-4c97-b9d3-3506e1d58952.asset",
+      "expected": "f0048c10-f03e-4c97-b9d3-3506e1d58952",
+      "actual": "a9f93a29-271b-4fa2-aa5d-46544e310ff3",
+      "bundle": "resources"
+    },
+    {
+      "logical": "resources/_unmapped/472df5d3-35e7-4184-9e6c-7f41bee65ee3",
+      "type": "cc.SpriteFrame",
+      "file": "assets/resources/original/resources/_unmapped/472df5d3-35e7-4184-9e6c-7f41bee65ee3.asset",
+      "expected": "472df5d3-35e7-4184-9e6c-7f41bee65ee3",
+      "actual": "dd71cff0-680f-40aa-9738-e752097e9659",
+      "bundle": "resources"
+    },
+    {
+      "logical": "resources/_unmapped/b2687ac4-099e-403c-a192-ff477686f4f5",
+      "type": "cc.ParticleAsset",
+      "file": "assets/resources/original/resources/_unmapped/b2687ac4-099e-403c-a192-ff477686f4f5.asset",
+      "expected": "b2687ac4-099e-403c-a192-ff477686f4f5",
+      "actual": "e5134a79-1d54-4e59-a158-37e11b7ab8ed",
+      "bundle": "resources"
+    },
+    {
+      "logical": "resources/_unmapped/71561142-4c83-4933-afca-cb7a17f67053",
+      "type": "cc.Texture2D",
+      "file": "assets/resources/original/textures/71561142-4c83-4933-afca-cb7a17f67053.png",
+      "expected": "71561142-4c83-4933-afca-cb7a17f67053",
+      "actual": "5757e9d8-36be-4f25-91a1-d7f7593be355",
+      "bundle": "resources"
+    },
+    {
+      "logical": "resources/_unmapped/b43ff3c2-02bb-4874-81f7-f2dea6970f18",
+      "type": "cc.Texture2D",
+      "file": "assets/resources/original/textures/b43ff3c2-02bb-4874-81f7-f2dea6970f18.png",
+      "expected": "b43ff3c2-02bb-4874-81f7-f2dea6970f18",
+      "actual": "6cb1db18-953b-4802-abcb-ad31ef0b6b35",
+      "bundle": "resources"
+    },
+    {
+      "logical": "resources/_unmapped/d0a82d39-bede-46c4-b698-c81ff0dedfff",
+      "type": "cc.Texture2D",
+      "file": "assets/resources/original/textures/d0a82d39-bede-46c4-b698-c81ff0dedfff.png",
+      "expected": "d0a82d39-bede-46c4-b698-c81ff0dedfff",
+      "actual": "1e14c4b3-fec7-42ca-91a0-e176744343b1",
+      "bundle": "resources"
+    },
+    {
+      "logical": "resources/_unmapped/e851e89b-faa2-4484-bea6-5c01dd9f06e2",
+      "type": "cc.Texture2D",
+      "file": "assets/resources/original/textures/e851e89b-faa2-4484-bea6-5c01dd9f06e2.png",
+      "expected": "e851e89b-faa2-4484-bea6-5c01dd9f06e2",
+      "actual": "044d1672-f83b-4a9f-ae71-b18515192cc7",
+      "bundle": "resources"
+    },
+    {
+      "logical": "resources/_unmapped/a23235d1-15db-4b95-8439-a2e005bfff91",
+      "type": "cc.SpriteFrame",
+      "file": "assets/resources/original/resources/_unmapped/a23235d1-15db-4b95-8439-a2e005bfff91.asset",
+      "expected": "a23235d1-15db-4b95-8439-a2e005bfff91",
+      "actual": "a060b7b7-803f-472a-b9b1-56ddf43dc539",
+      "bundle": "resources"
+    },
+    {
+      "logical": "internal/_unmapped/0275e94c-56a7-410f-bd1a-fc7483f7d14a",
+      "type": "cc.Texture2D",
+      "file": "assets/resources/original/textures/0275e94c-56a7-410f-bd1a-fc7483f7d14a.png",
+      "expected": "0275e94c-56a7-410f-bd1a-fc7483f7d14a",
+      "actual": "ca116c78-14b7-4711-9447-8c1a2301fb19",
+      "bundle": "internal"
+    },
+    {
+      "logical": "effects/builtin-2d-spine",
+      "type": "cc.EffectAsset",
+      "file": "assets/resources/original/effects/builtin-2d-spine.asset",
+      "expected": "0e93aeaa-0b53-4e40-b8e0-6268b4e07bd7",
+      "actual": "053715df-dcc1-4982-bad2-e44bb778ac03",
+      "bundle": "internal"
+    },
+    {
+      "logical": "effects/builtin-2d-gray-sprite",
+      "type": "cc.EffectAsset",
+      "file": "assets/resources/original/effects/builtin-2d-gray-sprite.asset",
+      "expected": "144c3297-af63-49e8-b8ef-1cfa29b3be28",
+      "actual": "2f0f860e-7c8f-40c6-b80b-73a58d363cf8",
+      "bundle": "internal"
+    },
+    {
+      "logical": "effects/builtin-2d-sprite",
+      "type": "cc.EffectAsset",
+      "file": "assets/resources/original/effects/builtin-2d-sprite.asset",
+      "expected": "2874f8dd-416c-4440-81b7-555975426e93",
+      "actual": "c432d0fa-4f91-4603-96d5-e485d0cca3e4",
+      "bundle": "internal"
+    },
+    {
+      "logical": "materials/builtin-unlit",
+      "type": "cc.Material",
+      "file": "assets/resources/original/materials/builtin-unlit.asset",
+      "expected": "2a296057-247c-4a1c-bbeb-0548b6c98650",
+      "actual": "7639f9a9-9056-4c68-a407-5afdfeae1223",
+      "bundle": "internal"
+    },
+    {
+      "logical": "effects/builtin-3d-trail",
+      "type": "cc.EffectAsset",
+      "file": "assets/resources/original/effects/builtin-3d-trail.asset",
+      "expected": "2a7c0036-e0b3-4fe1-8998-89a54b8a2bec",
+      "actual": "f531e8e5-e714-432c-b8fc-afa4495c186b",
+      "bundle": "internal"
+    },
+    {
+      "logical": "effects/builtin-2d-graphics",
+      "type": "cc.EffectAsset",
+      "file": "assets/resources/original/effects/builtin-2d-graphics.asset",
+      "expected": "30682f87-9f0d-4f17-8a44-72863791461b",
+      "actual": "35c64b47-6cc1-4f37-8d86-5a186f788ad0",
+      "bundle": "internal"
+    },
+    {
+      "logical": "materials/builtin-2d-gray-sprite",
+      "type": "cc.Material",
+      "file": "assets/resources/original/materials/builtin-2d-gray-sprite.asset",
+      "expected": "3a7bb79f-32fd-422e-ada2-96f518fed422",
+      "actual": "18fc2422-4c31-4714-8b38-41a9dcbc2761",
+      "bundle": "internal"
+    },
+    {
+      "logical": "materials/builtin-3d-particle",
+      "type": "cc.Material",
+      "file": "assets/resources/original/materials/builtin-3d-particle.asset",
+      "expected": "432fa09c-cf03-4cff-a186-982604408a07",
+      "actual": "223312e2-d183-4cab-aa24-dd16a05a7655",
+      "bundle": "internal"
+    },
+    {
+      "logical": "materials/builtin-3d-trail",
+      "type": "cc.Material",
+      "file": "assets/resources/original/materials/builtin-3d-trail.asset",
+      "expected": "466d4f9b-e5f4-4ea8-85d5-3c6e9a65658a",
+      "actual": "17bd99fb-7b0e-4a42-8e1c-9bc4661da7e2",
+      "bundle": "internal"
+    },
+    {
+      "logical": "internal/_unmapped/600301aa-3357-4a10-b086-84f011fa32ba",
+      "type": "cc.Texture2D",
+      "file": "assets/resources/original/textures/600301aa-3357-4a10-b086-84f011fa32ba.png",
+      "expected": "600301aa-3357-4a10-b086-84f011fa32ba",
+      "actual": "26d76c18-1ccf-448d-82b2-ced572f7083f",
+      "bundle": "internal"
+    },
+    {
+      "logical": "effects/builtin-unlit",
+      "type": "cc.EffectAsset",
+      "file": "assets/resources/original/effects/builtin-unlit.asset",
+      "expected": "6d91e591-4ce0-465c-809f-610ec95019c6",
+      "actual": "8d96338e-f92f-43d6-a33a-895dfea90263",
+      "bundle": "internal"
+    },
+    {
+      "logical": "materials/builtin-2d-base",
+      "type": "cc.Material",
+      "file": "assets/resources/original/materials/builtin-2d-base.asset",
+      "expected": "6f801092-0c37-4f30-89ef-c8d960825b36",
+      "actual": "8a858cb6-1c92-4ab0-987d-ef4326f434f5",
+      "bundle": "internal"
+    },
+    {
+      "logical": "materials/builtin-2d-spine",
+      "type": "cc.Material",
+      "file": "assets/resources/original/materials/builtin-2d-spine.asset",
+      "expected": "7afd064b-113f-480e-b793-8817d19f63c3",
+      "actual": "e1725f17-35de-42a5-8b38-aca4dfccd219",
+      "bundle": "internal"
+    },
+    {
+      "logical": "effects/builtin-3d-particle",
+      "type": "cc.EffectAsset",
+      "file": "assets/resources/original/effects/builtin-3d-particle.asset",
+      "expected": "829a282c-b049-4019-bd38-5ace8d8a6417",
+      "actual": "ff6b92e7-6128-4c9b-9595-371d05b80a17",
+      "bundle": "internal"
+    },
+    {
+      "logical": "materials/builtin-2d-graphics",
+      "type": "cc.Material",
+      "file": "assets/resources/original/materials/builtin-2d-graphics.asset",
+      "expected": "a153945d-2511-4c14-be7b-05d242f47d57",
+      "actual": "77db029a-f87f-451d-956e-68929f65d52c",
+      "bundle": "internal"
+    },
+    {
+      "logical": "effects/builtin-clear-stencil",
+      "type": "cc.EffectAsset",
+      "file": "assets/resources/original/effects/builtin-clear-stencil.asset",
+      "expected": "c0040c95-c57f-49cd-9cbc-12316b73d0d4",
+      "actual": "eb8be83a-b15e-4c53-80d7-2fe7b49d6da7",
+      "bundle": "internal"
+    },
+    {
+      "logical": "materials/builtin-clear-stencil",
+      "type": "cc.Material",
+      "file": "assets/resources/original/materials/builtin-clear-stencil.asset",
+      "expected": "cf7e0bb8-a81c-44a9-ad79-d28d43991032",
+      "actual": "1692834c-a896-4d02-aaff-0fbc4fc4bb75",
+      "bundle": "internal"
+    },
+    {
+      "logical": "materials/builtin-2d-label",
+      "type": "cc.Material",
+      "file": "assets/resources/original/materials/builtin-2d-label.asset",
+      "expected": "e02d87d4-e599-4d16-8001-e14891ac6506",
+      "actual": "f71f818c-b0ba-4963-8c5a-3c17db03c1f9",
+      "bundle": "internal"
+    },
+    {
+      "logical": "materials/builtin-2d-sprite",
+      "type": "cc.Material",
+      "file": "assets/resources/original/materials/builtin-2d-sprite.asset",
+      "expected": "eca5d2f2-8ef6-41c2-bbe6-f9c79d09c432",
+      "actual": "2681aa74-5d51-4354-bea7-03ac91f72f42",
+      "bundle": "internal"
+    },
+    {
+      "logical": "effects/builtin-2d-label",
+      "type": "cc.EffectAsset",
+      "file": "assets/resources/original/effects/builtin-2d-label.asset",
+      "expected": "f18742d7-56d2-4eb5-ae49-2d9d710b37c8",
+      "actual": "635e317f-6a36-4c10-bbee-54530a7a8d68",
+      "bundle": "internal"
+    }
+  ]
+}

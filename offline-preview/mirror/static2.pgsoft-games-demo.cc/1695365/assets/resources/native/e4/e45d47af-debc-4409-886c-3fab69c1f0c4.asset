@@ -1,0 +1,39 @@
+[
+  {
+    "__type__": "cc.Material",
+    "_name": "builtin-3d-particle",
+    "_techniqueData": {
+      "0": {
+        "defines": {
+          "CC_USE_BILLBOARD": true,
+          "CC_USE_STRETCHED_BILLBOARD": false,
+          "CC_USE_HORIZONTAL_BILLBOARD": false,
+          "CC_USE_VERTICAL_BILLBOARD": false,
+          "CC_USE_MESH": false
+        },
+        "props": {
+          "mainTiling_Offset": {
+            "__type__": "cc.Vec4",
+            "x": 1,
+            "y": 1,
+            "z": 0,
+            "w": 0
+          },
+          "tintColor": {
+            "__type__": "cc.Color",
+            "r": 172,
+            "g": 165,
+            "b": 165,
+            "a": 127
+          },
+          "mainTexture": {
+            "__uuid__": "34a78f6c-8427-4925-8301-f453166e2e08"
+          }
+        }
+      }
+    },
+    "_effectAsset": {
+      "__uuid__": "b5a6d236-25e9-432f-89fa-e9826d12298c"
+    }
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "__type__": "cc.SpriteFrame",
+    "content": {
+      "name": "button_minus_grey",
+      "rect": [
+        837,
+        355,
+        58,
+        14
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "originalSize": [
+        144,
+        144
+      ],
+      "rotated": 1,
+      "capInsets": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "texture": "75e507a6-3bc5-4aa1-89ff-8fc31c86ef0c"
+    }
+  }
+]

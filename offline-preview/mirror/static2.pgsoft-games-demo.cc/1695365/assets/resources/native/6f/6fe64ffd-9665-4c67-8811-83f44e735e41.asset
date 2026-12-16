@@ -1,0 +1,29 @@
+[
+  {
+    "__type__": "cc.SpriteFrame",
+    "content": {
+      "name": "mtp_vfx_e_add_00",
+      "rect": [
+        1,
+        1,
+        342,
+        335
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "originalSize": [
+        342,
+        335
+      ],
+      "capInsets": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "texture": "9e6a236b-f5b4-440f-831e-f63224eaf38e"
+    }
+  }
+]

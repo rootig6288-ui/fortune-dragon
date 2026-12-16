@@ -1,0 +1,10 @@
+[
+  {
+    "__type__": "cc.ParticleAsset",
+    "_name": "atom",
+    "_native": ".plist",
+    "spriteFrame": {
+      "__uuid__": "dd9832ce-173f-4205-8d92-ed9fc1284094"
+    }
+  }
+]

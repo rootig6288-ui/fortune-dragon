@@ -1,0 +1,29 @@
+[
+  {
+    "__type__": "cc.SpriteFrame",
+    "content": {
+      "name": "bi_discoball_glow_add",
+      "rect": [
+        0,
+        0,
+        491,
+        494
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "originalSize": [
+        491,
+        494
+      ],
+      "capInsets": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "texture": "4f20921f-0e24-4e08-a9ec-d913596c7394"
+    }
+  }
+]

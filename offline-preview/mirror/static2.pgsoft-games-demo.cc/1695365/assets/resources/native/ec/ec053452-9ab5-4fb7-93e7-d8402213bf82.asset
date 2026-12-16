@@ -1,0 +1,29 @@
+[
+  {
+    "__type__": "cc.SpriteFrame",
+    "content": {
+      "name": "round_bg",
+      "rect": [
+        325,
+        418,
+        96,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "originalSize": [
+        96,
+        96
+      ],
+      "capInsets": [
+        48,
+        48,
+        48,
+        48
+      ],
+      "texture": "75e507a6-3bc5-4aa1-89ff-8fc31c86ef0c"
+    }
+  }
+]

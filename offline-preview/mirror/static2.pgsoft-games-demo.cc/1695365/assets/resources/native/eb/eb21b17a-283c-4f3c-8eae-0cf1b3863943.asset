@@ -1,0 +1,14 @@
+[
+  {
+    "__type__": "cc.SpriteAtlas",
+    "_name": "total_win_text.plist",
+    "_spriteFrames": {
+      "tw": {
+        "__uuid__": "cf90cefc-a09f-4175-bd42-96992a4b3cfa"
+      },
+      "tw_collect": {
+        "__uuid__": "ad2acc10-816d-4e4d-a9a8-456efc70744f"
+      }
+    }
+  }
+]

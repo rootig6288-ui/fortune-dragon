@@ -1,0 +1,113 @@
+{
+  "generated": "2026-12-15T07:46:30.463Z",
+  "scope": "Declared functional reconstruction paths and retained actual runtime evidence; not statement-level 100% coverage",
+  "passed": true,
+  "scriptedRenderedCases": 42,
+  "checks": [
+    {
+      "name": "runtime-final-matrix",
+      "passed": true
+    },
+    {
+      "name": "runtime-extended",
+      "passed": true
+    },
+    {
+      "name": "runtime-symbol-lines",
+      "passed": true
+    },
+    {
+      "name": "Creator assets and source identity",
+      "passed": true
+    },
+    {
+      "name": "Fresh build free-spin resume",
+      "passed": true
+    },
+    {
+      "name": "Editor preview",
+      "passed": true
+    },
+    {
+      "name": "Empty-storage cold start and cache bypass",
+      "passed": true
+    },
+    {
+      "name": "All symbol and line balances",
+      "passed": true
+    },
+    {
+      "name": "History filter and complete pagination",
+      "passed": true
+    },
+    {
+      "name": "Fresh error popup and original Retry",
+      "passed": true
+    },
+    {
+      "name": "Original wallet query",
+      "passed": true
+    },
+    {
+      "name": "Local protocol",
+      "passed": true
+    },
+    {
+      "name": "Comprehensive source-led rendered audit",
+      "passed": true
+    },
+    {
+      "name": "Line display and audio runtime checks",
+      "passed": true
+    },
+    {
+      "name": "Multiplier scroll and payout checks",
+      "passed": true
+    },
+    {
+      "name": "Final compiled raw response and wallet conservation",
+      "passed": true
+    },
+    {
+      "name": "runtime-controls",
+      "passed": true
+    },
+    {
+      "name": "runtime-bet-sound",
+      "passed": true
+    },
+    {
+      "name": "runtime-sure-win-ui",
+      "passed": true
+    },
+    {
+      "name": "runtime-replay",
+      "passed": true
+    },
+    {
+      "name": "runtime-replay-controls",
+      "passed": true
+    },
+    {
+      "name": "runtime-error-retry",
+      "passed": true
+    },
+    {
+      "name": "runtime-zh-sd",
+      "passed": true
+    },
+    {
+      "name": "runtime-ar-hd",
+      "passed": true
+    },
+    {
+      "name": "runtime-prize-skip",
+      "passed": true
+    }
+  ],
+  "sha256": {
+    "localTransport": "1ae150787165bb83d2ae47fd8be2b2494afef0b308ff922427091276ff8f40e7",
+    "creatorCompiledModules": "8f4ff3d8fe537f63d8da287eae18b550efff20282dbbebf12c5e948c50b876f3",
+    "creatorResourceConfig": "abe044059aca26f3a7d010c9b0551f0fae8c0df7b61d8b628ad6e663a0367d71"
+  }
+}

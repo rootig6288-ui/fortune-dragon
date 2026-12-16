@@ -1,0 +1,12 @@
+const fs=require('fs'),path=require('path'),cp=require('child_process'),assert=require('assert');
+const project=path.resolve(__dirname,'..'),platform=process.argv[2]||'web-desktop';assert(['web-desktop','web-mobile'].includes(platform));
+const staging=path.join(project,'.build-validation/project'),creator=process.env.COCOS_CREATOR_PATH||'C:/ProgramData/cocos/editors/Creator/2.4.14/CocosCreator.exe';
+function clear(p,base){const relative=path.relative(base,path.resolve(p));if(!relative||relative.startsWith('..')||path.isAbsolute(relative))throw Error('Unsafe generated path: '+p);fs.rmSync(p,{recursive:true,force:true});}
+function sync(name){const from=path.join(project,name),to=path.join(staging,name);clear(to,staging);fs.cpSync(from,to,{recursive:true});}
+fs.mkdirSync(staging,{recursive:true});for(const name of ['assets','settings','packages','tools','source','offline-preview','project.json'])sync(name);
+fs.mkdirSync(path.join(staging,'restoration'),{recursive:true});fs.copyFileSync(path.join(project,'restoration/asset-map.json'),path.join(staging,'restoration/asset-map.json'));
+fs.copyFileSync(path.join(project,'restoration/script-map.json'),path.join(staging,'restoration/script-map.json'));
+const log=fs.createWriteStream(path.join(project,'restoration/creator-full-rebuild.log'));
+const child=cp.spawn(creator,['--path',staging,'--build','platform='+platform+';debug=false;md5Cache=true;startScene=ba84f7b9-310d-4c04-84f9-63c462109450','--force'],{windowsHide:true,stdio:['ignore','pipe','pipe']});
+for(const stream of [child.stdout,child.stderr])stream.on('data',chunk=>{log.write(chunk);if(/Built to|fresh-process|Build Failed/.test(chunk.toString()))process.stdout.write(chunk);});
+child.on('error',e=>{console.error(e);process.exitCode=1;});child.on('exit',code=>{log.end();if(code!==0){console.error('Creator exited '+code);process.exitCode=1;return;}const report=JSON.parse(fs.readFileSync(path.join(staging,'restoration/packaged-build.json')));assert.equal(report.packagerVersion,2);const from=path.join(staging,'build',platform),to=path.join(project,'build',platform);clear(to,path.join(project,'build'));fs.cpSync(from,to,{recursive:true});fs.writeFileSync(path.join(project,'restoration/latest-full-build.json'),JSON.stringify({completed:true,engine:'Cocos Creator 2.4.14',source:project,isolatedProject:staging,output:to,exitCode:code,packaging:report},null,2));console.log('Fresh compiled build copied to '+to);});

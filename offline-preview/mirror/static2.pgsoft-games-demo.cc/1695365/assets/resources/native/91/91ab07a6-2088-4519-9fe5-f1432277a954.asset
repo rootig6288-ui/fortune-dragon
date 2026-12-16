@@ -1,0 +1,30 @@
+[
+  {
+    "__type__": "cc.SpriteFrame",
+    "content": {
+      "name": "mtp_vfx_b_add_06",
+      "rect": [
+        745,
+        360,
+        323,
+        271
+      ],
+      "offset": [
+        11,
+        -18
+      ],
+      "originalSize": [
+        441,
+        431
+      ],
+      "rotated": 1,
+      "capInsets": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "texture": "71a9a0e7-10a5-42f0-85c2-3cdf02bd8300"
+    }
+  }
+]

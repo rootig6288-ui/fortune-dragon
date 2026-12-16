@@ -1,0 +1,38 @@
+[
+  {
+    "__type__": "cc.SpriteAtlas",
+    "_name": "payline_win_num.plist",
+    "_spriteFrames": {
+      "payline_win_0": {
+        "__uuid__": "6244a9fd-abf7-4ed9-a242-278c75ffa9bc"
+      },
+      "payline_win_1": {
+        "__uuid__": "0e9a7d95-ec0e-442a-bc72-42a7df57a1a1"
+      },
+      "payline_win_2": {
+        "__uuid__": "4a7bc5b2-e3d7-444a-9b03-933459f27243"
+      },
+      "payline_win_3": {
+        "__uuid__": "005ff521-2f51-40c4-8367-c8f584a1087f"
+      },
+      "payline_win_4": {
+        "__uuid__": "618924b1-2339-4635-af9b-8ffb8047a5ac"
+      },
+      "payline_win_5": {
+        "__uuid__": "3865f3f0-4e6d-4829-9dac-ba5bc338585e"
+      },
+      "payline_win_6": {
+        "__uuid__": "b464a688-cb8d-44fb-a5a4-cae76fb43ecf"
+      },
+      "payline_win_7": {
+        "__uuid__": "2f9a3208-f672-4837-b05e-062afdca1395"
+      },
+      "payline_win_8": {
+        "__uuid__": "f4bb1207-05a9-4a6f-8b71-038dbe35a15e"
+      },
+      "payline_win_9": {
+        "__uuid__": "733e37d6-b23c-4b60-b5d1-7974f3f5a017"
+      }
+    }
+  }
+]

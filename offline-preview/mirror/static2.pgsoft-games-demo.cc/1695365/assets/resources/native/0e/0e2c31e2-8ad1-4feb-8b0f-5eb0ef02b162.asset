@@ -1,0 +1,29 @@
+[
+  {
+    "__type__": "cc.SpriteFrame",
+    "content": {
+      "name": "bns_mtp_mask",
+      "rect": [
+        458,
+        1,
+        51,
+        89
+      ],
+      "offset": [
+        -1,
+        0
+      ],
+      "originalSize": [
+        53,
+        89
+      ],
+      "capInsets": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "texture": "5ba84404-6038-4bcc-8349-2c1142edb3cd"
+    }
+  }
+]

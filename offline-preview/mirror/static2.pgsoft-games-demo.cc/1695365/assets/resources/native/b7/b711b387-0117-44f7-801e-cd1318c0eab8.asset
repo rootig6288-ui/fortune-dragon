@@ -1,0 +1,14 @@
+[
+  {
+    "__type__": "cc.Material",
+    "_name": "builtin-2d-graphics",
+    "_techniqueData": {
+      "0": {
+        "defines": {}
+      }
+    },
+    "_effectAsset": {
+      "__uuid__": "e77970c3-64e3-45af-88e1-85672df50c42"
+    }
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "__type__": "cc.SpriteFrame",
+    "content": {
+      "name": "pink_1",
+      "rect": [
+        98,
+        1,
+        61,
+        136
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "originalSize": [
+        61,
+        136
+      ],
+      "capInsets": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "texture": "663e62dc-9d35-4f49-8f40-5b0fc5fdf853"
+    }
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "previous": {
+    "desktopBytes": 288555010,
+    "mobileBytes": 266327028
+  },
+  "results": [
+    {
+      "dir": "build/web-desktop",
+      "bytes": 99535653,
+      "MiB": 94.92,
+      "files": 3956,
+      "repackIdentical": true
+    },
+    {
+      "dir": "build/web-mobile",
+      "bytes": 118875640,
+      "MiB": 113.37,
+      "files": 3956,
+      "repackIdentical": true
+    }
+  ],
+  "scope": "Runtime-only mirror bundles, unchanged preview archive, indexed or debug resource types, stable repeat packaging"
+}

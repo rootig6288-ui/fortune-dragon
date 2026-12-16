@@ -1,0 +1,29 @@
+[
+  {
+    "__type__": "cc.SpriteFrame",
+    "content": {
+      "name": "ui_footer",
+      "rect": [
+        1,
+        1,
+        777,
+        403
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "originalSize": [
+        777,
+        403
+      ],
+      "capInsets": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "texture": "06e65df3-d118-4100-a567-01e7ebe31778"
+    }
+  }
+]

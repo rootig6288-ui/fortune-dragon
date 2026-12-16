@@ -1,0 +1,38 @@
+{
+  "passed": true,
+  "generated": "2026-12-15T07:46:29.071Z",
+  "checks": [
+    {
+      "name": "All declared cases complete in original Idle",
+      "passed": true
+    },
+    {
+      "name": "single-two",
+      "passed": true
+    },
+    {
+      "name": "single-five",
+      "passed": true
+    },
+    {
+      "name": "single-ten-turbo",
+      "passed": true
+    },
+    {
+      "name": "Blank multiplier and no-win skip flying",
+      "passed": true
+    },
+    {
+      "name": "Free two/three trains add to seven/seventeen",
+      "passed": true
+    },
+    {
+      "name": "Generated local data uses pre-multiply line winnings",
+      "passed": true
+    },
+    {
+      "name": "Manual fast stop retains the multiplier result",
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+[
+  {
+    "__type__": "cc.SpriteFrame",
+    "content": {
+      "name": "info_4",
+      "rect": [
+        1136,
+        1,
+        618,
+        55
+      ],
+      "offset": [
+        1,
+        1
+      ],
+      "originalSize": [
+        622,
+        81
+      ],
+      "capInsets": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "texture": "020c2be9-fbf6-47a2-bc4c-9afee74317ca"
+    }
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "__type__": "cc.SpriteFrame",
+    "content": {
+      "name": "sound_off_grey",
+      "rect": [
+        881,
+        507,
+        44,
+        44
+      ],
+      "offset": [
+        -47,
+        -49
+      ],
+      "originalSize": [
+        192,
+        192
+      ],
+      "capInsets": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "texture": "75e507a6-3bc5-4aa1-89ff-8fc31c86ef0c"
+    }
+  }
+]

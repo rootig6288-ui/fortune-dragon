@@ -1,0 +1,29 @@
+[
+  {
+    "__type__": "cc.SpriteFrame",
+    "content": {
+      "name": "bw_ray_01_add",
+      "rect": [
+        1,
+        802,
+        563,
+        255
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "originalSize": [
+        563,
+        255
+      ],
+      "capInsets": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "texture": "b4c95609-c2e7-415f-b273-db76ee0d66ed"
+    }
+  }
+]

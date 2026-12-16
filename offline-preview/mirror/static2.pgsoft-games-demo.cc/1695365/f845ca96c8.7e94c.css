@@ -1,0 +1,1 @@
+.payline{display:inline-block;overflow:hidden;background-repeat:no-repeat;background-image:url(payline.png)}.pl1{background-position:-1px -1px}.pl1,.pl2{width:30px;height:27px}.pl2{background-position:-33px -1px}.pl3{background-position:-65px -1px}.pl3,.pl4{width:30px;height:27px}.pl4{background-position:-97px -1px}.pl5{width:30px;height:27px;background-position:-129px -1px}

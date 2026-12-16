@@ -1,0 +1,29 @@
+[
+  {
+    "__type__": "cc.SpriteFrame",
+    "content": {
+      "name": "yellow_2",
+      "rect": [
+        60,
+        1,
+        55,
+        71
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "originalSize": [
+        55,
+        71
+      ],
+      "capInsets": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "texture": "dba7cdd9-34ca-4542-8070-a606a42dfd8e"
+    }
+  }
+]

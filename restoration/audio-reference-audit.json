@@ -1,0 +1,360 @@
+{
+  "references": [
+    {
+      "module": "AudioManager.js",
+      "key": "hasOwnProperty",
+      "line": 71
+    },
+    {
+      "module": "AudioManager.js",
+      "key": "hasOwnProperty",
+      "line": 84
+    },
+    {
+      "module": "AudioManager.js",
+      "key": "hasOwnProperty",
+      "line": 216
+    },
+    {
+      "module": "AudioManager.js",
+      "key": "hasOwnProperty",
+      "line": 233
+    },
+    {
+      "module": "BaseUIHelper.js",
+      "key": "luckFly",
+      "line": 205
+    },
+    {
+      "module": "BaseUIHelper.js",
+      "key": "infobarAfterBigwin",
+      "line": 416
+    },
+    {
+      "module": "BaseUIHelper.js",
+      "key": "voxAfterBigwin",
+      "line": 416
+    },
+    {
+      "module": "BaseUIHelper.js",
+      "key": "winHighlightBigwin",
+      "line": 586
+    },
+    {
+      "module": "BaseUIHelper.js",
+      "key": "prizeInfobarTotalwinMedwinOnly",
+      "line": 587
+    },
+    {
+      "module": "BaseUIHelper.js",
+      "key": "winHighlight3",
+      "line": 589
+    },
+    {
+      "module": "BaseUIHelper.js",
+      "key": "winHighlight2",
+      "line": 597
+    },
+    {
+      "module": "BaseUIHelper.js",
+      "key": "winHighlight1",
+      "line": 608
+    },
+    {
+      "module": "BaseUIHelper.js",
+      "key": "bgmFsIntro",
+      "line": 637
+    },
+    {
+      "module": "BGMHandler.js",
+      "key": "bgmFsIntro",
+      "line": 169
+    },
+    {
+      "module": "BookView.js",
+      "key": "hasOwnProperty",
+      "line": 483
+    },
+    {
+      "module": "DragonAvatarController.js",
+      "key": "dragonFly",
+      "line": 138
+    },
+    {
+      "module": "FreeSpinUIHelper.js",
+      "key": "fsSpin",
+      "line": 24
+    },
+    {
+      "module": "GBigWinController.js",
+      "key": "fireworkBigwinEnd",
+      "line": 170
+    },
+    {
+      "module": "GPopOutItem.js",
+      "key": "uiInfo",
+      "line": 45
+    },
+    {
+      "module": "GSlotTransactionModel.js",
+      "key": "teaseFail",
+      "line": 191
+    },
+    {
+      "module": "GSpinButtonController.js",
+      "key": "spinBtn",
+      "line": 109
+    },
+    {
+      "module": "GSpinButtonController.js",
+      "key": "spinBtnHover",
+      "line": 180
+    },
+    {
+      "module": "GSpinButtonController.js",
+      "key": "spinBtnHover",
+      "line": 194
+    },
+    {
+      "module": "GSpinButtonController.js",
+      "key": "spinBtnHover",
+      "line": 198
+    },
+    {
+      "module": "GTotalWinController.js",
+      "key": "uiCollect",
+      "line": 390
+    },
+    {
+      "module": "InfoboardController.js",
+      "key": "prizeInfobarTotalwinMedwin",
+      "line": 353
+    },
+    {
+      "module": "LabelTheme.js",
+      "key": "payoutLine",
+      "line": 102
+    },
+    {
+      "module": "LoadingController.js",
+      "key": "surewinBtnOn",
+      "line": 218
+    },
+    {
+      "module": "LoadingController.js",
+      "key": "surewinBtnOff",
+      "line": 222
+    },
+    {
+      "module": "MultiplierController.js",
+      "key": "luckReach",
+      "line": 74
+    },
+    {
+      "module": "MultiplierController.js",
+      "key": "teaseStart",
+      "line": 157
+    },
+    {
+      "module": "MultiplierController.js",
+      "key": "teaseFail",
+      "line": 197
+    },
+    {
+      "module": "MultiplierNumberController.js",
+      "key": "multi1",
+      "line": 130
+    },
+    {
+      "module": "MultiplierNumberController.js",
+      "key": "multi2",
+      "line": 132
+    },
+    {
+      "module": "MultiplierNumberController.js",
+      "key": "multi3",
+      "line": 134
+    },
+    {
+      "module": "MultiplierNumberController.js",
+      "key": "winHighlightBigwin",
+      "line": 222
+    },
+    {
+      "module": "MultiplierNumberController.js",
+      "key": "multiReach3",
+      "line": 223
+    },
+    {
+      "module": "MultiplierNumberController.js",
+      "key": "multiReach1",
+      "line": 225
+    },
+    {
+      "module": "MultiplierNumberController.js",
+      "key": "multiReach2",
+      "line": 227
+    },
+    {
+      "module": "MultiplierNumberController.js",
+      "key": "multiReach3",
+      "line": 229
+    },
+    {
+      "module": "MultiplierSlotHelper.js",
+      "key": "infobarAfterBigwin",
+      "line": 28
+    },
+    {
+      "module": "NumberDisplayController.js",
+      "key": "luckFly",
+      "line": 232
+    },
+    {
+      "module": "PaySelectEffectController.js",
+      "key": "payoutLine",
+      "line": 151
+    },
+    {
+      "module": "ResourceLoader.js",
+      "key": "surewinBtnOn",
+      "line": 177
+    },
+    {
+      "module": "SettingMenuHelper.js",
+      "key": "wildSpawn",
+      "line": 91
+    },
+    {
+      "module": "SlotCallbackHandler.js",
+      "key": "spinStop",
+      "line": 29
+    },
+    {
+      "module": "SlotCallbackHandler.js",
+      "key": "spinStopQuick",
+      "line": 45
+    },
+    {
+      "module": "SlotCallbackHandler.js",
+      "key": "wildSpawn",
+      "line": 68
+    },
+    {
+      "module": "SlotController.js",
+      "key": "spinReelStart",
+      "line": 251
+    },
+    {
+      "module": "SlotController.js",
+      "key": "spinActiveLoop",
+      "line": 251
+    },
+    {
+      "module": "SlotController.js",
+      "key": "spinActiveLoop",
+      "line": 316
+    },
+    {
+      "module": "SlotHelper.js",
+      "key": "sureWinHover",
+      "line": 292
+    },
+    {
+      "module": "SlotSystemModel.js",
+      "key": "sureWinHover",
+      "line": 20
+    },
+    {
+      "module": "SureWinController.js",
+      "key": "sureWinHover",
+      "line": 411
+    },
+    {
+      "module": "Transitions.js",
+      "key": "infobarAfterBigwin",
+      "line": 92
+    },
+    {
+      "module": "Transitions.js",
+      "key": "hasOwnProperty",
+      "line": 150
+    }
+  ],
+  "uniqueKeys": [
+    "hasOwnProperty",
+    "luckFly",
+    "infobarAfterBigwin",
+    "voxAfterBigwin",
+    "winHighlightBigwin",
+    "prizeInfobarTotalwinMedwinOnly",
+    "winHighlight3",
+    "winHighlight2",
+    "winHighlight1",
+    "bgmFsIntro",
+    "dragonFly",
+    "fsSpin",
+    "fireworkBigwinEnd",
+    "uiInfo",
+    "teaseFail",
+    "spinBtn",
+    "spinBtnHover",
+    "uiCollect",
+    "prizeInfobarTotalwinMedwin",
+    "payoutLine",
+    "surewinBtnOn",
+    "surewinBtnOff",
+    "luckReach",
+    "teaseStart",
+    "multi1",
+    "multi2",
+    "multi3",
+    "multiReach3",
+    "multiReach1",
+    "multiReach2",
+    "wildSpawn",
+    "spinStop",
+    "spinStopQuick",
+    "spinReelStart",
+    "spinActiveLoop",
+    "sureWinHover"
+  ],
+  "resolvedKeys": {
+    "luckFly": "luckFly",
+    "infobarAfterBigwin": "infobarAfterBigwin",
+    "voxAfterBigwin": "voxAfterBigwin",
+    "winHighlightBigwin": "winHighlightBigwin",
+    "prizeInfobarTotalwinMedwinOnly": "prizeInfobarTotalwinMedwinOnly",
+    "winHighlight3": "winHighlight3",
+    "winHighlight2": "winHighlight2",
+    "winHighlight1": "winHighlight1",
+    "bgmFsIntro": "bgmFsIntro",
+    "dragonFly": "dragonFly",
+    "fsSpin": "fsSpin",
+    "fireworkBigwinEnd": "fireworkBigwinEnd",
+    "uiInfo": "uiInfo",
+    "teaseFail": "teaseFail",
+    "spinBtn": "spinBtn",
+    "spinBtnHover": "spinBtnHover",
+    "uiCollect": "uiCollect",
+    "prizeInfobarTotalwinMedwin": "prizeInfobarTotalwinMedwin",
+    "payoutLine": "payoutLine",
+    "surewinBtnOn": "surewinBtnOn",
+    "surewinBtnOff": "surewinBtnOff",
+    "luckReach": "luckReach",
+    "teaseStart": "teaseStart",
+    "multi1": "multi1",
+    "multi2": "multi2",
+    "multi3": "multi3",
+    "multiReach3": "multiReach3",
+    "multiReach1": "multiReach1",
+    "multiReach2": "multiReach2",
+    "wildSpawn": "wildSpawn",
+    "spinStop": "spinStop",
+    "spinStopQuick": "spinStopQuick",
+    "spinReelStart": "spinReelStart",
+    "spinActiveLoop": "spinActiveLoop",
+    "sureWinHover": "sureWinHover"
+  },
+  "missing": []
+}

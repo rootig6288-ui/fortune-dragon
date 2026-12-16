@@ -1,0 +1,44 @@
+[
+  {
+    "__type__": "cc.SpriteAtlas",
+    "_name": "sw_num.plist",
+    "_spriteFrames": {
+      "sw_0": {
+        "__uuid__": "f5284b38-1e84-4b81-8cce-f6c0e2d37b73"
+      },
+      "sw_1": {
+        "__uuid__": "6a400f4d-5c37-4b8f-af38-c149ec95f09e"
+      },
+      "sw_2": {
+        "__uuid__": "148d1b6a-c15e-41f3-8b24-d41d275b8793"
+      },
+      "sw_3": {
+        "__uuid__": "01dcb3b7-7a69-48c8-b4e6-2de2501e77ca"
+      },
+      "sw_4": {
+        "__uuid__": "3d69f24d-8e5d-4aa3-bb35-d8d0e261295e"
+      },
+      "sw_5": {
+        "__uuid__": "c93df2db-1369-466a-8fd6-35daf37857fc"
+      },
+      "sw_6": {
+        "__uuid__": "fd28d3a5-fa13-4934-97da-d271162712aa"
+      },
+      "sw_7": {
+        "__uuid__": "dbd46abc-5811-4fa6-b2a4-8e3b21419661"
+      },
+      "sw_8": {
+        "__uuid__": "5162d07b-b5b5-4492-be6b-afe8081533b9"
+      },
+      "sw_9": {
+        "__uuid__": "99528b2c-9a8f-46a4-ba22-17bbaf23030e"
+      },
+      "sw_comma": {
+        "__uuid__": "50ab014b-087a-4989-abae-fc683397d13b"
+      },
+      "sw_decimal": {
+        "__uuid__": "7b9455d1-cbf8-4017-ba05-fc84963da507"
+      }
+    }
+  }
+]

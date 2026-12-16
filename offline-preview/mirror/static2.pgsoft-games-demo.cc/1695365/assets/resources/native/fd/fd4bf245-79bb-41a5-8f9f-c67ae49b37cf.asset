@@ -1,0 +1,29 @@
+[
+  {
+    "__type__": "cc.SpriteFrame",
+    "content": {
+      "name": "ui_discoball_mask_10",
+      "rect": [
+        739,
+        127,
+        144,
+        124
+      ],
+      "offset": [
+        0,
+        1
+      ],
+      "originalSize": [
+        160,
+        158
+      ],
+      "capInsets": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "texture": "a0ed72b5-fbf5-4eb3-a7a8-98abb5b24595"
+    }
+  }
+]

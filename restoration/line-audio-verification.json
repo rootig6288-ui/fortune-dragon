@@ -1,0 +1,46 @@
+{
+  "generated": "2026-12-15T07:46:28.385Z",
+  "passed": true,
+  "checks": [
+    {
+      "name": "Five original line geometries",
+      "passed": true
+    },
+    {
+      "name": "All-five alternation and payout sound",
+      "passed": true
+    },
+    {
+      "name": "Losing spin clears line and highlight",
+      "passed": true
+    },
+    {
+      "name": "Fifty game audio sprites contain valid signal",
+      "passed": true
+    },
+    {
+      "name": "Muted and restored output",
+      "passed": true
+    },
+    {
+      "name": "UI sound event routing and waveform",
+      "passed": true
+    },
+    {
+      "name": "Hide and show pause/resume without duplication",
+      "passed": true
+    },
+    {
+      "name": "Big-win music returns to main loop",
+      "passed": true
+    },
+    {
+      "name": "Fixed free entrance, eight steps, and music restoration",
+      "passed": true
+    },
+    {
+      "name": "Expanded free winning line and actual bonus/total audio",
+      "passed": true
+    }
+  ]
+}

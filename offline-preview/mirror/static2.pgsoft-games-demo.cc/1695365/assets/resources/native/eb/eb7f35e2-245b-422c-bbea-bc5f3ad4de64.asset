@@ -1,0 +1,29 @@
+[
+  {
+    "__type__": "cc.SpriteFrame",
+    "content": {
+      "name": "white gradient-shine effect",
+      "rect": [
+        1,
+        179,
+        256,
+        54
+      ],
+      "offset": [
+        21,
+        0
+      ],
+      "originalSize": [
+        300,
+        54
+      ],
+      "capInsets": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "texture": "75e507a6-3bc5-4aa1-89ff-8fc31c86ef0c"
+    }
+  }
+]

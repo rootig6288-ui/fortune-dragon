@@ -1,0 +1,29 @@
+[
+  {
+    "__type__": "cc.SpriteFrame",
+    "content": {
+      "name": "bns_discoball_02",
+      "rect": [
+        1,
+        123,
+        344,
+        120
+      ],
+      "offset": [
+        -3,
+        -17
+      ],
+      "originalSize": [
+        404,
+        156
+      ],
+      "capInsets": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "texture": "d31475da-cd5d-4e31-8ca5-233b2e641f24"
+    }
+  }
+]

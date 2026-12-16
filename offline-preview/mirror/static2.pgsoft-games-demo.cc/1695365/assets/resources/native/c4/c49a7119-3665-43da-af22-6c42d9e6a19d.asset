@@ -1,0 +1,17 @@
+[
+  {
+    "__type__": "cc.SpriteAtlas",
+    "_name": "click_atlas.plist",
+    "_spriteFrames": {
+      "click_a": {
+        "__uuid__": "c4452b9f-6f2b-4026-9b79-9d0f98eb0437"
+      },
+      "click_b": {
+        "__uuid__": "cdab5477-7980-406a-b1f1-c9cb0dce58a8"
+      },
+      "click_c": {
+        "__uuid__": "4142a197-25f0-4caa-b8c1-8d3029e85e55"
+      }
+    }
+  }
+]

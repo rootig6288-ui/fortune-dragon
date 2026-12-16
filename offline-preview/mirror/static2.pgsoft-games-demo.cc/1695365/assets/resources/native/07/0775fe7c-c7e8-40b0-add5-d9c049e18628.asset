@@ -1,0 +1,29 @@
+[
+  {
+    "__type__": "cc.SpriteFrame",
+    "content": {
+      "name": "sw_title_on",
+      "rect": [
+        252,
+        1,
+        105,
+        74
+      ],
+      "offset": [
+        2,
+        0
+      ],
+      "originalSize": [
+        191,
+        82
+      ],
+      "capInsets": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "texture": "d5a3ef6d-3c48-467f-99bd-15913f80c88a"
+    }
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "count": 2846,
+  "types": {
+    "cc.SpriteFrame": 2013,
+    "cc.SpriteAtlas": 285,
+    "cc.Prefab": 48,
+    "cc.AnimationClip": 60,
+    "cc.EffectAsset": 10,
+    "sp.SkeletonData": 20,
+    "cc.AudioClip": 8,
+    "cc.Asset": 5,
+    "cc.ParticleAsset": 1,
+    "cc.Texture2D": 385,
+    "cc.SceneAsset": 1,
+    "cc.Material": 10
+  },
+  "errors": 0,
+  "unresolvedAssetUuids": []
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "__type__": "cc.SpriteFrame",
+    "content": {
+      "name": "ic_exit",
+      "rect": [
+        307,
+        517,
+        90,
+        80
+      ],
+      "offset": [
+        -2,
+        0
+      ],
+      "originalSize": [
+        108,
+        108
+      ],
+      "rotated": 1,
+      "capInsets": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "texture": "75e507a6-3bc5-4aa1-89ff-8fc31c86ef0c"
+    }
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "__type__": "cc.SpriteFrame",
+    "content": {
+      "name": "ps_price_glow_screen",
+      "rect": [
+        247,
+        750,
+        284,
+        180
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "originalSize": [
+        284,
+        180
+      ],
+      "rotated": 1,
+      "capInsets": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "texture": "38c8787c-6c3c-4611-bd0f-33a687d3b206"
+    }
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "__type__": "cc.SpriteAtlas",
+    "_name": "still_symbol.plist",
+    "_spriteFrames": {
+      "h1_coins": {
+        "__uuid__": "d0643503-b682-4168-99e3-0feec9f73d4c"
+      },
+      "h2_ribbon": {
+        "__uuid__": "e0a09d1a-a2be-46f7-97b7-f219a5617b3d"
+      },
+      "h3_firecracker": {
+        "__uuid__": "a7869b28-3ed7-4020-abfb-80718c82db57"
+      },
+      "h4_lantern": {
+        "__uuid__": "0b85d2a9-8bd2-4db8-93f4-8d565b4fd4d3"
+      },
+      "h5_angbao": {
+        "__uuid__": "73eb5f42-d049-4dee-8f17-1d3f51457e9a"
+      },
+      "h6_ingot": {
+        "__uuid__": "33a45022-ac26-45dc-b6e7-e2e2f406f92c"
+      }
+    }
+  }
+]

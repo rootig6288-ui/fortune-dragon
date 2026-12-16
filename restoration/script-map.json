@@ -1,0 +1,2688 @@
+[
+  {
+    "name": "APIClient",
+    "file": "assets/scripts/game/APIClient.js",
+    "uuid": "d34cad86-a2a5-4151-b74b-4c3616fff97b",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "APIEncryptor",
+    "file": "assets/scripts/game/APIEncryptor.js",
+    "uuid": "bd0a1244-2f3b-4262-a8b3-1c9b5695dee8",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "AdapterEventEmitter",
+    "file": "assets/scripts/game/AdapterEventEmitter.js",
+    "uuid": "4a84377d-b59a-410b-901a-8384468c9c6b",
+    "imports": [
+      "AudioAdapterConstant",
+      "Utils"
+    ],
+    "replacements": 2
+  },
+  {
+    "name": "AnalyticsHelper",
+    "file": "assets/scripts/game/AnalyticsHelper.js",
+    "uuid": "d1d41b58-bc10-4f5f-a289-53cf031652ea",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "AnimParticleSystemPoolHandler",
+    "file": "assets/scripts/game/AnimParticleSystemPoolHandler.js",
+    "uuid": "90167c1b-e70e-49a4-a024-a9642ae9c8fc",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "AnimParticleSystemUtils",
+    "file": "assets/scripts/game/AnimParticleSystemUtils.js",
+    "uuid": "cbd061eb-9133-45b5-b33f-abef2526f9dc",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "AnimParticleSystem",
+    "file": "assets/scripts/game/AnimParticleSystem.js",
+    "uuid": "3142a411-fec8-404a-8dae-55a537e7250b",
+    "imports": [
+      "AnimParticleSystemUtils"
+    ],
+    "replacements": 1
+  },
+  {
+    "name": "AppStateMachine",
+    "file": "assets/scripts/game/AppStateMachine.js",
+    "uuid": "99b03fdf-e3df-42e6-a055-6f91427710df",
+    "imports": [
+      "AppState"
+    ],
+    "replacements": 1
+  },
+  {
+    "name": "AppState",
+    "file": "assets/scripts/game/AppState.js",
+    "uuid": "d2312bb2-edd6-4201-a0f7-cebd56eb0a96",
+    "imports": [
+      "GeneralSlotTemplate",
+      "Utils"
+    ],
+    "replacements": 2
+  },
+  {
+    "name": "Appearance",
+    "file": "assets/scripts/game/Appearance.js",
+    "uuid": "dec3cddc-9661-4aa5-a604-0ee597aac5b6",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "AudioAdapterConstant",
+    "file": "assets/scripts/game/AudioAdapterConstant.js",
+    "uuid": "a20c0009-7355-4598-a9ef-d650492ae817",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "AudioAdapter",
+    "file": "assets/scripts/game/AudioAdapter.js",
+    "uuid": "5c3d24ab-60bc-4962-a5e5-da9df46a9203",
+    "imports": [
+      "AdapterEventEmitter",
+      "AudioAdapterConstant",
+      "AudioFactory",
+      "ResRC"
+    ],
+    "replacements": 4
+  },
+  {
+    "name": "AudioAssetConfig",
+    "file": "assets/scripts/game/AudioAssetConfig.js",
+    "uuid": "2ca31b46-268f-415a-b631-0ac59217b3ac",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "AudioFactory",
+    "file": "assets/scripts/game/AudioFactory.js",
+    "uuid": "bf4b571d-54d7-48ee-b429-d8c3ccdc258d",
+    "imports": [
+      "AudioAdapterConstant"
+    ],
+    "replacements": 1
+  },
+  {
+    "name": "AudioManager",
+    "file": "assets/scripts/game/AudioManager.js",
+    "uuid": "dfe1daf2-625a-4fee-a74e-b5e0206c8603",
+    "imports": [
+      "GameAudioAdapter",
+      "GeneralAudio",
+      "NoSoundAdapter",
+      "RtConfig",
+      "SettingMenuHelper"
+    ],
+    "replacements": 5
+  },
+  {
+    "name": "AutoSpinHandler",
+    "file": "assets/scripts/game/AutoSpinHandler.js",
+    "uuid": "6a62e545-99dd-4d83-9821-bdf55706552a",
+    "imports": [
+      "GameEventHandler"
+    ],
+    "replacements": 1
+  },
+  {
+    "name": "AutomationDecorator",
+    "file": "assets/scripts/game/AutomationDecorator.js",
+    "uuid": "607a1a54-c960-4bb2-9859-cf56af37e047",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "BACKUP_DATA",
+    "file": "assets/scripts/game/BACKUP_DATA.js",
+    "uuid": "4dc39da5-c552-40ac-a7e5-a3ead4de3db7",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "BGMHandler",
+    "file": "assets/scripts/game/BGMHandler.js",
+    "uuid": "b9c768f1-3f5b-4b96-91fb-c7ceb9a4f6a6",
+    "imports": [
+      "AudioManager",
+      "GConstants",
+      "GeneralAudio",
+      "Utils"
+    ],
+    "replacements": 4
+  },
+  {
+    "name": "BVFrameworkEnum",
+    "file": "assets/scripts/game/BVFrameworkEnum.js",
+    "uuid": "ec7f7104-1caf-4c60-a42d-37da0eacf194",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "BVFramework",
+    "file": "assets/scripts/game/BVFramework.js",
+    "uuid": "a9a1d640-576b-429e-93f5-8dd82ea13843",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "BackgroundController",
+    "file": "assets/scripts/game/BackgroundController.js",
+    "uuid": "2d5ffa16-be18-44b1-9105-f377ae2a80e0",
+    "imports": [
+      "Easing",
+      "MainSceneHolderHandler",
+      "Utils"
+    ],
+    "replacements": 3
+  },
+  {
+    "name": "BaseBigWinController",
+    "file": "assets/scripts/game/BaseBigWinController.js",
+    "uuid": "4c15143e-f03e-474d-8453-b536d11dfc14",
+    "imports": [
+      "AnalyticsHelper",
+      "GameEventHandler"
+    ],
+    "replacements": 2
+  },
+  {
+    "name": "BaseBonusLoadingController",
+    "file": "assets/scripts/game/BaseBonusLoadingController.js",
+    "uuid": "84112ce2-691b-4de6-a9fd-348c32e8b36f",
+    "imports": [
+      "Utils"
+    ],
+    "replacements": 1
+  },
+  {
+    "name": "BaseListViewCell",
+    "file": "assets/scripts/game/BaseListViewCell.js",
+    "uuid": "24d8ad00-8952-4c6b-8c82-7a069acb6af2",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "BaseScroller",
+    "file": "assets/scripts/game/BaseScroller.js",
+    "uuid": "7a55df84-3367-4aaf-9f74-28aae08935d1",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "BaseTotalWinController",
+    "file": "assets/scripts/game/BaseTotalWinController.js",
+    "uuid": "d438b88b-4d91-4dd1-8bba-93d4cdc490b4",
+    "imports": [
+      "GameEventHandler",
+      "Utils"
+    ],
+    "replacements": 2
+  },
+  {
+    "name": "BaseUIHelper",
+    "file": "assets/scripts/game/BaseUIHelper.js",
+    "uuid": "2812fe42-f970-4b95-ac2d-9942be05f654",
+    "imports": [
+      "AudioManager",
+      "AutoSpinHandler",
+      "GConstants",
+      "GDataSource",
+      "GSlotTransactionModel",
+      "GUtils",
+      "GameUtils",
+      "GeneralAudio",
+      "InfoboardController",
+      "MainSceneHolderHandler",
+      "ReplayModeHandler",
+      "SettingMenuHandlers",
+      "SettingMenuHelper",
+      "SkipHandler",
+      "SlotGameTools",
+      "SlotProperties",
+      "SpaceBarInterrupter",
+      "Transitions",
+      "TweaksData",
+      "Utils",
+      "VoxHandler"
+    ],
+    "replacements": 21
+  },
+  {
+    "name": "BetModifierButton",
+    "file": "assets/scripts/game/BetModifierButton.js",
+    "uuid": "076ae85d-731f-4740-8efe-f6183b1651ae",
+    "imports": [
+      "GenericSettingButton",
+      "Utils"
+    ],
+    "replacements": 2
+  },
+  {
+    "name": "BetRepository",
+    "file": "assets/scripts/game/BetRepository.js",
+    "uuid": "14dfafa5-7ca9-484b-9bc0-cd28a0f67e2a",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "BigWinController.spec",
+    "file": "assets/scripts/game/BigWinController.spec.js",
+    "uuid": "5038a68c-5d4d-4fcc-99d8-2de7b7b516b0",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "BonusAssetConfig",
+    "file": "assets/scripts/game/BonusAssetConfig.js",
+    "uuid": "e3f2094e-d484-4a3b-b94a-98e1d03d6b11",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "BonusAudioAssetConfig",
+    "file": "assets/scripts/game/BonusAudioAssetConfig.js",
+    "uuid": "472ddc46-facf-45df-8152-aa5abbb67276",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "BonusIntroController",
+    "file": "assets/scripts/game/BonusIntroController.js",
+    "uuid": "25156e1b-652a-4c66-a442-21250e03c448",
+    "imports": [
+      "Easing"
+    ],
+    "replacements": 1
+  },
+  {
+    "name": "BookView",
+    "file": "assets/scripts/game/BookView.js",
+    "uuid": "46ec0b99-5035-4f31-90e0-57d21da7510d",
+    "imports": [
+      "ScrollViewEx"
+    ],
+    "replacements": 1
+  },
+  {
+    "name": "ButtonController",
+    "file": "assets/scripts/game/ButtonController.js",
+    "uuid": "b879f894-cd8d-4e9b-91e1-5da0a9ed0adf",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "ButtonHitTest",
+    "file": "assets/scripts/game/ButtonHitTest.js",
+    "uuid": "95aacdcf-1dbd-49f2-95e5-6cfce28dfabd",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "ButtonTheme",
+    "file": "assets/scripts/game/ButtonTheme.js",
+    "uuid": "2a5d19d4-7906-44f4-a095-6e58f03c264f",
+    "imports": [
+      "UIAppearanceHelper"
+    ],
+    "replacements": 1
+  },
+  {
+    "name": "Button",
+    "file": "assets/scripts/game/Button.js",
+    "uuid": "0a573b48-57dc-4a4b-8a9f-3cb7beb55ba8",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "CameraEffect",
+    "file": "assets/scripts/game/CameraEffect.js",
+    "uuid": "8acaef8d-a185-4ff8-88a7-d32a411c3640",
+    "imports": [
+      "ShakeEffect"
+    ],
+    "replacements": 1
+  },
+  {
+    "name": "CanvasResizeBroadcaster",
+    "file": "assets/scripts/game/CanvasResizeBroadcaster.js",
+    "uuid": "1bcee357-6ea7-4b3a-ab8a-a23de7505780",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "ClickEffectController",
+    "file": "assets/scripts/game/ClickEffectController.js",
+    "uuid": "9c1bb3a8-e3b7-4154-a421-cbb51ce09136",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "CommonDummy",
+    "file": "assets/scripts/game/CommonDummy.js",
+    "uuid": "b1293683-7e5b-4b49-8066-40588f1cc19c",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "CreatorTweaks",
+    "file": "assets/scripts/game/CreatorTweaks.js",
+    "uuid": "a569e93d-dfb3-4644-888d-7d6672fef62e",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "CustomAssetConfig",
+    "file": "assets/scripts/game/CustomAssetConfig.js",
+    "uuid": "8a33c9d9-f883-4d6b-b1c1-76431127f720",
+    "imports": [
+      "ResourceLoader",
+      "SettingMenuHelper"
+    ],
+    "replacements": 2
+  },
+  {
+    "name": "DataSource",
+    "file": "assets/scripts/game/DataSource.js",
+    "uuid": "33f975c7-59fe-4a38-ad9d-f4b2d8817348",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "DefaultStartScroller",
+    "file": "assets/scripts/game/DefaultStartScroller.js",
+    "uuid": "a9e6deea-9186-4fc3-92b9-50f499514304",
+    "imports": [
+      "BaseScroller"
+    ],
+    "replacements": 1
+  },
+  {
+    "name": "DefaultStopScroller",
+    "file": "assets/scripts/game/DefaultStopScroller.js",
+    "uuid": "080a2d30-fa1d-44e9-a352-21bf389f74d4",
+    "imports": [
+      "BaseScroller"
+    ],
+    "replacements": 1
+  },
+  {
+    "name": "Deserializer",
+    "file": "assets/scripts/game/Deserializer.js",
+    "uuid": "755a5774-abd6-4c37-bbeb-7aa4b2ebf838",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "DiscoBallController",
+    "file": "assets/scripts/game/DiscoBallController.js",
+    "uuid": "da4a0fce-c005-4bc0-962a-2d754095e21b",
+    "imports": [
+      "Easing",
+      "GConstants",
+      "MainSceneHolderHandler",
+      "Utils"
+    ],
+    "replacements": 4
+  },
+  {
+    "name": "DragonAvatarController",
+    "file": "assets/scripts/game/DragonAvatarController.js",
+    "uuid": "f56f823d-f7c4-4329-8669-f714babb483c",
+    "imports": [
+      "AudioManager",
+      "GeneralAudio",
+      "InfoboardController",
+      "Utils"
+    ],
+    "replacements": 4
+  },
+  {
+    "name": "DrawLine",
+    "file": "assets/scripts/game/DrawLine.js",
+    "uuid": "0b00697d-6b4b-4e4b-9368-e9b42fa3c609",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "Easing",
+    "file": "assets/scripts/game/Easing.js",
+    "uuid": "c8663a9d-2f49-4131-9737-2481861606a7",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "ErrorHandler",
+    "file": "assets/scripts/game/ErrorHandler.js",
+    "uuid": "93309f52-eea3-4fbd-bf97-2a22e8f7c290",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "FPSTracker",
+    "file": "assets/scripts/game/FPSTracker.js",
+    "uuid": "f7f37256-d92c-4b5b-9b96-3180af22390a",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "FooterController",
+    "file": "assets/scripts/game/FooterController.js",
+    "uuid": "18d6d8af-1412-4448-8b68-2b1c77fa2eb2",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "FreeSpinGameState",
+    "file": "assets/scripts/game/FreeSpinGameState.js",
+    "uuid": "38419bdc-ee4b-4b9f-841c-250294d1cc7c",
+    "imports": [
+      "AppState",
+      "FreeSpinUIHelper",
+      "GConstants",
+      "GPrizeState",
+      "GRequestApiState",
+      "GResultState",
+      "GSlotTransactionModel",
+      "TransactionStateMachineHandler",
+      "UIStateMachine",
+      "Utils"
+    ],
+    "replacements": 10
+  },
+  {
+    "name": "FreeSpinRemainingController",
+    "file": "assets/scripts/game/FreeSpinRemainingController.js",
+    "uuid": "017cf504-91e8-494d-8b53-6df30742e62f",
+    "imports": [
+      "GConstants"
+    ],
+    "replacements": 1
+  },
+  {
+    "name": "FreeSpinUIHelper",
+    "file": "assets/scripts/game/FreeSpinUIHelper.js",
+    "uuid": "cdfbbd66-e1c5-4278-b4b4-d1eb3a7632e0",
+    "imports": [
+      "AudioManager",
+      "BaseUIHelper",
+      "GDataSource",
+      "GSlotTransactionModel",
+      "GeneralAudio",
+      "MainSceneHolderHandler",
+      "SettingMenuHandlers",
+      "SettingMenuHelper",
+      "SkipHandler"
+    ],
+    "replacements": 9
+  },
+  {
+    "name": "GApiClient.spec",
+    "file": "assets/scripts/game/GApiClient.spec.js",
+    "uuid": "6dfbc536-273b-4ac0-9c2a-d3bb34c83cb7",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "GApiClient",
+    "file": "assets/scripts/game/GApiClient.js",
+    "uuid": "ef30e718-9c68-4e3d-9c94-50fc6557d50d",
+    "imports": [
+      "APIClient",
+      "APIEncryptor",
+      "AutomationDecorator",
+      "GApiClient.spec",
+      "GDataSource",
+      "TweaksData",
+      "Utils"
+    ],
+    "replacements": 7
+  },
+  {
+    "name": "GBigWinController",
+    "file": "assets/scripts/game/GBigWinController.js",
+    "uuid": "6f096577-3653-471f-b3d8-1a845fccca80",
+    "imports": [
+      "AudioManager",
+      "BGMHandler",
+      "BaseBigWinController",
+      "CameraEffect",
+      "Easing",
+      "GConstants",
+      "GeneralAudio",
+      "Utils"
+    ],
+    "replacements": 8
+  },
+  {
+    "name": "GConstants",
+    "file": "assets/scripts/game/GConstants.js",
+    "uuid": "98a075d0-f582-4d6c-bcfc-8ca3ce71c32f",
+    "imports": [
+      "SlotProperties"
+    ],
+    "replacements": 1
+  },
+  {
+    "name": "GDataSource",
+    "file": "assets/scripts/game/GDataSource.js",
+    "uuid": "8626d23f-9fcf-4e3e-a88e-dfc55a99e22f",
+    "imports": [
+      "DataSource",
+      "GSlotSystemModel",
+      "GSlotTransactionModel",
+      "PlayerModel",
+      "RtConfig"
+    ],
+    "replacements": 5
+  },
+  {
+    "name": "GIdleState",
+    "file": "assets/scripts/game/GIdleState.js",
+    "uuid": "c5d4e87f-a6bb-4a3c-9ed4-4d3ced978db3",
+    "imports": [
+      "GUtils",
+      "IdleState",
+      "ReplayModeHandler",
+      "SlotAnalyticsEnum",
+      "SlotGameConstants",
+      "TransactionStateMachineHandler"
+    ],
+    "replacements": 6
+  },
+  {
+    "name": "GNormalStopScroller",
+    "file": "assets/scripts/game/GNormalStopScroller.js",
+    "uuid": "7b47eb2b-241c-43bb-bcb5-6dfc8d0cc879",
+    "imports": [
+      "BaseScroller",
+      "DefaultStopScroller"
+    ],
+    "replacements": 2
+  },
+  {
+    "name": "GPopOutItem",
+    "file": "assets/scripts/game/GPopOutItem.js",
+    "uuid": "95f5622b-c62c-410b-a0b7-9bda7bf0e766",
+    "imports": [
+      "AudioManager",
+      "GConstants",
+      "GeneralAudio",
+      "PopOutItem",
+      "SlotProperties",
+      "SpineConfigHandler"
+    ],
+    "replacements": 6
+  },
+  {
+    "name": "GPrizeState",
+    "file": "assets/scripts/game/GPrizeState.js",
+    "uuid": "1bc19ec3-95c4-4f72-9a46-cb204082f741",
+    "imports": [
+      "GSlotTransactionModel",
+      "GUtils",
+      "PrizeState",
+      "SettingMenuHelper",
+      "SlotGameTools",
+      "TransactionStateMachineHandler",
+      "TweaksData",
+      "Utils"
+    ],
+    "replacements": 8
+  },
+  {
+    "name": "GRefreshWorldHandler",
+    "file": "assets/scripts/game/GRefreshWorldHandler.js",
+    "uuid": "cbf2e2d2-f238-4cb4-946b-837760243709",
+    "imports": [
+      "AudioManager",
+      "AutoSpinHandler",
+      "BGMHandler",
+      "GApiClient",
+      "GDataSource",
+      "GSlotTransactionModel",
+      "RefreshWorldHandler",
+      "SettingMenuHelper",
+      "Utils"
+    ],
+    "replacements": 9
+  },
+  {
+    "name": "GRequestApiState",
+    "file": "assets/scripts/game/GRequestApiState.js",
+    "uuid": "5a169ea7-9b19-4236-844c-eee4affa0f23",
+    "imports": [
+      "AutoSpinHandler",
+      "GApiClient",
+      "GSlotTransactionModel",
+      "RequestApiState",
+      "RequestHandler",
+      "SettingMenuHelper",
+      "SpinConfigHandler",
+      "TransactionStateMachineHandler",
+      "Utils"
+    ],
+    "replacements": 9
+  },
+  {
+    "name": "GResultState",
+    "file": "assets/scripts/game/GResultState.js",
+    "uuid": "380a8227-d2f0-4767-99c7-ba06480be0d9",
+    "imports": [
+      "ResultState",
+      "TransactionStateMachineHandler"
+    ],
+    "replacements": 2
+  },
+  {
+    "name": "GSlotDataHandler",
+    "file": "assets/scripts/game/GSlotDataHandler.js",
+    "uuid": "252c2c08-218a-4695-be87-fc92eb117a3b",
+    "imports": [
+      "SlotDataHandler"
+    ],
+    "replacements": 1
+  },
+  {
+    "name": "GSlotHelper",
+    "file": "assets/scripts/game/GSlotHelper.js",
+    "uuid": "b309cc2a-6272-4e19-9a33-1eadd1140175",
+    "imports": [
+      "BaseScroller",
+      "DefaultStartScroller",
+      "DefaultStopScroller",
+      "SlotDataHandler",
+      "SlotHelper",
+      "SlotItem",
+      "SlotItemHandler",
+      "SlotItemPool",
+      "SlotProperties"
+    ],
+    "replacements": 9
+  },
+  {
+    "name": "GSlotItemPool",
+    "file": "assets/scripts/game/GSlotItemPool.js",
+    "uuid": "c3945079-d964-46c9-a054-fb859a832905",
+    "imports": [
+      "NodePoolHandler",
+      "SlotItemPool",
+      "SlotProperties",
+      "SpineConfigHandler"
+    ],
+    "replacements": 4
+  },
+  {
+    "name": "GSlotItem",
+    "file": "assets/scripts/game/GSlotItem.js",
+    "uuid": "0f9e7065-9548-4a2b-97fc-995980610b4a",
+    "imports": [
+      "SlotItem",
+      "SlotProperties"
+    ],
+    "replacements": 2
+  },
+  {
+    "name": "GSlotScrollerController",
+    "file": "assets/scripts/game/GSlotScrollerController.js",
+    "uuid": "def46935-9f42-42e9-a09f-3bdc4511d2f5",
+    "imports": [
+      "SlotScrollerController"
+    ],
+    "replacements": 1
+  },
+  {
+    "name": "GSlotSystemModel",
+    "file": "assets/scripts/game/GSlotSystemModel.js",
+    "uuid": "da737d14-56f1-4ca7-b7bb-b01e66375655",
+    "imports": [
+      "SlotSystemModel",
+      "SureWinModel"
+    ],
+    "replacements": 2
+  },
+  {
+    "name": "GSlotTransactionModel",
+    "file": "assets/scripts/game/GSlotTransactionModel.js",
+    "uuid": "9146752d-6d72-4c5e-9432-3eb23c78bc16",
+    "imports": [
+      "Protoutils",
+      "SlotProperties",
+      "SlotTransactionModel",
+      "WinLinesModel"
+    ],
+    "replacements": 4
+  },
+  {
+    "name": "GSlotView",
+    "file": "assets/scripts/game/GSlotView.js",
+    "uuid": "b090d9f2-b5a9-480c-b364-1595694c2679",
+    "imports": [
+      "SlotView"
+    ],
+    "replacements": 1
+  },
+  {
+    "name": "GSpinButtonController",
+    "file": "assets/scripts/game/GSpinButtonController.js",
+    "uuid": "e0cd5062-af21-4e8f-9ee1-86e0b9d3072c",
+    "imports": [
+      "AudioManager",
+      "AutomationDecorator",
+      "ButtonHitTest",
+      "GConstants",
+      "GeneralAudio",
+      "SlotAnalyticsEnum",
+      "SpinButtonController",
+      "SpinButtonController.spec"
+    ],
+    "replacements": 8
+  },
+  {
+    "name": "GTotalWinController",
+    "file": "assets/scripts/game/GTotalWinController.js",
+    "uuid": "bdf28bd2-21dc-4f03-a362-d33659f5dd9b",
+    "imports": [
+      "AudioManager",
+      "BGMHandler",
+      "BaseTotalWinController",
+      "Easing",
+      "GConstants",
+      "GeneralAudio",
+      "Utils"
+    ],
+    "replacements": 7
+  },
+  {
+    "name": "GTweaksConfig",
+    "file": "assets/scripts/game/GTweaksConfig.js",
+    "uuid": "18ad75a9-5ca5-4aac-b3c3-1eefd625efd3",
+    "imports": [
+      "CreatorTweaks",
+      "TweaksConfig",
+      "TweaksData"
+    ],
+    "replacements": 3
+  },
+  {
+    "name": "GTweaksData",
+    "file": "assets/scripts/game/GTweaksData.js",
+    "uuid": "4b797bb3-e086-43b9-a673-bfeb0202b5ae",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "GUtils",
+    "file": "assets/scripts/game/GUtils.js",
+    "uuid": "77dfbab3-76d3-4f9f-81b9-846cdfbc63bf",
+    "imports": [
+      "SettingMenuHelper",
+      "SlotProperties",
+      "Utils"
+    ],
+    "replacements": 3
+  },
+  {
+    "name": "GameAudioAdapter",
+    "file": "assets/scripts/game/GameAudioAdapter.js",
+    "uuid": "8c0ec420-42fc-4cde-8368-b6da5dec8665",
+    "imports": [
+      "AudioAdapter",
+      "AudioManager"
+    ],
+    "replacements": 2
+  },
+  {
+    "name": "GameEventHandler",
+    "file": "assets/scripts/game/GameEventHandler.js",
+    "uuid": "6da04985-321a-4d72-975e-18b40cf91283",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "GameHeaderHelper",
+    "file": "assets/scripts/game/GameHeaderHelper.js",
+    "uuid": "295f8d0e-f27d-445d-b9f6-a22364f0d2dd",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "GameInitializationHandler",
+    "file": "assets/scripts/game/GameInitializationHandler.js",
+    "uuid": "b3a046e2-792d-44b1-85a4-baa94a86a077",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "GameLayout",
+    "file": "assets/scripts/game/GameLayout.js",
+    "uuid": "0c90fd3e-73b1-4aba-acd1-33e30fb34b09",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "GameMaintenanceHandler",
+    "file": "assets/scripts/game/GameMaintenanceHandler.js",
+    "uuid": "6c8332fb-990a-46f8-94e1-c59722efd357",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "GameMaintenanceModel",
+    "file": "assets/scripts/game/GameMaintenanceModel.js",
+    "uuid": "9919d6b6-f4b1-4374-9712-b89800007aeb",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "GamePluginModel",
+    "file": "assets/scripts/game/GamePluginModel.js",
+    "uuid": "c0bad667-5af1-48d0-b1bf-d09df905f208",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "GamePreference",
+    "file": "assets/scripts/game/GamePreference.js",
+    "uuid": "20ce8d27-a7fd-4ccb-91bd-e8d1cc607a6e",
+    "imports": [
+      "Preference",
+      "RtConfig"
+    ],
+    "replacements": 2
+  },
+  {
+    "name": "GameTitle",
+    "file": "assets/scripts/game/GameTitle.js",
+    "uuid": "12eed185-5025-4fbb-b953-1ebb2908db59",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "GameUtils",
+    "file": "assets/scripts/game/GameUtils.js",
+    "uuid": "576e7f13-7a4a-48a4-8723-8dc1c59953aa",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "GeneralAssetConfig",
+    "file": "assets/scripts/game/GeneralAssetConfig.js",
+    "uuid": "f449df53-8e43-4349-830d-45cbc6112181",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "GeneralAudio",
+    "file": "assets/scripts/game/GeneralAudio.js",
+    "uuid": "36e2ec9a-3b30-4721-849e-30f4e8839436",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "GeneralSlotController",
+    "file": "assets/scripts/game/GeneralSlotController.js",
+    "uuid": "6906b453-046a-4479-bbb8-c09ba3f0ec96",
+    "imports": [
+      "SlotGenerator",
+      "SlotHelper",
+      "SlotStateMachine",
+      "SpinConfigHandler",
+      "Utils"
+    ],
+    "replacements": 5
+  },
+  {
+    "name": "GeneralSlotTemplate",
+    "file": "assets/scripts/game/GeneralSlotTemplate.js",
+    "uuid": "e12d87c1-59f0-42c9-ba19-5826812d70ee",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "GenericSettingButton",
+    "file": "assets/scripts/game/GenericSettingButton.js",
+    "uuid": "aeaa7095-d02b-4432-8d92-69bec218cc35",
+    "imports": [
+      "ButtonTheme",
+      "UIAppearanceHelper",
+      "Utils"
+    ],
+    "replacements": 3
+  },
+  {
+    "name": "GridView",
+    "file": "assets/scripts/game/GridView.js",
+    "uuid": "2a34949f-f61d-43c3-a802-9ada0d67764f",
+    "imports": [
+      "ScrollViewEx"
+    ],
+    "replacements": 1
+  },
+  {
+    "name": "HitPassThrough",
+    "file": "assets/scripts/game/HitPassThrough.js",
+    "uuid": "c55ee42f-a6f0-4943-bd01-154e64a275c6",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "HorizontalMultiplierHandler",
+    "file": "assets/scripts/game/HorizontalMultiplierHandler.js",
+    "uuid": "ece73784-3f89-4145-ba26-22369b56b5cc",
+    "imports": [
+      "GConstants",
+      "GDataSource",
+      "GNormalStopScroller",
+      "GSlotDataHandler",
+      "GSlotTransactionModel",
+      "GUtils",
+      "MSlotItem",
+      "MSlotItemPool",
+      "MultiplierSlotHelper",
+      "MultiplierSlotView",
+      "SettingMenuHelper",
+      "SlotGenerator",
+      "SlotHelper",
+      "SlotProperties",
+      "SymbolImageHandler",
+      "Utils"
+    ],
+    "replacements": 16
+  },
+  {
+    "name": "IdleState",
+    "file": "assets/scripts/game/IdleState.js",
+    "uuid": "9928e526-887e-438c-9cd1-79c8a79a844f",
+    "imports": [
+      "AnalyticsHelper",
+      "AutoSpinHandler",
+      "GameEventHandler",
+      "SettingMenuHandlers",
+      "SettingMenuHelper",
+      "SlotAnalyticsEnum",
+      "SlotGameConstants",
+      "SpinButtonController",
+      "SystemFeatureHandler",
+      "UIState",
+      "Utils"
+    ],
+    "replacements": 11
+  },
+  {
+    "name": "InfoboardController",
+    "file": "assets/scripts/game/InfoboardController.js",
+    "uuid": "f80a74d6-e2ee-4e77-a401-73610bc107a1",
+    "imports": [
+      "AudioManager",
+      "CameraEffect",
+      "GeneralAudio",
+      "InfoboardMessageController",
+      "SpaceBarInterrupter",
+      "Utils",
+      "VoxHandler"
+    ],
+    "replacements": 7
+  },
+  {
+    "name": "InfoboardMessageController.spec",
+    "file": "assets/scripts/game/InfoboardMessageController.spec.js",
+    "uuid": "9a894694-fb0b-4fcc-8f1a-618d416de888",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "InfoboardMessageController",
+    "file": "assets/scripts/game/InfoboardMessageController.js",
+    "uuid": "f962c9ba-d5bf-4fea-bc3d-61ca3d07f3b8",
+    "imports": [
+      "AutomationDecorator",
+      "InfoboardMessageController.spec",
+      "NumberDisplayController",
+      "NumberRollController",
+      "Utils"
+    ],
+    "replacements": 5
+  },
+  {
+    "name": "JSONSerializer",
+    "file": "assets/scripts/game/JSONSerializer.js",
+    "uuid": "1252b1c7-6a26-42d7-96e9-2bee6ff65e41",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "LabelLocalized",
+    "file": "assets/scripts/game/LabelLocalized.js",
+    "uuid": "f5f30853-9851-4e70-b820-d9e969d08d03",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "LabelTheme",
+    "file": "assets/scripts/game/LabelTheme.js",
+    "uuid": "05b6cf32-3e7d-4b64-81f7-02749306af14",
+    "imports": [
+      "ResRC",
+      "ResourceQualifierHelper",
+      "UIAppearanceHelper",
+      "Utils"
+    ],
+    "replacements": 4
+  },
+  {
+    "name": "LaunchConfig",
+    "file": "assets/scripts/game/LaunchConfig.js",
+    "uuid": "9687eef6-1b0c-4b5e-9783-bd5aabeacd0e",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "LineController",
+    "file": "assets/scripts/game/LineController.js",
+    "uuid": "8f7e4ac0-ec27-4bfa-8f85-375b0882b652",
+    "imports": [
+      "LineGraphics"
+    ],
+    "replacements": 1
+  },
+  {
+    "name": "LineGraphicsAssemblerImpl",
+    "file": "assets/scripts/game/LineGraphicsAssemblerImpl.js",
+    "uuid": "6130260c-3110-4056-a135-19b6d147912a",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "LineGraphicsAssembler",
+    "file": "assets/scripts/game/LineGraphicsAssembler.js",
+    "uuid": "45751593-615e-43f8-8b3f-b6f8fa83ae43",
+    "imports": [
+      "LineGraphics"
+    ],
+    "replacements": 1
+  },
+  {
+    "name": "LineGraphics",
+    "file": "assets/scripts/game/LineGraphics.js",
+    "uuid": "65a12d74-6f4b-4029-bdea-aa43f666657a",
+    "imports": [
+      "LineGraphicsAssemblerImpl"
+    ],
+    "replacements": 1
+  },
+  {
+    "name": "Line",
+    "file": "assets/scripts/game/Line.js",
+    "uuid": "bf4687ec-afdb-4d59-b882-0b33ed712cce",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "ListViewCellUpdateAnim",
+    "file": "assets/scripts/game/ListViewCellUpdateAnim.js",
+    "uuid": "5502db16-a280-42af-b51b-be1e3e29548e",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "ListViewEnum",
+    "file": "assets/scripts/game/ListViewEnum.js",
+    "uuid": "1db1b803-39d1-4fd8-b8c7-30fd640df22d",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "ListView",
+    "file": "assets/scripts/game/ListView.js",
+    "uuid": "3d710a8d-9913-4fd4-b2d1-34d05c2cd9c5",
+    "imports": [
+      "ListViewEnum"
+    ],
+    "replacements": 1
+  },
+  {
+    "name": "LoadingController",
+    "file": "assets/scripts/game/LoadingController.js",
+    "uuid": "cf37745a-e432-4bab-bca0-b3acbef18b0e",
+    "imports": [
+      "AnalyticsHelper",
+      "AudioAssetConfig",
+      "AudioManager",
+      "BVFrameworkEnum",
+      "BonusIntroController",
+      "CustomAssetConfig",
+      "DiscoBallController",
+      "DragonAvatarController",
+      "ErrorHandler",
+      "GBigWinController",
+      "GConstants",
+      "GDataSource",
+      "GSlotTransactionModel",
+      "GSpinButtonController",
+      "GTotalWinController",
+      "GameAudioAdapter",
+      "GeneralAssetConfig",
+      "GeneralAudio",
+      "LaunchConfig",
+      "MainSceneHolderHandler",
+      "NoSoundAdapter",
+      "QuitGameWithEvent",
+      "ResourceLoader",
+      "SettingMenuHelper",
+      "SkipHandler",
+      "SlotProperties",
+      "SpaceBarInterrupter",
+      "SpineConfigHandler",
+      "SureWinController",
+      "SymbolImageHandler",
+      "WildEffectController"
+    ],
+    "replacements": 31
+  },
+  {
+    "name": "MSlotItemPool",
+    "file": "assets/scripts/game/MSlotItemPool.js",
+    "uuid": "48c16b22-173f-42a2-b4e9-c816b4688e5a",
+    "imports": [
+      "GSlotItemPool"
+    ],
+    "replacements": 1
+  },
+  {
+    "name": "MSlotItem",
+    "file": "assets/scripts/game/MSlotItem.js",
+    "uuid": "7374c128-bca7-4b1c-9f99-e318c0d900c5",
+    "imports": [
+      "Easing",
+      "SlotItem",
+      "SlotProperties"
+    ],
+    "replacements": 3
+  },
+  {
+    "name": "MainSceneHolderHandler",
+    "file": "assets/scripts/game/MainSceneHolderHandler.js",
+    "uuid": "8d234142-bffb-4eae-93c1-f1e473a8c718",
+    "imports": [
+      "Easing",
+      "GUtils"
+    ],
+    "replacements": 2
+  },
+  {
+    "name": "Main",
+    "file": "assets/scripts/game/Main.js",
+    "uuid": "af1c3a91-7278-4652-b301-2abd8debd2d9",
+    "imports": [
+      "AnalyticsHelper",
+      "AppStateMachine",
+      "AudioManager",
+      "BGMHandler",
+      "FreeSpinGameState",
+      "GApiClient",
+      "GConstants",
+      "GDataSource",
+      "GRefreshWorldHandler",
+      "GSlotTransactionModel",
+      "GUtils",
+      "GameEventHandler",
+      "GameInitializationHandler",
+      "GameLayout",
+      "MultiResHandler",
+      "NormalGameState",
+      "NotifyHelper",
+      "ReplayModeHandler",
+      "RequestHandler",
+      "SettingMenuHandlers",
+      "SettingMenuHelper",
+      "SlotCallbackHandler",
+      "SlotProperties",
+      "SpaceBarInterrupter",
+      "SpinConfigHandler",
+      "TransactionStateMachineHandler",
+      "Transitions",
+      "UIAppearanceHelper",
+      "Utils"
+    ],
+    "replacements": 29
+  },
+  {
+    "name": "MultiResHandler",
+    "file": "assets/scripts/game/MultiResHandler.js",
+    "uuid": "3ae3dbbb-eae0-4aba-b9b5-60519daa3eff",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "MultiplierController",
+    "file": "assets/scripts/game/MultiplierController.js",
+    "uuid": "3e04492e-6b6e-42e2-98f8-0f80e2f4c5ea",
+    "imports": [
+      "AudioManager",
+      "DiscoBallController",
+      "Easing",
+      "GConstants",
+      "GUtils",
+      "GeneralAudio",
+      "MainSceneHolderHandler",
+      "MultiplierNumberController",
+      "VoxHandler"
+    ],
+    "replacements": 9
+  },
+  {
+    "name": "MultiplierItemPool",
+    "file": "assets/scripts/game/MultiplierItemPool.js",
+    "uuid": "7b446d71-522d-4c74-a141-7c3f7dffbb4d",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "MultiplierNumberController",
+    "file": "assets/scripts/game/MultiplierNumberController.js",
+    "uuid": "73fa43ec-13e5-42c1-87a1-5d59b72a1c03",
+    "imports": [
+      "AudioManager",
+      "CameraEffect",
+      "Easing",
+      "GConstants",
+      "GUtils",
+      "GeneralAudio",
+      "MultiplierNumberItemController",
+      "SlotProperties",
+      "Utils"
+    ],
+    "replacements": 9
+  },
+  {
+    "name": "MultiplierNumberItemController",
+    "file": "assets/scripts/game/MultiplierNumberItemController.js",
+    "uuid": "bd73cf16-cdc2-4d25-bf0f-4276b447373b",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "MultiplierSlotHelper",
+    "file": "assets/scripts/game/MultiplierSlotHelper.js",
+    "uuid": "44a75cbf-2183-40bc-88f7-e79ab93e6517",
+    "imports": [
+      "BaseScroller",
+      "DefaultStartScroller",
+      "DefaultStopScroller",
+      "SlotDataHandler",
+      "SlotHelper",
+      "SlotItem",
+      "SlotItemHandler",
+      "SlotItemPool"
+    ],
+    "replacements": 8
+  },
+  {
+    "name": "MultiplierSlotView",
+    "file": "assets/scripts/game/MultiplierSlotView.js",
+    "uuid": "370f849d-6676-4b97-b9ec-e4351c84de32",
+    "imports": [
+      "SlotView"
+    ],
+    "replacements": 1
+  },
+  {
+    "name": "NavigationBar",
+    "file": "assets/scripts/game/NavigationBar.js",
+    "uuid": "0dc7d8a3-196b-4a3b-840a-ce5f142fd3f3",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "NavigationController",
+    "file": "assets/scripts/game/NavigationController.js",
+    "uuid": "d742d897-cb8b-4708-8548-812cb58c421b",
+    "imports": [
+      "NavigationBar",
+      "NavigationDefaultTransition",
+      "TabBarItem",
+      "TransitionContext",
+      "TransitionEnum",
+      "UIKit",
+      "ViewController"
+    ],
+    "replacements": 7
+  },
+  {
+    "name": "NavigationDefaultTransition",
+    "file": "assets/scripts/game/NavigationDefaultTransition.js",
+    "uuid": "2472e620-1fd3-4158-9bed-22e2d7bc8121",
+    "imports": [
+      "ViewControllerTransition"
+    ],
+    "replacements": 1
+  },
+  {
+    "name": "NoSoundAdapter",
+    "file": "assets/scripts/game/NoSoundAdapter.js",
+    "uuid": "d8561d10-870f-43cc-b33d-8ddbd9b03281",
+    "imports": [
+      "AudioAdapter",
+      "Utils"
+    ],
+    "replacements": 2
+  },
+  {
+    "name": "NodePoolHandler",
+    "file": "assets/scripts/game/NodePoolHandler.js",
+    "uuid": "6a54a526-e0ac-4d47-8a27-4dda2f78eaf5",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "NormalGameState",
+    "file": "assets/scripts/game/NormalGameState.js",
+    "uuid": "05faaf9e-4462-4f41-b647-dd14f41b01e9",
+    "imports": [
+      "AppState",
+      "BaseUIHelper",
+      "GConstants",
+      "GIdleState",
+      "GPrizeState",
+      "GRequestApiState",
+      "GResultState",
+      "GSlotTransactionModel",
+      "TransactionStateMachineHandler",
+      "UIStateMachine"
+    ],
+    "replacements": 10
+  },
+  {
+    "name": "NormalSlotHandler",
+    "file": "assets/scripts/game/NormalSlotHandler.js",
+    "uuid": "20342e91-95f6-4872-8564-abb1fa8df98f",
+    "imports": [
+      "GConstants",
+      "GNormalStopScroller",
+      "SlotHandler",
+      "SlotProperties",
+      "Utils"
+    ],
+    "replacements": 5
+  },
+  {
+    "name": "NotifyHelper",
+    "file": "assets/scripts/game/NotifyHelper.js",
+    "uuid": "9dba9735-6232-46bd-8832-83c2a792e403",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "NumberCurvedController",
+    "file": "assets/scripts/game/NumberCurvedController.js",
+    "uuid": "22ff3113-2fd3-49e8-b574-81f0aa7247c7",
+    "imports": [
+      "NumberDisplayController"
+    ],
+    "replacements": 1
+  },
+  {
+    "name": "NumberDisplayController",
+    "file": "assets/scripts/game/NumberDisplayController.js",
+    "uuid": "e13ccf45-2d28-4beb-a19e-beb1554afe69",
+    "imports": [
+      "NumberDisplayInterface",
+      "Utils"
+    ],
+    "replacements": 2
+  },
+  {
+    "name": "NumberDisplayInterface",
+    "file": "assets/scripts/game/NumberDisplayInterface.js",
+    "uuid": "6e9de3b0-a106-470d-bfcc-bf81406ebdd1",
+    "imports": [
+      "Utils"
+    ],
+    "replacements": 1
+  },
+  {
+    "name": "NumberLabelControllerLite",
+    "file": "assets/scripts/game/NumberLabelControllerLite.js",
+    "uuid": "88c0bbc9-5035-46b7-865b-8b70e72a999f",
+    "imports": [
+      "Utils"
+    ],
+    "replacements": 1
+  },
+  {
+    "name": "NumberLabelController",
+    "file": "assets/scripts/game/NumberLabelController.js",
+    "uuid": "b6e17ea1-8081-42be-8d76-4cc8d021173b",
+    "imports": [
+      "NumberDisplayInterface",
+      "Utils"
+    ],
+    "replacements": 2
+  },
+  {
+    "name": "NumberRollBaseController",
+    "file": "assets/scripts/game/NumberRollBaseController.js",
+    "uuid": "b940f1c2-0cdf-4f90-8ca4-268d04b8da91",
+    "imports": [
+      "NumberDisplayInterface"
+    ],
+    "replacements": 1
+  },
+  {
+    "name": "NumberRollController",
+    "file": "assets/scripts/game/NumberRollController.js",
+    "uuid": "6ce4a4a2-29e5-4625-93f2-117d956ec483",
+    "imports": [
+      "NumberDisplayController",
+      "NumberRollBaseController"
+    ],
+    "replacements": 2
+  },
+  {
+    "name": "NumberRollCurveController",
+    "file": "assets/scripts/game/NumberRollCurveController.js",
+    "uuid": "a0a6da04-5ee3-4a80-9cbb-4a1db273c4f7",
+    "imports": [
+      "NumberCurvedController",
+      "NumberRollBaseController"
+    ],
+    "replacements": 2
+  },
+  {
+    "name": "NumberRollLabelController",
+    "file": "assets/scripts/game/NumberRollLabelController.js",
+    "uuid": "9b7aca7e-c722-4b30-9e60-1127e42091f3",
+    "imports": [
+      "NumberLabelController",
+      "NumberRollBaseController"
+    ],
+    "replacements": 2
+  },
+  {
+    "name": "OperatorJurisdictionModel",
+    "file": "assets/scripts/game/OperatorJurisdictionModel.js",
+    "uuid": "bcfa73ef-431d-4b2a-acde-c468c256ba56",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "PageControlButton",
+    "file": "assets/scripts/game/PageControlButton.js",
+    "uuid": "49dd9f37-1b55-431a-84a7-c3bb2d813948",
+    "imports": [
+      "Button"
+    ],
+    "replacements": 1
+  },
+  {
+    "name": "PageControl",
+    "file": "assets/scripts/game/PageControl.js",
+    "uuid": "db0dff7f-e946-4d5b-ab2c-91bf502054a0",
+    "imports": [
+      "PageControlButton"
+    ],
+    "replacements": 1
+  },
+  {
+    "name": "PayLineController",
+    "file": "assets/scripts/game/PayLineController.js",
+    "uuid": "346358f6-5429-4fc4-9cfb-6dfb5acc24cb",
+    "imports": [
+      "LineController"
+    ],
+    "replacements": 1
+  },
+  {
+    "name": "PayLineNumberController",
+    "file": "assets/scripts/game/PayLineNumberController.js",
+    "uuid": "20700c57-a004-4f9f-9352-b26c558182ba",
+    "imports": [
+      "PayLineNumberItemController"
+    ],
+    "replacements": 1
+  },
+  {
+    "name": "PayLineNumberItemController",
+    "file": "assets/scripts/game/PayLineNumberItemController.js",
+    "uuid": "00a2b279-6ce9-4161-a9f3-27a01c108d84",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "PaySelectEffectController",
+    "file": "assets/scripts/game/PaySelectEffectController.js",
+    "uuid": "1d83a3be-299e-4cdd-9589-e3d67f49b198",
+    "imports": [
+      "AudioManager",
+      "GConstants",
+      "GeneralAudio",
+      "SlotProperties",
+      "SlotTintController",
+      "Utils"
+    ],
+    "replacements": 6
+  },
+  {
+    "name": "PaySelectItem",
+    "file": "assets/scripts/game/PaySelectItem.js",
+    "uuid": "440b8e80-67d3-43d7-b851-ab2a6b9b0dcc",
+    "imports": [
+      "SlotProperties",
+      "SpineConfigHandler",
+      "Utils"
+    ],
+    "replacements": 3
+  },
+  {
+    "name": "PlayerModel",
+    "file": "assets/scripts/game/PlayerModel.js",
+    "uuid": "a022920a-99ba-4d05-beb5-7471108a5597",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "PopOutItemHandler",
+    "file": "assets/scripts/game/PopOutItemHandler.js",
+    "uuid": "ed937e4a-b03d-4d71-88c1-84c5111337be",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "PopOutItem",
+    "file": "assets/scripts/game/PopOutItem.js",
+    "uuid": "5beae766-bad6-4890-a3e2-f33d8427cd9d",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "PopOutTintController",
+    "file": "assets/scripts/game/PopOutTintController.js",
+    "uuid": "58b31fa5-943d-4101-bf6d-52f638fa5dac",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "Preference",
+    "file": "assets/scripts/game/Preference.js",
+    "uuid": "f7e90713-d48f-410c-be39-73b160be04a8",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "Printer",
+    "file": "assets/scripts/game/Printer.js",
+    "uuid": "759927b5-7342-4b34-802c-387011c85d8b",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "PrizeState",
+    "file": "assets/scripts/game/PrizeState.js",
+    "uuid": "b8e16b4e-c94e-464f-89b9-650b1e3003a7",
+    "imports": [
+      "AutoSpinHandler",
+      "SettingMenuHelper",
+      "SlotAnalyticsEnum",
+      "SlotGameTools",
+      "TweaksData",
+      "UIState",
+      "Utils"
+    ],
+    "replacements": 7
+  },
+  {
+    "name": "Protoutils",
+    "file": "assets/scripts/game/Protoutils.js",
+    "uuid": "886a58a2-9951-4d72-89aa-549f4c831d22",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "QuitGameWithEvent",
+    "file": "assets/scripts/game/QuitGameWithEvent.js",
+    "uuid": "810d7656-9451-4734-9b67-30df2199a951",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "QuitGame",
+    "file": "assets/scripts/game/QuitGame.js",
+    "uuid": "d5fa8551-7202-43d1-af70-056719d33a0e",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "RefreshWorldHandler",
+    "file": "assets/scripts/game/RefreshWorldHandler.js",
+    "uuid": "6ceb9b49-2de1-42b1-aa73-01fff76c3ee6",
+    "imports": [
+      "RequestHandler",
+      "SettingMenuHelper",
+      "Utils"
+    ],
+    "replacements": 3
+  },
+  {
+    "name": "RegionUtils",
+    "file": "assets/scripts/game/RegionUtils.js",
+    "uuid": "478c5654-469d-4dd4-875e-d90566f87831",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "ReplayModeHandler",
+    "file": "assets/scripts/game/ReplayModeHandler.js",
+    "uuid": "70f1b548-6e13-4a10-8e8b-6755f6b0b68a",
+    "imports": [
+      "SpaceBarInterrupter",
+      "TransactionStateMachineHandler",
+      "Utils"
+    ],
+    "replacements": 3
+  },
+  {
+    "name": "RequestApiState",
+    "file": "assets/scripts/game/RequestApiState.js",
+    "uuid": "c7eda77a-2a65-4a5f-b6c9-d3b20b44928d",
+    "imports": [
+      "AutoSpinHandler",
+      "SettingMenuHelper",
+      "SlotAnalyticsEnum",
+      "SlotAnalyticsHelper",
+      "SlotStateMachine",
+      "SpinConfigHandler",
+      "UIState"
+    ],
+    "replacements": 7
+  },
+  {
+    "name": "RequestHandler",
+    "file": "assets/scripts/game/RequestHandler.js",
+    "uuid": "d74ab3c2-5e42-40e5-89d4-dc0c7703e281",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "ResRC",
+    "file": "assets/scripts/game/ResRC.js",
+    "uuid": "741a89bb-8d69-4342-8c21-822321d94fd5",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "ResourceLoader",
+    "file": "assets/scripts/game/ResourceLoader.js",
+    "uuid": "517d18ec-8b89-4bc9-ba10-3cb8ccfce77f",
+    "imports": [
+      "ResRC",
+      "ResourceQualifierHelper",
+      "RetryHandler"
+    ],
+    "replacements": 3
+  },
+  {
+    "name": "ResourceQualifierHelper",
+    "file": "assets/scripts/game/ResourceQualifierHelper.js",
+    "uuid": "95cab3fe-bbe9-4d6c-8c01-c6bb942ebc30",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "ResultState",
+    "file": "assets/scripts/game/ResultState.js",
+    "uuid": "08d5b00d-e46c-407f-9444-f5c4e00c2bb9",
+    "imports": [
+      "AutoSpinHandler",
+      "SlotAnalyticsEnum",
+      "SlotAnalyticsHelper",
+      "SlotStateMachine",
+      "SpinConfigHandler",
+      "UIState",
+      "Utils"
+    ],
+    "replacements": 7
+  },
+  {
+    "name": "RetryHandler",
+    "file": "assets/scripts/game/RetryHandler.js",
+    "uuid": "e77cae75-18ee-40cf-b962-226e92067dcf",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "RtConfig",
+    "file": "assets/scripts/game/RtConfig.js",
+    "uuid": "432a917a-c334-4c22-aab8-a162a58dbf56",
+    "imports": [
+      "LaunchConfig"
+    ],
+    "replacements": 1
+  },
+  {
+    "name": "ScrollViewEx",
+    "file": "assets/scripts/game/ScrollViewEx.js",
+    "uuid": "4403e00f-31f3-463b-8779-29632856b53b",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "Serializer",
+    "file": "assets/scripts/game/Serializer.js",
+    "uuid": "0e825bc9-b6fd-4aea-a502-b5f3e337b73d",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "SettingInfoFooterController",
+    "file": "assets/scripts/game/SettingInfoFooterController.js",
+    "uuid": "06e65ae9-6335-4d1d-b0d1-d1edaf96397f",
+    "imports": [
+      "BVFramework",
+      "Preference",
+      "UIAppearanceHelper",
+      "Utils"
+    ],
+    "replacements": 4
+  },
+  {
+    "name": "SettingMenuAudioConstant",
+    "file": "assets/scripts/game/SettingMenuAudioConstant.js",
+    "uuid": "a27ec8ef-892c-45f8-b924-6bee3660e96c",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "SettingMenuButtonHelper",
+    "file": "assets/scripts/game/SettingMenuButtonHelper.js",
+    "uuid": "1ddf556a-190f-4e8a-a6a3-c622f1781570",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "SettingMenuController",
+    "file": "assets/scripts/game/SettingMenuController.js",
+    "uuid": "fba91e89-316a-4988-bda7-e5f9dfa789cd",
+    "imports": [
+      "BVFramework",
+      "CanvasResizeBroadcaster",
+      "HitPassThrough",
+      "Utils"
+    ],
+    "replacements": 4
+  },
+  {
+    "name": "SettingMenuHandlers",
+    "file": "assets/scripts/game/SettingMenuHandlers.js",
+    "uuid": "e4a87fdd-206b-4c4f-9a2a-e4d40419b4f9",
+    "imports": [
+      "AnalyticsHelper",
+      "LaunchConfig",
+      "Utils"
+    ],
+    "replacements": 3
+  },
+  {
+    "name": "SettingMenuHelper",
+    "file": "assets/scripts/game/SettingMenuHelper.js",
+    "uuid": "35d29337-56e7-4c16-a8e6-e20468a361ba",
+    "imports": [
+      "BVFramework",
+      "GameEventHandler",
+      "Preference",
+      "SettingInfoFooterController",
+      "SettingMenuButtonHelper",
+      "UIAudioHelper",
+      "Utils"
+    ],
+    "replacements": 7
+  },
+  {
+    "name": "SettingSliderNum",
+    "file": "assets/scripts/game/SettingSliderNum.js",
+    "uuid": "89028239-be29-4080-9c14-618fb420aa13",
+    "imports": [
+      "Utils"
+    ],
+    "replacements": 1
+  },
+  {
+    "name": "SettingSliderSingleNum",
+    "file": "assets/scripts/game/SettingSliderSingleNum.js",
+    "uuid": "449bfb72-43af-4606-a61b-1eb6bb3d15b6",
+    "imports": [
+      "Utils"
+    ],
+    "replacements": 1
+  },
+  {
+    "name": "SettingSliderSingle",
+    "file": "assets/scripts/game/SettingSliderSingle.js",
+    "uuid": "41cdfcb4-13d1-4a0b-b2a2-95c4f27fb899",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "SettingSlider",
+    "file": "assets/scripts/game/SettingSlider.js",
+    "uuid": "35763f29-610f-4489-bb1f-f0a14da9a64a",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "SettingTurboSpinButton",
+    "file": "assets/scripts/game/SettingTurboSpinButton.js",
+    "uuid": "eaed4ef9-6c10-4b7f-af5c-d801dec603f2",
+    "imports": [
+      "GenericSettingButton",
+      "TurboButtonEffect",
+      "UIAppearanceHelper",
+      "Utils"
+    ],
+    "replacements": 4
+  },
+  {
+    "name": "ShakeEffect",
+    "file": "assets/scripts/game/ShakeEffect.js",
+    "uuid": "0c453790-8cb8-464f-929c-8282fc71920b",
+    "imports": [
+      "Utils"
+    ],
+    "replacements": 1
+  },
+  {
+    "name": "SinglePayoutModel",
+    "file": "assets/scripts/game/SinglePayoutModel.js",
+    "uuid": "029b105d-c3c4-4ce1-911e-397f07128161",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "SkipHandler",
+    "file": "assets/scripts/game/SkipHandler.js",
+    "uuid": "fcd5e15c-dd3c-48e9-b210-43f515f7eba9",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "SliderEx",
+    "file": "assets/scripts/game/SliderEx.js",
+    "uuid": "dbb331fe-5ecd-43c3-bc6d-5092c2d65e83",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "SlotAnalyticsEnum",
+    "file": "assets/scripts/game/SlotAnalyticsEnum.js",
+    "uuid": "c270f829-20fc-48c0-9188-6099406ea9a7",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "SlotAnalyticsHelper",
+    "file": "assets/scripts/game/SlotAnalyticsHelper.js",
+    "uuid": "4d76941c-f1ea-4c96-8ce8-118a5e0538ad",
+    "imports": [
+      "AnalyticsHelper"
+    ],
+    "replacements": 1
+  },
+  {
+    "name": "SlotBackgroundController",
+    "file": "assets/scripts/game/SlotBackgroundController.js",
+    "uuid": "5fef9028-1ae4-41c2-9fb2-5d2b63b7faf9",
+    "imports": [
+      "GUtils"
+    ],
+    "replacements": 1
+  },
+  {
+    "name": "SlotCallbackHandler",
+    "file": "assets/scripts/game/SlotCallbackHandler.js",
+    "uuid": "8408dc72-5158-474a-82b1-dbbdcf2ed818",
+    "imports": [
+      "AudioManager",
+      "GDataSource",
+      "GSlotTransactionModel",
+      "GUtils",
+      "GeneralAudio",
+      "SlotProperties",
+      "SlotStateMachine"
+    ],
+    "replacements": 7
+  },
+  {
+    "name": "SlotController.spec",
+    "file": "assets/scripts/game/SlotController.spec.js",
+    "uuid": "90fc4c90-0221-4bd7-8a3e-b654bd41e6d4",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "SlotController",
+    "file": "assets/scripts/game/SlotController.js",
+    "uuid": "fbce8eff-cb62-4825-afc5-3c82c9bd9223",
+    "imports": [
+      "AudioManager",
+      "GConstants",
+      "GDataSource",
+      "GeneralAudio",
+      "HorizontalMultiplierHandler",
+      "NodePoolHandler",
+      "NormalSlotHandler",
+      "SlotProperties",
+      "SlotStateMachine",
+      "SymbolImageHandler"
+    ],
+    "replacements": 11
+  },
+  {
+    "name": "SlotDataHandler",
+    "file": "assets/scripts/game/SlotDataHandler.js",
+    "uuid": "c92e655f-96bd-4871-9972-254682a30320",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "SlotGameConstants",
+    "file": "assets/scripts/game/SlotGameConstants.js",
+    "uuid": "d7af7ca3-d0ec-4ca9-96b4-3f6fbd112a8f",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "SlotGameTools",
+    "file": "assets/scripts/game/SlotGameTools.js",
+    "uuid": "344eb8b2-532d-43c1-be46-3a0ac580dd61",
+    "imports": [
+      "GameEventHandler"
+    ],
+    "replacements": 1
+  },
+  {
+    "name": "SlotGenerator",
+    "file": "assets/scripts/game/SlotGenerator.js",
+    "uuid": "21387e2e-667e-474a-a673-9cde65bb3410",
+    "imports": [
+      "SlotScrollerController",
+      "SlotView"
+    ],
+    "replacements": 2
+  },
+  {
+    "name": "SlotHandler",
+    "file": "assets/scripts/game/SlotHandler.js",
+    "uuid": "c059b303-e8c9-41db-82fa-413ab72b445f",
+    "imports": [
+      "GSlotHelper",
+      "GSlotItem",
+      "GSlotItemPool",
+      "GSlotView",
+      "SlotDataHandler",
+      "SlotGenerator",
+      "SlotHelper",
+      "SlotProperties",
+      "Utils"
+    ],
+    "replacements": 9
+  },
+  {
+    "name": "SlotHelper",
+    "file": "assets/scripts/game/SlotHelper.js",
+    "uuid": "f967c254-a600-4f79-9c5a-e04d3cd51063",
+    "imports": [
+      "BaseScroller",
+      "DefaultStartScroller",
+      "DefaultStopScroller",
+      "SlotDataHandler",
+      "SlotItem",
+      "SlotItemHandler",
+      "SlotItemPool"
+    ],
+    "replacements": 7
+  },
+  {
+    "name": "SlotItemHandler",
+    "file": "assets/scripts/game/SlotItemHandler.js",
+    "uuid": "cbfb0736-8a0b-4ef2-81c2-73a6d8374c5e",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "SlotItemPool",
+    "file": "assets/scripts/game/SlotItemPool.js",
+    "uuid": "4cb49b73-1b96-44cb-a409-82149c9810ca",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "SlotItem",
+    "file": "assets/scripts/game/SlotItem.js",
+    "uuid": "cba1d27c-2872-4096-b031-0afca5b34fae",
+    "imports": [
+      "SlotSymbol"
+    ],
+    "replacements": 1
+  },
+  {
+    "name": "SlotProperties",
+    "file": "assets/scripts/game/SlotProperties.js",
+    "uuid": "a6799ecc-b1aa-4679-92db-75ec0d7cc5eb",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "SlotScrollerController.spec",
+    "file": "assets/scripts/game/SlotScrollerController.spec.js",
+    "uuid": "e08afe08-e419-4051-a8ac-6177fa3b3e50",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "SlotScrollerController",
+    "file": "assets/scripts/game/SlotScrollerController.js",
+    "uuid": "3383a8a8-8221-4238-a0bd-bb6434137b00",
+    "imports": [
+      "AutomationDecorator",
+      "SlotScrollerController.spec"
+    ],
+    "replacements": 2
+  },
+  {
+    "name": "SlotStateMachine",
+    "file": "assets/scripts/game/SlotStateMachine.js",
+    "uuid": "f1d5326a-4b98-4655-bb4d-0b3d09027c0d",
+    "imports": [
+      "Utils"
+    ],
+    "replacements": 1
+  },
+  {
+    "name": "SlotSymbol",
+    "file": "assets/scripts/game/SlotSymbol.js",
+    "uuid": "95c9e88c-8a18-493d-95f4-4330370f8b99",
+    "imports": [
+      "BVFramework"
+    ],
+    "replacements": 1
+  },
+  {
+    "name": "SlotSystemModel",
+    "file": "assets/scripts/game/SlotSystemModel.js",
+    "uuid": "b8e48ab7-3a54-4482-9a99-fdfaa282ded9",
+    "imports": [
+      "Protoutils",
+      "SystemModel",
+      "WinThresholdsModel"
+    ],
+    "replacements": 3
+  },
+  {
+    "name": "SlotTintController",
+    "file": "assets/scripts/game/SlotTintController.js",
+    "uuid": "0573f817-8ab9-468b-965e-bb923dbbf679",
+    "imports": [
+      "GConstants",
+      "SlotProperties"
+    ],
+    "replacements": 2
+  },
+  {
+    "name": "SlotTransactionModel",
+    "file": "assets/scripts/game/SlotTransactionModel.js",
+    "uuid": "d5629b0a-80c4-4ad7-a66b-38cc679339bd",
+    "imports": [
+      "BetRepository",
+      "Protoutils",
+      "TransactionModel",
+      "WinLinesModel",
+      "WinValuesModel"
+    ],
+    "replacements": 5
+  },
+  {
+    "name": "SlotView",
+    "file": "assets/scripts/game/SlotView.js",
+    "uuid": "dd04ebbb-c90a-48c7-8530-4bf42d40e8e1",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "SoundButton",
+    "file": "assets/scripts/game/SoundButton.js",
+    "uuid": "47f2aa85-2410-4289-88e2-1bf4aa0798ef",
+    "imports": [
+      "GenericSettingButton"
+    ],
+    "replacements": 1
+  },
+  {
+    "name": "SpaceBarInterrupter",
+    "file": "assets/scripts/game/SpaceBarInterrupter.js",
+    "uuid": "676ca8d2-7247-4036-89b2-07fde4c84ddc",
+    "imports": [
+      "BVFramework"
+    ],
+    "replacements": 1
+  },
+  {
+    "name": "SpinButtonController.spec",
+    "file": "assets/scripts/game/SpinButtonController.spec.js",
+    "uuid": "57eb79d8-155a-4160-8535-b5882ec67922",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "SpinButtonController",
+    "file": "assets/scripts/game/SpinButtonController.js",
+    "uuid": "43d129fc-6b50-489c-9bc1-bbb42d8c02c4",
+    "imports": [
+      "ButtonHitTest",
+      "SettingMenuHelper",
+      "SlotAnalyticsEnum"
+    ],
+    "replacements": 3
+  },
+  {
+    "name": "SpinConfigHandler",
+    "file": "assets/scripts/game/SpinConfigHandler.js",
+    "uuid": "636ec1bd-2f6b-4e7d-a757-66bee41eabde",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "SpinOptionsButton",
+    "file": "assets/scripts/game/SpinOptionsButton.js",
+    "uuid": "3ee68a86-c58f-46de-af96-54ab0779b7d9",
+    "imports": [
+      "GenericSettingButton"
+    ],
+    "replacements": 1
+  },
+  {
+    "name": "SpineConfigHandler",
+    "file": "assets/scripts/game/SpineConfigHandler.js",
+    "uuid": "c4c2533b-332a-4682-b0d1-4dc79094ef84",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "SureWinController",
+    "file": "assets/scripts/game/SureWinController.js",
+    "uuid": "2b5c8599-9f8c-4232-b9ae-8ea48b2faf85",
+    "imports": [
+      "AudioManager",
+      "Easing",
+      "GeneralAudio",
+      "Utils"
+    ],
+    "replacements": 4
+  },
+  {
+    "name": "SureWinModel",
+    "file": "assets/scripts/game/SureWinModel.js",
+    "uuid": "0be59163-1bf6-4172-98a6-99253372f8df",
+    "imports": [
+      "BVFramework"
+    ],
+    "replacements": 1
+  },
+  {
+    "name": "SymbolBounceController",
+    "file": "assets/scripts/game/SymbolBounceController.js",
+    "uuid": "d5c913d9-a374-4250-975b-b14a918d0e68",
+    "imports": [
+      "SlotProperties"
+    ],
+    "replacements": 1
+  },
+  {
+    "name": "SymbolImageHandler",
+    "file": "assets/scripts/game/SymbolImageHandler.js",
+    "uuid": "393811b6-6cfb-4e11-8bb1-d2511ffcbd68",
+    "imports": [
+      "SlotProperties"
+    ],
+    "replacements": 1
+  },
+  {
+    "name": "SymbolPayoutController",
+    "file": "assets/scripts/game/SymbolPayoutController.js",
+    "uuid": "7c05a962-e8e9-4210-9f86-3a7c5b6161d3",
+    "imports": [
+      "PopOutItemHandler",
+      "SinglePayoutModel",
+      "SymbolPayoutPanelGenerator",
+      "Utils"
+    ],
+    "replacements": 4
+  },
+  {
+    "name": "SymbolPayoutPanelGenerator",
+    "file": "assets/scripts/game/SymbolPayoutPanelGenerator.js",
+    "uuid": "b48074bb-c19c-4dc8-a690-20fc2440d7c8",
+    "imports": [
+      "ButtonController"
+    ],
+    "replacements": 1
+  },
+  {
+    "name": "SymbolSpineController",
+    "file": "assets/scripts/game/SymbolSpineController.js",
+    "uuid": "138c9b39-9136-4770-b18a-5aafe6590175",
+    "imports": [
+      "Utils"
+    ],
+    "replacements": 1
+  },
+  {
+    "name": "SystemFeatureHandler",
+    "file": "assets/scripts/game/SystemFeatureHandler.js",
+    "uuid": "c9080abd-ee55-4cfe-9a8f-c80e9639f262",
+    "imports": [
+      "GameEventHandler",
+      "SlotAnalyticsEnum",
+      "Utils"
+    ],
+    "replacements": 3
+  },
+  {
+    "name": "SystemModel",
+    "file": "assets/scripts/game/SystemModel.js",
+    "uuid": "daa8e6e5-5de2-47c9-a1b9-ab0a21f937b4",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "TabBarController",
+    "file": "assets/scripts/game/TabBarController.js",
+    "uuid": "b2f7098e-02f7-4ec5-9b4a-8df0eefe51cc",
+    "imports": [
+      "TabBar",
+      "TabBarItem",
+      "TransitionContext",
+      "ViewController"
+    ],
+    "replacements": 4
+  },
+  {
+    "name": "TabBarItem",
+    "file": "assets/scripts/game/TabBarItem.js",
+    "uuid": "cd0fb9b8-2d00-4454-be4b-cd695e4ac1a3",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "TabBar",
+    "file": "assets/scripts/game/TabBar.js",
+    "uuid": "b8f74dfa-7d87-4d9e-bcaa-bed9d5b6a20b",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "TimedWinRollBaseController",
+    "file": "assets/scripts/game/TimedWinRollBaseController.js",
+    "uuid": "12aa384e-de97-4bea-852f-626a6bb6cffb",
+    "imports": [
+      "NumberDisplayInterface"
+    ],
+    "replacements": 1
+  },
+  {
+    "name": "TimedWinRollController",
+    "file": "assets/scripts/game/TimedWinRollController.js",
+    "uuid": "bbc6ce2d-0497-4543-beab-4d4e4eb4ed9a",
+    "imports": [
+      "NumberDisplayController",
+      "TimedWinRollBaseController"
+    ],
+    "replacements": 2
+  },
+  {
+    "name": "TimedWinRollCurveController",
+    "file": "assets/scripts/game/TimedWinRollCurveController.js",
+    "uuid": "ac3b0132-d509-4cb5-919e-ed13e83ac487",
+    "imports": [
+      "NumberCurvedController",
+      "TimedWinRollBaseController"
+    ],
+    "replacements": 2
+  },
+  {
+    "name": "TimedWinRollLabelController",
+    "file": "assets/scripts/game/TimedWinRollLabelController.js",
+    "uuid": "aa236d0b-d28d-431d-bbdf-cd0ba576fca0",
+    "imports": [
+      "NumberLabelController",
+      "TimedWinRollBaseController"
+    ],
+    "replacements": 2
+  },
+  {
+    "name": "TotalWinController.spec",
+    "file": "assets/scripts/game/TotalWinController.spec.js",
+    "uuid": "fca99354-817b-403c-bdc5-08c2293eacaa",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "TransactionModel",
+    "file": "assets/scripts/game/TransactionModel.js",
+    "uuid": "54c928bd-19e3-4ad4-9b6a-2085387e1217",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "TransactionStateMachineHandler",
+    "file": "assets/scripts/game/TransactionStateMachineHandler.js",
+    "uuid": "c42f820d-6f86-4cc8-94c0-ecb9cd4a5722",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "TransitionContext",
+    "file": "assets/scripts/game/TransitionContext.js",
+    "uuid": "9fd10af9-485f-4063-b562-28f24583e7d1",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "TransitionEnum",
+    "file": "assets/scripts/game/TransitionEnum.js",
+    "uuid": "ba325bda-9836-4caf-9140-1ab80fb68447",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "Transitions",
+    "file": "assets/scripts/game/Transitions.js",
+    "uuid": "50983867-7545-43c6-9b1a-9906bd5ccc17",
+    "imports": [
+      "AudioManager",
+      "BGMHandler",
+      "GDataSource",
+      "GSlotTransactionModel",
+      "GUtils",
+      "GameEventHandler",
+      "GameUtils",
+      "GeneralAudio",
+      "InfoboardController",
+      "MainSceneHolderHandler",
+      "NotifyHelper",
+      "SettingMenuHandlers",
+      "SettingMenuHelper",
+      "SpaceBarInterrupter",
+      "Utils"
+    ],
+    "replacements": 15
+  },
+  {
+    "name": "TurboButtonEffect",
+    "file": "assets/scripts/game/TurboButtonEffect.js",
+    "uuid": "5e837bc4-1025-408f-83b4-e6168eec6b7e",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "TweaksConfig",
+    "file": "assets/scripts/game/TweaksConfig.js",
+    "uuid": "0602b992-4343-4166-b856-fb285c26d49b",
+    "imports": [
+      "CreatorTweaks",
+      "GamePreference",
+      "Printer",
+      "QuitGame",
+      "RtConfig",
+      "TweaksData",
+      "Utils"
+    ],
+    "replacements": 7
+  },
+  {
+    "name": "TweaksData",
+    "file": "assets/scripts/game/TweaksData.js",
+    "uuid": "b0089c54-7504-4b89-95de-6662a4edd086",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "UIAppearanceHelper",
+    "file": "assets/scripts/game/UIAppearanceHelper.js",
+    "uuid": "f4549565-1e5c-4e2f-8c3b-57b878ae1660",
+    "imports": [
+      "BACKUP_DATA"
+    ],
+    "replacements": 1
+  },
+  {
+    "name": "UIAudioConstant",
+    "file": "assets/scripts/game/UIAudioConstant.js",
+    "uuid": "69d4dc4f-287e-4255-97ad-cff18a38b3b6",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "UIAudioHelper",
+    "file": "assets/scripts/game/UIAudioHelper.js",
+    "uuid": "57810aac-c44f-4867-844b-3a675b4bab44",
+    "imports": [
+      "BVFramework",
+      "UIAudioConstant",
+      "Utils"
+    ],
+    "replacements": 3
+  },
+  {
+    "name": "UIKitUtils",
+    "file": "assets/scripts/game/UIKitUtils.js",
+    "uuid": "b30455dd-cd18-4336-b24b-0aa58b67a793",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "UIKit",
+    "file": "assets/scripts/game/UIKit.js",
+    "uuid": "cfcac434-869c-4ecc-abe1-d5834d4416e4",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "UIStateMachine",
+    "file": "assets/scripts/game/UIStateMachine.js",
+    "uuid": "c32dc872-5682-49e9-8811-c3e4a1a20ee6",
+    "imports": [
+      "UIState"
+    ],
+    "replacements": 1
+  },
+  {
+    "name": "UIState",
+    "file": "assets/scripts/game/UIState.js",
+    "uuid": "4267cae2-6fc6-4464-b3cf-b4570e4edee2",
+    "imports": [
+      "GeneralSlotTemplate",
+      "Utils"
+    ],
+    "replacements": 2
+  },
+  {
+    "name": "Utils",
+    "file": "assets/scripts/game/Utils.js",
+    "uuid": "037550e3-d3f5-4541-bcfb-ac5b91ae5246",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "ViewControllerTransition",
+    "file": "assets/scripts/game/ViewControllerTransition.js",
+    "uuid": "8e202efc-d4a0-4144-8c55-c5edcd590f5e",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "ViewController",
+    "file": "assets/scripts/game/ViewController.js",
+    "uuid": "ef8abf33-939f-4dd4-b117-d0cdae866454",
+    "imports": [
+      "UIKit",
+      "UIKitUtils"
+    ],
+    "replacements": 2
+  },
+  {
+    "name": "VoxHandler",
+    "file": "assets/scripts/game/VoxHandler.js",
+    "uuid": "86eb7604-70f1-4332-839c-7ec882654d9d",
+    "imports": [
+      "AudioManager",
+      "GeneralAudio"
+    ],
+    "replacements": 2
+  },
+  {
+    "name": "WebSocketHandler",
+    "file": "assets/scripts/game/WebSocketHandler.js",
+    "uuid": "d571c75f-8faa-4732-a1dd-c8023cd909c6",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "WildCollectController",
+    "file": "assets/scripts/game/WildCollectController.js",
+    "uuid": "63946546-e5cf-4c12-8e1c-97b41de42db1",
+    "imports": [
+      "DiscoBallController",
+      "GUtils",
+      "Utils"
+    ],
+    "replacements": 3
+  },
+  {
+    "name": "WildEffectController",
+    "file": "assets/scripts/game/WildEffectController.js",
+    "uuid": "4312f01d-9afb-4c8b-96fe-7e199967081d",
+    "imports": [
+      "GUtils",
+      "SlotProperties",
+      "SlotTintController",
+      "Utils",
+      "WildItemController"
+    ],
+    "replacements": 5
+  },
+  {
+    "name": "WildItemController",
+    "file": "assets/scripts/game/WildItemController.js",
+    "uuid": "496e1197-4d7e-4925-9ae6-21f3e3fe875c",
+    "imports": [
+      "GConstants",
+      "SlotProperties",
+      "SpineConfigHandler",
+      "Utils"
+    ],
+    "replacements": 4
+  },
+  {
+    "name": "WinHighlight.spec",
+    "file": "assets/scripts/game/WinHighlight.spec.js",
+    "uuid": "7a33c28c-ad36-41ae-9192-0b672038bc10",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "WinLinesModel",
+    "file": "assets/scripts/game/WinLinesModel.js",
+    "uuid": "24a5e5b3-b4af-4f91-bd95-2b2e1bd09015",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "WinRollBaseController",
+    "file": "assets/scripts/game/WinRollBaseController.js",
+    "uuid": "adab7b71-7190-4eb0-9e8d-0a5686c2b98e",
+    "imports": [
+      "NumberDisplayInterface"
+    ],
+    "replacements": 1
+  },
+  {
+    "name": "WinRollController",
+    "file": "assets/scripts/game/WinRollController.js",
+    "uuid": "00616fb1-6eff-48fe-a00c-c17a966dd918",
+    "imports": [
+      "NumberDisplayController",
+      "WinRollBaseController"
+    ],
+    "replacements": 2
+  },
+  {
+    "name": "WinRollCurveController",
+    "file": "assets/scripts/game/WinRollCurveController.js",
+    "uuid": "a210ce16-5c27-4098-a6dd-c0a771e4fdf4",
+    "imports": [
+      "NumberCurvedController",
+      "WinRollBaseController"
+    ],
+    "replacements": 2
+  },
+  {
+    "name": "WinRollLabelController",
+    "file": "assets/scripts/game/WinRollLabelController.js",
+    "uuid": "f7e1d881-190e-40f0-a175-a0cad810c354",
+    "imports": [
+      "NumberLabelController",
+      "WinRollBaseController"
+    ],
+    "replacements": 2
+  },
+  {
+    "name": "WinThresholdsModel",
+    "file": "assets/scripts/game/WinThresholdsModel.js",
+    "uuid": "43fa7929-aee1-4b5c-ae1f-60386b22049c",
+    "imports": [
+      "APIEncryptor",
+      "Protoutils",
+      "Utils"
+    ],
+    "replacements": 3
+  },
+  {
+    "name": "WinValuesModel",
+    "file": "assets/scripts/game/WinValuesModel.js",
+    "uuid": "501f6453-7e1f-4b54-89d0-27f63e9f9e06",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "XHRFactory",
+    "file": "assets/scripts/game/XHRFactory.js",
+    "uuid": "f3dd4866-8812-474a-aacc-573c76a975a0",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "XHRHandler",
+    "file": "assets/scripts/game/XHRHandler.js",
+    "uuid": "7792626c-1798-432f-935b-cca17cf6a661",
+    "imports": [],
+    "replacements": 0
+  },
+  {
+    "name": "XHRHelper",
+    "file": "assets/scripts/game/XHRHelper.js",
+    "uuid": "d29ea4c0-a6a1-4208-b2ba-bbfb07d313bf",
+    "imports": [],
+    "replacements": 0
+  }
+]

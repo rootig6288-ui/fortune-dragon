@@ -1,0 +1,26 @@
+[
+  {
+    "__type__": "cc.SpriteAtlas",
+    "_name": "blur_symbol.plist",
+    "_spriteFrames": {
+      "h1_coins_blur": {
+        "__uuid__": "cbbf2d26-299c-4fff-a766-ffdc9b54d5fc"
+      },
+      "h2_ribbon_blur": {
+        "__uuid__": "13769064-d3e7-4117-8c98-ebc2c2ba1a85"
+      },
+      "h3_firecracker_blur": {
+        "__uuid__": "216cf980-6584-48c5-9b82-828f6bc6cb29"
+      },
+      "h4_lantern_blur": {
+        "__uuid__": "cc0806bf-e89d-4a5a-98eb-f4fcd319f15f"
+      },
+      "h5_angbao_blur": {
+        "__uuid__": "044fcd81-1c5c-410b-82b7-3f30936493dc"
+      },
+      "h6_ingot_blur": {
+        "__uuid__": "a28338e6-4f79-4c78-9fef-1ec720ed9597"
+      }
+    }
+  }
+]

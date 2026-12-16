@@ -1,0 +1,16 @@
+{
+  "asset": {
+    "static": [
+      "length",
+      "prototype",
+      "defaultType",
+      "name"
+    ],
+    "methods": {
+      "constructor": "class extends s{useRawfile(){return!1}dests(){return[this._assetdb._uuidToImportPathNoExt(this.uuid)+\".json\"]}import(s,t){this._assetdb.copyAssetToLibrary(this.uuid,s),t&&t()}static defaultType(){return\"asset\"}}",
+      "useRawfile": "useRawfile(){return!1}",
+      "dests": "dests(){return[this._assetdb._uuidToImportPathNoExt(this.uuid)+\".json\"]}",
+      "import": "import(s,t){this._assetdb.copyAssetToLibrary(this.uuid,s),t&&t()}"
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "passed": true,
+  "renderedScenarios": 24,
+  "symbolPopups": 7,
+  "lifecycleCases": 6,
+  "checks": [
+    {
+      "name": "24 rendered scenarios and wallet conservation",
+      "passed": true
+    },
+    {
+      "name": "Wild accumulation cap and cleanup",
+      "passed": true
+    },
+    {
+      "name": "Adjacent payout threshold dispatch",
+      "passed": true
+    },
+    {
+      "name": "Free exit resets effects and audio",
+      "passed": true
+    },
+    {
+      "name": "Seven actual symbol popups and native keyboard blocking",
+      "passed": true
+    },
+    {
+      "name": "Refresh and auto-stop boundaries",
+      "passed": true
+    },
+    {
+      "name": "Production local free data, cumulative zero-win final and grouped history",
+      "passed": true
+    },
+    {
+      "name": "Real History Replay All binary route and automatic exit",
+      "passed": true
+    },
+    {
+      "name": "History migration and original source inventory",
+      "passed": true
+    }
+  ],
+  "scope": "Finite declared source-led functional paths; not statement-level coverage of all dynamic branches"
+}

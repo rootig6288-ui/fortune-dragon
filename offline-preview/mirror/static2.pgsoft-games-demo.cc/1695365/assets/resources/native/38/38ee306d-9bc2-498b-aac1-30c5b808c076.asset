@@ -1,0 +1,30 @@
+[
+  {
+    "__type__": "cc.SpriteFrame",
+    "content": {
+      "name": "ui_reel_sweep_add_00",
+      "rect": [
+        1049,
+        447,
+        326,
+        266
+      ],
+      "offset": [
+        -4,
+        176
+      ],
+      "originalSize": [
+        352,
+        666
+      ],
+      "rotated": 1,
+      "capInsets": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "texture": "c9571d8b-e4ca-404d-86ba-d157ac4e465c"
+    }
+  }
+]

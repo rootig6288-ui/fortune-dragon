@@ -1,0 +1,203 @@
+{
+  "changes": [
+    {
+      "name": "GridView",
+      "parentCallsNormalized": 2
+    },
+    {
+      "name": "SureWinController",
+      "parentCallsNormalized": 1
+    },
+    {
+      "name": "MultiplierController",
+      "parentCallsNormalized": 1
+    },
+    {
+      "name": "PaySelectEffectController",
+      "parentCallsNormalized": 1
+    },
+    {
+      "name": "PaySelectItem",
+      "parentCallsNormalized": 2
+    },
+    {
+      "name": "PopOutTintController",
+      "parentCallsNormalized": 1
+    },
+    {
+      "name": "SettingTurboSpinButton",
+      "parentCallsNormalized": 1
+    },
+    {
+      "name": "SlotBackgroundController",
+      "parentCallsNormalized": 1
+    },
+    {
+      "name": "SymbolBounceController",
+      "parentCallsNormalized": 1
+    },
+    {
+      "name": "SymbolSpineController",
+      "parentCallsNormalized": 1
+    },
+    {
+      "name": "LabelLocalized",
+      "tooltips": 1
+    },
+    {
+      "name": "LabelTheme",
+      "tooltips": 6
+    },
+    {
+      "name": "NumberCurvedController",
+      "tooltips": 1
+    },
+    {
+      "name": "SettingMenuController",
+      "automaticScriptClassName": true
+    },
+    {
+      "name": "AnimParticleSystem",
+      "tooltips": 45
+    },
+    {
+      "name": "ButtonTheme",
+      "tooltips": 3
+    },
+    {
+      "name": "InfoboardMessageController",
+      "tooltips": 16,
+      "parentCallsNormalized": 1
+    },
+    {
+      "name": "NormalSlotHandler",
+      "tooltips": 1
+    },
+    {
+      "name": "NumberDisplayController",
+      "tooltips": 27
+    },
+    {
+      "name": "NumberDisplayInterface",
+      "tooltips": 3
+    },
+    {
+      "name": "BackgroundController",
+      "parentCallsNormalized": 1
+    },
+    {
+      "name": "BaseBigWinController",
+      "parentCallsNormalized": 1
+    },
+    {
+      "name": "BaseBonusLoadingController",
+      "parentCallsNormalized": 1
+    },
+    {
+      "name": "BaseListViewCell",
+      "parentCallsNormalized": 1
+    },
+    {
+      "name": "BaseTotalWinController",
+      "parentCallsNormalized": 2
+    },
+    {
+      "name": "BookView",
+      "parentCallsNormalized": 1
+    },
+    {
+      "name": "FooterController",
+      "parentCallsNormalized": 1
+    },
+    {
+      "name": "FreeSpinRemainingController",
+      "parentCallsNormalized": 1
+    },
+    {
+      "name": "GenericSettingButton",
+      "parentCallsNormalized": 1
+    },
+    {
+      "name": "IdleState",
+      "parentCallsNormalized": 1
+    },
+    {
+      "name": "InfoboardController",
+      "parentCallsNormalized": 1
+    },
+    {
+      "name": "NodePoolHandler",
+      "parentCallsNormalized": 2
+    },
+    {
+      "name": "PayLineNumberItemController",
+      "parentCallsNormalized": 1
+    },
+    {
+      "name": "PopOutItem",
+      "parentCallsNormalized": 1
+    },
+    {
+      "name": "PopOutItemHandler",
+      "parentCallsNormalized": 1
+    },
+    {
+      "name": "PrizeState",
+      "parentCallsNormalized": 1
+    },
+    {
+      "name": "RequestApiState",
+      "parentCallsNormalized": 1
+    },
+    {
+      "name": "ResultState",
+      "parentCallsNormalized": 2
+    },
+    {
+      "name": "SettingInfoFooterController",
+      "parentCallsNormalized": 1,
+      "automaticScriptClassName": {
+        "decorator": "H",
+        "constructor": "Y"
+      }
+    },
+    {
+      "name": "SettingSliderSingle",
+      "parentCallsNormalized": 1
+    },
+    {
+      "name": "SlotController",
+      "parentCallsNormalized": 1
+    },
+    {
+      "name": "SpinButtonController",
+      "parentCallsNormalized": 1
+    },
+    {
+      "name": "Transitions",
+      "parentCallsNormalized": 3
+    }
+  ],
+  "scope": "Equivalent cleanup calls, all boolean tooltip metadata, script class registration and Editor helper descriptor preservation",
+  "hostGlobalGuard": [
+    {
+      "file": "assets/plugins/OriginalHost.js",
+      "bodySha256": "563464a18ad46cc90f656242d02ebc64812d73a0441eb29c5de549cf0c9ed57b"
+    },
+    {
+      "file": "offline-preview/creator-host.js",
+      "bodySha256": "563464a18ad46cc90f656242d02ebc64812d73a0441eb29c5de549cf0c9ed57b"
+    }
+  ],
+  "constructorFixes": [
+    {
+      "name": "SlotView",
+      "constructor": "Q",
+      "parameters": [
+        "S",
+        "f"
+      ],
+      "source": "Observed via actual cc.Class registration proxy"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "sourceProject": "E:\\Project\\fortune-dragon",
+  "passed": true,
+  "defaultLanguage": "en",
+  "canonicalEntry": "/?l=en",
+  "platforms": [
+    "web-desktop",
+    "web-mobile"
+  ],
+  "startupTests": {
+    "passed": true,
+    "checks": [
+      "default English and canonical root URL",
+      "explicit language retained; other URL overrides discarded",
+      "framework parameter model uses internal defaults",
+      "API origin is local",
+      "remote API/asset/unknown URLs translated to local",
+      "fetch and XHR delegate only same-origin HTTP requests",
+      "standard render entry visits scene and reports draw calls",
+      "local view handshake preserves ordinary game error events"
+    ]
+  },
+  "hookTests": {
+    "passed": true,
+    "oldListenerRemoved": true,
+    "poisonedRequireCacheBypassed": true,
+    "results": [
+      {
+        "platform": "web-desktop",
+        "hook": "build-finished",
+        "rootEntrypoint": true,
+        "adapterSynchronized": true,
+        "contentVersion": true
+      },
+      {
+        "platform": "web-mobile",
+        "hook": "build-finished",
+        "rootEntrypoint": true,
+        "adapterSynchronized": true,
+        "contentVersion": true
+      }
+    ],
+    "scope": "Real extension load/register/build-finished callback and packaging applied to existing Creator compiler outputs; not a new engine compilation"
+  },
+  "fullCreatorCompile": {
+    "completed": true,
+    "engine": "Cocos Creator 2.4.14",
+    "source": "E:\\Project\\fortune-dragon",
+    "isolatedProject": "E:\\Project\\fortune-dragon\\.build-validation\\project",
+    "output": "E:\\Project\\fortune-dragon\\build\\web-desktop",
+    "exitCode": 0,
+    "packaging": {
+      "dest": "E:\\Project\\fortune-dragon\\.build-validation\\project\\build\\web-desktop",
+      "assets": 2846,
+      "packagerVersion": 2,
+      "packagerPid": 32900,
+      "packagerSha256": "b86c56d8b96061420505d903f662165630aeccdc22ed6b82800f6e3581ebf5c5",
+      "entry": "/?l=en",
+      "defaultLanguage": "en",
+      "layout": "single runtime resource bundle; no preview archive merge",
+      "source": "Creator compiled scripts and resources, original bootstrap host, browser local data",
+      "time": "2026-12-15T11:28:49.143Z"
+    }
+  },
+  "fullBuildCommand": "node tools/build-local.cjs web-desktop",
+  "runtimeVerified": true,
+  "runtimeBuildToken": "e5e1adc7fc82"
+}

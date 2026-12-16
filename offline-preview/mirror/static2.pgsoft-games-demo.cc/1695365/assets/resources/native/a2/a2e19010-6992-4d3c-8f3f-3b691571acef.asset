@@ -1,0 +1,29 @@
+[
+  {
+    "__type__": "cc.SpriteFrame",
+    "content": {
+      "name": "turbo_vfx",
+      "rect": [
+        2,
+        2,
+        109,
+        122
+      ],
+      "offset": [
+        -1,
+        0
+      ],
+      "originalSize": [
+        115,
+        126
+      ],
+      "capInsets": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "texture": "31b43671-96b0-4032-926f-482e51999927"
+    }
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "__type__": "cc.SpriteFrame",
+    "content": {
+      "name": "tw_vfx_c_btm_add_18",
+      "rect": [
+        1,
+        628,
+        337,
+        207
+      ],
+      "offset": [
+        -7,
+        4
+      ],
+      "originalSize": [
+        351,
+        241
+      ],
+      "capInsets": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "texture": "17bb3767-1bf3-4004-be7a-d5bcc10919bb"
+    }
+  }
+]

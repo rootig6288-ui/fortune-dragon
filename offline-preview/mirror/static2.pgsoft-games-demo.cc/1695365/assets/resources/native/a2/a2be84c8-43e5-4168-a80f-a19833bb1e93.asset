@@ -1,0 +1,30 @@
+[
+  {
+    "__type__": "cc.SpriteFrame",
+    "content": {
+      "name": "bns_reel_sweep_add_07",
+      "rect": [
+        755,
+        565,
+        330,
+        292
+      ],
+      "offset": [
+        -4,
+        -164
+      ],
+      "originalSize": [
+        352,
+        666
+      ],
+      "rotated": 1,
+      "capInsets": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "texture": "e3faf5ee-d2cf-41e5-b079-bbd9c7a4b05d"
+    }
+  }
+]

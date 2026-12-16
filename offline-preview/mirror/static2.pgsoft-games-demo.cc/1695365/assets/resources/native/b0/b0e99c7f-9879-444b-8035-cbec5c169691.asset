@@ -1,0 +1,29 @@
+[
+  {
+    "__type__": "cc.SpriteFrame",
+    "content": {
+      "name": "bi_discoball_spin_09",
+      "rect": [
+        1,
+        548,
+        126,
+        107
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "originalSize": [
+        146,
+        135
+      ],
+      "capInsets": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "texture": "b31e713c-a3b3-4cef-b795-6f28bbe10fb5"
+    }
+  }
+]

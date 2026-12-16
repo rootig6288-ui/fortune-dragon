@@ -1,0 +1,29 @@
+[
+  {
+    "__type__": "cc.SpriteFrame",
+    "content": {
+      "name": "setting_menu",
+      "rect": [
+        0,
+        0,
+        938,
+        608
+      ],
+      "offset": [
+        -1,
+        0
+      ],
+      "originalSize": [
+        940,
+        608
+      ],
+      "capInsets": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "texture": "75e507a6-3bc5-4aa1-89ff-8fc31c86ef0c"
+    }
+  }
+]

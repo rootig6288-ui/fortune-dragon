@@ -1,0 +1,29 @@
+[
+  {
+    "__type__": "cc.SpriteFrame",
+    "content": {
+      "name": "tw_btn_vfx_b_02_add",
+      "rect": [
+        1584,
+        1,
+        42,
+        43
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "originalSize": [
+        42,
+        43
+      ],
+      "capInsets": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "texture": "3c469e14-73dc-4660-8e9d-716410f538b1"
+    }
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "__type__": "cc.SpriteFrame",
+    "content": {
+      "name": "s_wild",
+      "rect": [
+        2,
+        3,
+        1161,
+        2045
+      ],
+      "offset": [
+        -1,
+        -1.5
+      ],
+      "originalSize": [
+        1167,
+        2048
+      ],
+      "capInsets": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "texture": "9fa0e889-565d-4715-9b40-309b68f09989"
+    }
+  }
+]

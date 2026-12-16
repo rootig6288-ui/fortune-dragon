@@ -1,0 +1,10 @@
+{
+  "name": "fortune-dragon-local-tools",
+  "private": true,
+  "scripts": {
+    "build:local": "node tools/build-local.cjs web-desktop",
+    "test:editor": "node tools/test-editor-warnings.cjs",
+    "test:startup": "node tools/test-local-startup.cjs",
+    "test:build-hook": "node tools/test-build-hook.cjs"
+  }
+}

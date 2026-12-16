@@ -1,0 +1,29 @@
+[
+  {
+    "__type__": "cc.SpriteFrame",
+    "content": {
+      "name": "bi_cloud_c",
+      "rect": [
+        1,
+        1,
+        331,
+        107
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "originalSize": [
+        331,
+        107
+      ],
+      "capInsets": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "texture": "35113d08-38ab-4486-aeb1-eddc9ef08d63"
+    }
+  }
+]
