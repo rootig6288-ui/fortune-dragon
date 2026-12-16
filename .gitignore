@@ -1,0 +1,72 @@
+# Cocos Creator caches and build outputs (regenerated locally)
+/library/
+/temp/
+/local/
+/build/
+/.build-validation/
+
+# Generated source preview files; tools/creator-preview.cjs recreates these
+/offline-preview/editor-source.js
+/preview-templates/index.html
+
+# Superseded generated assets; keep restoration source maps and audit documents
+/restoration/archive/generated-assets-v1/
+
+# Machine-specific build/runtime reports; keep input manifests and fixtures
+/restoration/runtime-*.json
+/restoration/*-runtime.json
+/restoration/*-tests.json
+/restoration/*-validation.json
+/restoration/editor-runtime-*.json
+/restoration/creator-builtin-preview.json
+/restoration/creator-runtime-link.json
+/restoration/latest-full-build.json
+/restoration/packaged-build.json
+/restoration/fresh-build-integrity.json
+
+# Node dependencies, package manager caches and test coverage
+node_modules/
+.npm/
+.pnpm-store/
+.cache/
+coverage/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.tsbuildinfo
+
+# Local environment configuration (retain shareable examples)
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+
+# Logs, temporary files and local databases
+*.log
+*.tmp
+*.temp
+*.bak
+*.orig
+*.rej
+*~
+*.swp
+*.swo
+*.sql
+*.sqlite
+
+# Debugger and IDE state
+*.sln
+*.pidb
+*.suo
+*.user
+.idea/
+.vscode/
+
+# OS-generated files
+.DS_Store
+._*
+ehthumbs.db
+Thumbs.db
+Desktop.ini

@@ -1,0 +1,70 @@
+[
+  {
+    "__type__": "cc.AnimationClip",
+    "_name": "turbo_icon_loop",
+    "_duration": 1.5,
+    "sample": 20,
+    "curveData": {
+      "paths": {
+        "turbo_effect_shadow_sprite": {
+          "props": {
+            "active": [
+              {
+                "frame": 0,
+                "value": false
+              },
+              {
+                "frame": 0.1,
+                "value": true
+              },
+              {
+                "frame": 1.5,
+                "value": false
+              }
+            ],
+            "opacity": [
+              {
+                "frame": 0.05,
+                "value": 0
+              },
+              {
+                "frame": 0.1,
+                "value": 180
+              },
+              {
+                "frame": 1.5,
+                "value": 0
+              }
+            ],
+            "scale": [
+              {
+                "frame": 0,
+                "value": {
+                  "__type__": "cc.Vec2",
+                  "x": 1.5,
+                  "y": 1.5
+                }
+              },
+              {
+                "frame": 0.1,
+                "value": {
+                  "__type__": "cc.Vec2",
+                  "x": 1.5,
+                  "y": 1.5
+                }
+              },
+              {
+                "frame": 0.75,
+                "value": {
+                  "__type__": "cc.Vec2",
+                  "x": 2.25,
+                  "y": 2.25
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+]

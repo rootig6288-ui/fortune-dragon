@@ -1,0 +1,29 @@
+[
+  {
+    "__type__": "cc.SpriteFrame",
+    "content": {
+      "name": "bi_discoball_01",
+      "rect": [
+        273,
+        1,
+        134,
+        133
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "originalSize": [
+        182,
+        169
+      ],
+      "capInsets": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "texture": "8e2ed6dc-7f6f-428e-8684-7033c79a90ce"
+    }
+  }
+]

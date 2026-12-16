@@ -1,0 +1,10 @@
+{
+  "ver": "1.1.0",
+  "uuid": "b0089c54-7504-4b89-95de-6662a4edd086",
+  "importer": "javascript",
+  "isPlugin": false,
+  "loadPluginInWeb": true,
+  "loadPluginInNative": true,
+  "loadPluginInEditor": false,
+  "subMetas": {}
+}

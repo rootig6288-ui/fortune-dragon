@@ -1,0 +1,30 @@
+[
+  {
+    "__type__": "cc.SpriteFrame",
+    "content": {
+      "name": "sb_hover_auto_add_12",
+      "rect": [
+        180,
+        415,
+        168,
+        173
+      ],
+      "offset": [
+        -1,
+        1
+      ],
+      "originalSize": [
+        226,
+        213
+      ],
+      "rotated": 1,
+      "capInsets": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "texture": "8b675926-1d86-49a3-b293-f7427b7a734a"
+    }
+  }
+]

@@ -1,0 +1,55 @@
+[
+  {
+    "__type__": "cc.Prefab",
+    "_name": "symbol_payout_controller",
+    "data": {
+      "__id__": 1
+    }
+  },
+  {
+    "__type__": "cc.Node",
+    "_name": "symbol_payout_controller",
+    "_components": [
+      {
+        "__id__": 2
+      }
+    ],
+    "_prefab": {
+      "__id__": 3
+    },
+    "_trs": {
+      "__type__": "TypedArray",
+      "ctor": "Float64Array",
+      "array": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  {
+    "__type__": "7c05ali6OlCEJ+GOnxbYWHT",
+    "popOutItem": {
+      "__uuid__": "658d890f-868f-49df-acd9-4c5edfaa19a3"
+    },
+    "popOutTint": {
+      "__uuid__": "0c2fb4f4-b76e-45ec-9667-8c8542f1f36d"
+    },
+    "node": {
+      "__id__": 1
+    }
+  },
+  {
+    "__type__": "cc.PrefabInfo",
+    "root": {
+      "__id__": 1
+    }
+  }
+]

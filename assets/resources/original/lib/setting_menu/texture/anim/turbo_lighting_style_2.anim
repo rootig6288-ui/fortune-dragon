@@ -1,0 +1,36 @@
+[
+  {
+    "__type__": "cc.AnimationClip",
+    "_name": "turbo_lighting_style_2",
+    "_duration": 0.15,
+    "sample": 20,
+    "curveData": {
+      "paths": {},
+      "props": {},
+      "comps": {
+        "cc.Sprite": {
+          "spriteFrame": [
+            {
+              "frame": 0,
+              "value": {
+                "__uuid__": "d98fae91-baad-4618-8113-b1dc0b5d3ac0"
+              }
+            },
+            {
+              "frame": 0.05,
+              "value": {
+                "__uuid__": "3c9e8b50-b0cc-4981-86d9-6c007051e1a4"
+              }
+            },
+            {
+              "frame": 0.1,
+              "value": {
+                "__uuid__": "9732d45f-bdf8-4e79-88f0-e9ee76d00b1c"
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+]

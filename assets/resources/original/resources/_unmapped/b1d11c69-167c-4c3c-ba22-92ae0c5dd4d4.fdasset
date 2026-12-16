@@ -1,0 +1,29 @@
+[
+  {
+    "__type__": "cc.SpriteFrame",
+    "content": {
+      "name": "bi_tint",
+      "rect": [
+        0,
+        0,
+        756,
+        1638
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "originalSize": [
+        756,
+        1638
+      ],
+      "capInsets": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "texture": "4c0bdaea-7393-48f8-b41a-994fbce2d96a"
+    }
+  }
+]

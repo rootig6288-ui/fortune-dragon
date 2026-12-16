@@ -1,0 +1,24 @@
+[
+  {
+    "__type__": "cc.AnimationClip",
+    "_name": "free_game_tick",
+    "_duration": 0.2777777777777778,
+    "sample": 18,
+    "curveData": {
+      "comps": {
+        "cc.Sprite": {
+          "fillRange": [
+            {
+              "frame": 0,
+              "value": 0
+            },
+            {
+              "frame": 0.2777777777777778,
+              "value": 1
+            }
+          ]
+        }
+      }
+    }
+  }
+]

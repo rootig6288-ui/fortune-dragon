@@ -1,0 +1,29 @@
+[
+  {
+    "__type__": "cc.SpriteFrame",
+    "content": {
+      "name": "ui_vfx_c_screen_11",
+      "rect": [
+        160,
+        1,
+        157,
+        412
+      ],
+      "offset": [
+        -1,
+        -43
+      ],
+      "originalSize": [
+        195,
+        598
+      ],
+      "capInsets": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "texture": "4626e8df-e0d5-49bb-ae87-cb82d69a74e0"
+    }
+  }
+]

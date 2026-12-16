@@ -1,0 +1,83 @@
+[
+  {
+    "__type__": "cc.AnimationClip",
+    "_name": "disco_ball_anim",
+    "_duration": 0.6111111111111112,
+    "sample": 18,
+    "wrapMode": 2,
+    "curveData": {
+      "comps": {
+        "cc.Sprite": {
+          "spriteFrame": [
+            {
+              "frame": 0,
+              "value": {
+                "__uuid__": "687600d5-7e14-4a31-b04c-527d2df68fcc"
+              }
+            },
+            {
+              "frame": 0.05555555555555555,
+              "value": {
+                "__uuid__": "302095f4-6d98-427c-a1e6-48ce712a8bf5"
+              }
+            },
+            {
+              "frame": 0.1111111111111111,
+              "value": {
+                "__uuid__": "f159c5c7-5f85-4361-9b40-d80fe0ba1017"
+              }
+            },
+            {
+              "frame": 0.16666666666666666,
+              "value": {
+                "__uuid__": "88a1a388-4cb0-4ad4-8ffd-f89a77fbbd98"
+              }
+            },
+            {
+              "frame": 0.2222222222222222,
+              "value": {
+                "__uuid__": "a488a82e-0b3d-4abc-af23-7a268628f2f9"
+              }
+            },
+            {
+              "frame": 0.2777777777777778,
+              "value": {
+                "__uuid__": "4097f897-6d33-4943-a407-408482e17aa1"
+              }
+            },
+            {
+              "frame": 0.3333333333333333,
+              "value": {
+                "__uuid__": "42c38781-85fa-4f7f-9c85-ff6b23659b16"
+              }
+            },
+            {
+              "frame": 0.3888888888888889,
+              "value": {
+                "__uuid__": "ba5d709c-39c5-4d19-8bbf-0c7e80c48cf1"
+              }
+            },
+            {
+              "frame": 0.4444444444444444,
+              "value": {
+                "__uuid__": "3acf8d7a-7239-474f-9c8a-05853eadf278"
+              }
+            },
+            {
+              "frame": 0.5,
+              "value": {
+                "__uuid__": "b8078830-0a0d-4b5d-9988-0f8abba007ec"
+              }
+            },
+            {
+              "frame": 0.5555555555555556,
+              "value": {
+                "__uuid__": "196f6e01-9eb3-426f-8dfe-baaaf8d83270"
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "__type__": "cc.SpriteFrame",
+    "content": {
+      "name": "sw_bet",
+      "rect": [
+        681,
+        33,
+        31,
+        20
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "originalSize": [
+        31,
+        20
+      ],
+      "capInsets": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "texture": "e7b69aa8-14c9-4e05-b128-e1ff338fa3c9"
+    }
+  }
+]

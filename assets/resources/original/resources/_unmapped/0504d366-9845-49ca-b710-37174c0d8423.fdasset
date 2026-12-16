@@ -1,0 +1,29 @@
+[
+  {
+    "__type__": "cc.SpriteFrame",
+    "content": {
+      "name": "bns_footer",
+      "rect": [
+        1,
+        1,
+        762,
+        363
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "originalSize": [
+        762,
+        363
+      ],
+      "capInsets": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "texture": "425bae54-cd0f-4744-8f8b-4dd5de3b9cc6"
+    }
+  }
+]

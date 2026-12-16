@@ -1,0 +1,74 @@
+[
+  {
+    "__type__": "cc.AnimationClip",
+    "_name": "sw_wallet_glow_anim",
+    "_duration": 0.5555555555555556,
+    "sample": 18,
+    "curveData": {
+      "comps": {
+        "cc.Sprite": {
+          "spriteFrame": [
+            {
+              "frame": 0,
+              "value": {
+                "__uuid__": "a00ce58b-f29d-444d-bff6-cde0e0eb18bb"
+              }
+            },
+            {
+              "frame": 0.05555555555555555,
+              "value": {
+                "__uuid__": "f8f1a8ab-7cee-447f-adf7-90978514b048"
+              }
+            },
+            {
+              "frame": 0.1111111111111111,
+              "value": {
+                "__uuid__": "32fac93d-0618-43bc-b8b7-a8d8a9577d5b"
+              }
+            },
+            {
+              "frame": 0.16666666666666666,
+              "value": {
+                "__uuid__": "b277f237-7d83-4f62-8265-5589eca1415c"
+              }
+            },
+            {
+              "frame": 0.2222222222222222,
+              "value": {
+                "__uuid__": "6f980d24-abae-415a-85eb-630fbd579719"
+              }
+            },
+            {
+              "frame": 0.2777777777777778,
+              "value": {
+                "__uuid__": "c9465647-cf48-46f5-8d10-1ed56a54fd70"
+              }
+            },
+            {
+              "frame": 0.3333333333333333,
+              "value": {
+                "__uuid__": "1b7c1310-3b70-4e3c-823c-24053ba0fa12"
+              }
+            },
+            {
+              "frame": 0.3888888888888889,
+              "value": {
+                "__uuid__": "b0cdbbfb-5387-4feb-9626-53d383a28673"
+              }
+            },
+            {
+              "frame": 0.4444444444444444,
+              "value": {
+                "__uuid__": "30e14253-c30c-4d75-b64a-71b9429fd7bc"
+              }
+            },
+            {
+              "frame": 0.5,
+              "value": null
+            }
+          ]
+        }
+      }
+    }
+  }
+]

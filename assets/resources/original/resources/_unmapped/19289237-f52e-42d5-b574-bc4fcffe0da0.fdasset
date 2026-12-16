@@ -1,0 +1,29 @@
+[
+  {
+    "__type__": "cc.SpriteFrame",
+    "content": {
+      "name": "tw_collect",
+      "rect": [
+        619,
+        1,
+        291,
+        85
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "originalSize": [
+        291,
+        85
+      ],
+      "capInsets": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "texture": "4bb8838f-c00d-4967-993f-5b1a37bde58e"
+    }
+  }
+]

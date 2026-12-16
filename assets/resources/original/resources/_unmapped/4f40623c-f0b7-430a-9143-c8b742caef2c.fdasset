@@ -1,0 +1,38 @@
+[
+  {
+    "__type__": "cc.SpriteAtlas",
+    "_name": "pink_num.plist",
+    "_spriteFrames": {
+      "pink_0": {
+        "__uuid__": "e292584b-96b7-453d-8537-f4f60d27cadd"
+      },
+      "pink_1": {
+        "__uuid__": "1c090bfd-da51-4579-8c9c-25cd8c227900"
+      },
+      "pink_2": {
+        "__uuid__": "4ce5af27-ea41-473c-9156-b14c04b02955"
+      },
+      "pink_3": {
+        "__uuid__": "38d96894-555c-4f10-8027-572446994fdd"
+      },
+      "pink_4": {
+        "__uuid__": "54d24837-4f44-465c-9c44-ba6d7ae88f4c"
+      },
+      "pink_5": {
+        "__uuid__": "0b4064ed-e8c8-4dcb-9186-5a9b9633c819"
+      },
+      "pink_6": {
+        "__uuid__": "3f9d5efa-d0d3-46d8-8177-b4539496ef5c"
+      },
+      "pink_7": {
+        "__uuid__": "a15ed267-9830-4db1-bc62-6d49c5d9ca7d"
+      },
+      "pink_8": {
+        "__uuid__": "be9eec1e-025b-403d-8df5-2a49f878e74c"
+      },
+      "pink_9": {
+        "__uuid__": "4b0f7260-e6e7-47f5-9618-533452617d71"
+      }
+    }
+  }
+]

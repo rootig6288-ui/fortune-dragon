@@ -1,0 +1,30 @@
+[
+  {
+    "__type__": "cc.SpriteFrame",
+    "content": {
+      "name": "wc_vfx_g_screen_17",
+      "rect": [
+        622,
+        609,
+        204,
+        205
+      ],
+      "offset": [
+        -1,
+        2
+      ],
+      "originalSize": [
+        220,
+        219
+      ],
+      "rotated": 1,
+      "capInsets": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "texture": "b8345590-5c74-4f73-a186-c98cb16fb7a2"
+    }
+  }
+]

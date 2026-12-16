@@ -1,0 +1,29 @@
+[
+  {
+    "__type__": "cc.SpriteFrame",
+    "content": {
+      "name": "bns_bg",
+      "rect": [
+        0,
+        0,
+        596,
+        1170
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "originalSize": [
+        596,
+        1170
+      ],
+      "capInsets": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "texture": "027615e8-150f-45b0-a855-ba3eb38d3b58"
+    }
+  }
+]

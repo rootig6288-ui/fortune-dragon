@@ -1,0 +1,50 @@
+[
+  {
+    "__type__": "cc.SpriteAtlas",
+    "_name": "shield_pg_white.plist",
+    "_spriteFrames": {
+      "shield_pg_white_colour_01": {
+        "__uuid__": "4888a6dc-830e-4664-b8b2-ea2b0e93ffbe"
+      },
+      "shield_pg_white_colour_02": {
+        "__uuid__": "954ae8d3-2924-4f44-91c4-fc59f666b5e8"
+      },
+      "shield_pg_white_colour_03": {
+        "__uuid__": "02e0befe-587a-4f9c-9493-d9c4450c2c09"
+      },
+      "shield_pg_white_colour_04": {
+        "__uuid__": "64379464-1371-4745-b4e3-3221fb412331"
+      },
+      "shield_pg_white_colour_05": {
+        "__uuid__": "6ceea2b1-436a-43b2-b266-155ecf0f6238"
+      },
+      "shield_pg_white_colour_06": {
+        "__uuid__": "08da1259-780b-4f2e-9748-ee9f2f93c0b0"
+      },
+      "shield_pg_white_colour_07": {
+        "__uuid__": "f28657d3-3701-4550-84ae-b4a7d7fc1fee"
+      },
+      "shield_pg_white_colour_08": {
+        "__uuid__": "a49633da-e899-4d12-9d57-114047375b31"
+      },
+      "shield_pg_white_colour_09": {
+        "__uuid__": "fcb4fd41-e5eb-4252-927f-803e87b58c0d"
+      },
+      "shield_pg_white_colour_10": {
+        "__uuid__": "45317de2-70ce-42fe-8d49-2ccdb34cbc00"
+      },
+      "shield_pg_white_colour_11": {
+        "__uuid__": "08261a88-ffd6-4797-9fa1-3a2c426a23c1"
+      },
+      "shield_pg_white_colour_12": {
+        "__uuid__": "0dfa4862-e02e-4db6-bc70-4096df16722b"
+      },
+      "shield_pg_white_colour_13": {
+        "__uuid__": "2d21f5fd-ab79-4e3a-97dc-544dfeb8cb5e"
+      },
+      "shield_pg_white_colour_14": {
+        "__uuid__": "4dec80e8-61f9-4805-a46c-87657ef227b6"
+      }
+    }
+  }
+]

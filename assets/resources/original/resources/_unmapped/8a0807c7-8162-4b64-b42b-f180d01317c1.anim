@@ -1,0 +1,68 @@
+[
+  {
+    "__type__": "cc.AnimationClip",
+    "_name": "discoball_spin_vfx",
+    "_duration": 0.5,
+    "sample": 18,
+    "curveData": {
+      "comps": {
+        "cc.Sprite": {
+          "spriteFrame": [
+            {
+              "frame": 0,
+              "value": {
+                "__uuid__": "f9a0a65f-bf15-4ca8-abde-d151892dd7b0"
+              }
+            },
+            {
+              "frame": 0.05555555555555555,
+              "value": {
+                "__uuid__": "8f444ed4-2388-4295-8be5-c580295a8908"
+              }
+            },
+            {
+              "frame": 0.1111111111111111,
+              "value": {
+                "__uuid__": "6b2ad25c-79b0-4b65-933a-26dbfe0eb5e4"
+              }
+            },
+            {
+              "frame": 0.16666666666666666,
+              "value": {
+                "__uuid__": "1a817834-0558-4c8c-b9c2-63542e63b7c9"
+              }
+            },
+            {
+              "frame": 0.2222222222222222,
+              "value": {
+                "__uuid__": "11aee53a-396c-4ac7-9fab-5a44f7a8a410"
+              }
+            },
+            {
+              "frame": 0.2777777777777778,
+              "value": {
+                "__uuid__": "20c36d4f-cfbc-4af3-9127-22f8ab09c14d"
+              }
+            },
+            {
+              "frame": 0.3333333333333333,
+              "value": {
+                "__uuid__": "633af209-7150-4645-851d-24bb43f1f7f2"
+              }
+            },
+            {
+              "frame": 0.3888888888888889,
+              "value": {
+                "__uuid__": "b59e0f79-262b-4e0d-90db-8cbdb02f46f4"
+              }
+            },
+            {
+              "frame": 0.4444444444444444,
+              "value": null
+            }
+          ]
+        }
+      }
+    }
+  }
+]

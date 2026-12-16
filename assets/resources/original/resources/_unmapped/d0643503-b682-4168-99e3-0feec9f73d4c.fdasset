@@ -1,0 +1,29 @@
+[
+  {
+    "__type__": "cc.SpriteFrame",
+    "content": {
+      "name": "h1_coins",
+      "rect": [
+        587,
+        289,
+        262,
+        236
+      ],
+      "offset": [
+        6,
+        -2
+      ],
+      "originalSize": [
+        400,
+        400
+      ],
+      "capInsets": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "texture": "561f2128-463d-4ee1-b1cc-f88000bcf273"
+    }
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "__type__": "cc.SpriteFrame",
+    "content": {
+      "name": "user_sound_mute",
+      "rect": [
+        393,
+        192,
+        30,
+        30
+      ],
+      "offset": [
+        -31,
+        -29
+      ],
+      "originalSize": [
+        128,
+        128
+      ],
+      "capInsets": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "texture": "75e507a6-3bc5-4aa1-89ff-8fc31c86ef0c"
+    }
+  }
+]

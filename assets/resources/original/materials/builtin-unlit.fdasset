@@ -1,0 +1,21 @@
+[
+  {
+    "__type__": "cc.Material",
+    "_name": "builtin-unlit",
+    "_techniqueData": {
+      "0": {
+        "defines": {
+          "USE_DIFFUSE_TEXTURE": true
+        },
+        "props": {
+          "diffuseTexture": {
+            "__uuid__": "5c52096b-d009-4c15-887d-fa53dd923391"
+          }
+        }
+      }
+    },
+    "_effectAsset": {
+      "__uuid__": "7a3c95c0-6271-4caf-8c14-beea88f0c167"
+    }
+  }
+]

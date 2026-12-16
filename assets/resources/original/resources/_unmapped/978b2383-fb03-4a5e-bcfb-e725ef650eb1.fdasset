@@ -1,0 +1,30 @@
+[
+  {
+    "__type__": "cc.SpriteFrame",
+    "content": {
+      "name": "ps_vfx_e_add_13",
+      "rect": [
+        214,
+        211,
+        193,
+        208
+      ],
+      "offset": [
+        -4,
+        1
+      ],
+      "originalSize": [
+        215,
+        212
+      ],
+      "rotated": 1,
+      "capInsets": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "texture": "b721016e-656b-46ed-b328-117163431ba2"
+    }
+  }
+]

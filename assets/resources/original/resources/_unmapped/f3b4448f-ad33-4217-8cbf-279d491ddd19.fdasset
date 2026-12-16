@@ -1,0 +1,29 @@
+[
+  {
+    "__type__": "cc.SpriteFrame",
+    "content": {
+      "name": "mission_bar_white",
+      "rect": [
+        1,
+        69,
+        852,
+        54
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "originalSize": [
+        852,
+        54
+      ],
+      "capInsets": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "texture": "75e507a6-3bc5-4aa1-89ff-8fc31c86ef0c"
+    }
+  }
+]

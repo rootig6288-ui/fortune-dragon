@@ -1,0 +1,29 @@
+[
+  {
+    "__type__": "cc.SpriteFrame",
+    "content": {
+      "name": "info_win",
+      "rect": [
+        151,
+        1,
+        90,
+        47
+      ],
+      "offset": [
+        1,
+        1
+      ],
+      "originalSize": [
+        108,
+        81
+      ],
+      "capInsets": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "texture": "a447fd55-2ee9-4c89-a929-78c3d81cbd75"
+    }
+  }
+]

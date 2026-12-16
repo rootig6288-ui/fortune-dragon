@@ -1,0 +1,29 @@
+[
+  {
+    "__type__": "cc.SpriteFrame",
+    "content": {
+      "name": "infoboard_text",
+      "rect": [
+        2,
+        3,
+        1821,
+        85
+      ],
+      "offset": [
+        0,
+        -0.5
+      ],
+      "originalSize": [
+        1825,
+        90
+      ],
+      "capInsets": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "texture": "2f346cb8-c590-41ea-80a4-8163f022c0e0"
+    }
+  }
+]

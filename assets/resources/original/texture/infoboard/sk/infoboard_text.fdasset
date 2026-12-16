@@ -1,0 +1,23 @@
+[
+  {
+    "__type__": "cc.SpriteAtlas",
+    "_name": "infoboard_text.plist",
+    "_spriteFrames": {
+      "info_1": {
+        "__uuid__": "1a4b5b50-e7b9-42a4-9e79-aa1269cd244d"
+      },
+      "info_2": {
+        "__uuid__": "e5254537-24d4-42b5-aea4-a406a1d65c94"
+      },
+      "info_3": {
+        "__uuid__": "0a708beb-063a-4291-a604-a13af0a00b92"
+      },
+      "info_4": {
+        "__uuid__": "16c30b0c-fddf-4f50-b124-62cec10411ba"
+      },
+      "info_5": {
+        "__uuid__": "0029b478-7b84-4709-873b-3ddd36265b78"
+      }
+    }
+  }
+]

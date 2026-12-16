@@ -1,0 +1,29 @@
+[
+  {
+    "__type__": "cc.SpriteFrame",
+    "content": {
+      "name": "turbo_lightning_02",
+      "rect": [
+        111,
+        31,
+        3,
+        3
+      ],
+      "offset": [
+        -28.5,
+        28.5
+      ],
+      "originalSize": [
+        60,
+        60
+      ],
+      "capInsets": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "texture": "31b43671-96b0-4032-926f-482e51999927"
+    }
+  }
+]

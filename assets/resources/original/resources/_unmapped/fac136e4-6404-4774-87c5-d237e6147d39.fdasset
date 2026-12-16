@@ -1,0 +1,29 @@
+[
+  {
+    "__type__": "cc.SpriteFrame",
+    "content": {
+      "name": "sb_hover_spin_add_13",
+      "rect": [
+        1,
+        786,
+        170,
+        171
+      ],
+      "offset": [
+        -2,
+        1
+      ],
+      "originalSize": [
+        226,
+        213
+      ],
+      "capInsets": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "texture": "b86a62a9-23b6-47f8-aa13-013910e88bee"
+    }
+  }
+]

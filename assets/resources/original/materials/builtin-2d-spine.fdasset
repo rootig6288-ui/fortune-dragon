@@ -1,0 +1,10 @@
+[
+  {
+    "__type__": "cc.Material",
+    "_name": "builtin-2d-spine",
+    "_techniqueData": {},
+    "_effectAsset": {
+      "__uuid__": "4c935483-ce48-47fe-8bd5-6131cb0bec51"
+    }
+  }
+]

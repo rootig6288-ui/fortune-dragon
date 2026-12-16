@@ -1,0 +1,29 @@
+[
+  {
+    "__type__": "cc.SpriteFrame",
+    "content": {
+      "name": "smw_cloud_b",
+      "rect": [
+        1678,
+        627,
+        357,
+        162
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "originalSize": [
+        357,
+        162
+      ],
+      "capInsets": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "texture": "b462f970-c6e6-47fc-8101-dac34ff925b4"
+    }
+  }
+]

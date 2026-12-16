@@ -1,0 +1,158 @@
+[
+  {
+    "name": "pipS",
+    "isRoot": true,
+    "json": {
+      "pipS": {
+        "fields": {
+          "el": {
+            "keyType": "int32",
+            "type": "Int32ListCollection",
+            "id": 101
+          },
+          "la": {
+            "keyType": "int32",
+            "type": "double",
+            "id": 102
+          },
+          "ab": {
+            "type": "int32",
+            "id": 51
+          },
+          "hr": {
+            "type": "double",
+            "id": 52
+          },
+          "ag": {
+            "rule": "repeated",
+            "type": "int32",
+            "id": 53
+          },
+          "lir": {
+            "type": "double",
+            "id": 54
+          },
+          "rlr": {
+            "type": "int32",
+            "id": 55
+          },
+          "rihu": {
+            "keyType": "int32",
+            "type": "int32",
+            "id": 56
+          },
+          "rlre": {
+            "type": "int32",
+            "id": 57
+          },
+          "ehlg": {
+            "type": "string",
+            "id": 58
+          },
+          "gwhpw": {
+            "type": "string",
+            "id": 59
+          },
+          "qu": {
+            "type": "Int32Nullable",
+            "id": 60
+          },
+          "ilv": {
+            "type": "int32",
+            "id": 71
+          }
+        }
+      }
+    }
+  },
+  {
+    "name": "thcdehtGcdbbdRidaH",
+    "isRoot": true,
+    "json": {
+      "thcdehtGcdbbdRidaH": {
+        "fields": {
+          "el": {
+            "keyType": "int32",
+            "type": "Int32List",
+            "id": 101
+          },
+          "hu": {
+            "type": "FortuneDragonFreeSpin",
+            "id": 106
+          },
+          "lphh": {
+            "type": "double",
+            "id": 108
+          },
+          "qqi": {
+            "type": "double",
+            "id": 16
+          },
+          "ix": {
+            "type": "bool",
+            "id": 104
+          },
+          "ub": {
+            "type": "FortuneDragonMultiplierFeature",
+            "id": 107
+          },
+          "bv": {
+            "type": "int32",
+            "id": 103
+          },
+          "ulh": {
+            "type": "Int32Nullable",
+            "id": 74
+          }
+        }
+      }
+    }
+  },
+  {
+    "name": "cxeHttgUcdvpgStcjigdU",
+    "isRoot": false,
+    "json": {
+      "cxeHttgUcdvpgStcjigdU": {
+        "fields": {
+          "h": {
+            "type": "int32",
+            "id": 1
+          },
+          "hi": {
+            "type": "int32",
+            "id": 2
+          },
+          "lp": {
+            "type": "double",
+            "id": 3
+          }
+        }
+      }
+    }
+  },
+  {
+    "name": "tgjiptUgtxaexiajBcdvpgStcjigdU",
+    "isRoot": false,
+    "json": {
+      "tgjiptUgtxaexiajBcdvpgStcjigdU": {
+        "fields": {
+          "ib": {
+            "rule": "repeated",
+            "type": "int32",
+            "id": 1
+          },
+          "hb": {
+            "rule": "repeated",
+            "type": "bool",
+            "id": 2
+          },
+          "xb": {
+            "rule": "repeated",
+            "type": "int32",
+            "id": 3
+          }
+        }
+      }
+    }
+  }
+]

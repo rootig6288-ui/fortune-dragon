@@ -1,0 +1,30 @@
+[
+  {
+    "__type__": "cc.SpriteFrame",
+    "content": {
+      "name": "sw_vfx_b_add_18",
+      "rect": [
+        298,
+        601,
+        273,
+        143
+      ],
+      "offset": [
+        -14,
+        1
+      ],
+      "originalSize": [
+        323,
+        145
+      ],
+      "rotated": 1,
+      "capInsets": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "texture": "6eef88b8-45f6-4396-8d07-4b6ce8cda9e1"
+    }
+  }
+]

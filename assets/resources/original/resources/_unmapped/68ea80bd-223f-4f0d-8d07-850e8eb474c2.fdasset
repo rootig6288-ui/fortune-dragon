@@ -1,0 +1,29 @@
+[
+  {
+    "__type__": "cc.SpriteFrame",
+    "content": {
+      "name": "mw_pattern_b_01_add",
+      "rect": [
+        1,
+        291,
+        583,
+        199
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "originalSize": [
+        583,
+        199
+      ],
+      "capInsets": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "texture": "b4c95609-c2e7-415f-b273-db76ee0d66ed"
+    }
+  }
+]

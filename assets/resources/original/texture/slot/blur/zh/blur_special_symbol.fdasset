@@ -1,0 +1,11 @@
+[
+  {
+    "__type__": "cc.SpriteAtlas",
+    "_name": "blur_special_symbol.plist",
+    "_spriteFrames": {
+      "s_wild_blur": {
+        "__uuid__": "fb71a79a-06bb-4397-b676-9e914803ba2f"
+      }
+    }
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "__type__": "cc.SpriteFrame",
+    "content": {
+      "name": "bw_vfx_b_screen",
+      "rect": [
+        820,
+        1,
+        747,
+        772
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "originalSize": [
+        747,
+        772
+      ],
+      "capInsets": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "texture": "8ff456a0-da4e-401c-b304-58eb2a2c9dfc"
+    }
+  }
+]

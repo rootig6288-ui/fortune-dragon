@@ -1,0 +1,29 @@
+[
+  {
+    "__type__": "cc.SpriteFrame",
+    "content": {
+      "name": "bns_vfx_f_screen_09",
+      "rect": [
+        1,
+        1,
+        361,
+        151
+      ],
+      "offset": [
+        0,
+        -7
+      ],
+      "originalSize": [
+        389,
+        187
+      ],
+      "capInsets": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "texture": "123f95cb-e9f1-4314-a176-95d78b1fd54c"
+    }
+  }
+]

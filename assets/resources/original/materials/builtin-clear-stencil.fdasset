@@ -1,0 +1,10 @@
+[
+  {
+    "__type__": "cc.Material",
+    "_name": "builtin-clear-stencil",
+    "_techniqueData": {},
+    "_effectAsset": {
+      "__uuid__": "35e9152f-9601-4f0f-8303-68766dd3d9d3"
+    }
+  }
+]

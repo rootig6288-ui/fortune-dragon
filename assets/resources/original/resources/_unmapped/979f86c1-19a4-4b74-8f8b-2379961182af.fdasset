@@ -1,0 +1,30 @@
+[
+  {
+    "__type__": "cc.SpriteFrame",
+    "content": {
+      "name": "bi_vfx_d_screen_12",
+      "rect": [
+        159,
+        1,
+        152,
+        363
+      ],
+      "offset": [
+        -1,
+        -6
+      ],
+      "originalSize": [
+        166,
+        379
+      ],
+      "rotated": 1,
+      "capInsets": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "texture": "f6a0fe49-54bd-49f2-8a25-d25812b632af"
+    }
+  }
+]

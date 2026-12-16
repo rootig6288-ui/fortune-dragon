@@ -1,0 +1,29 @@
+[
+  {
+    "__type__": "cc.SpriteFrame",
+    "content": {
+      "name": "bi_mtp_glow_add",
+      "rect": [
+        1,
+        1,
+        573,
+        183
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "originalSize": [
+        573,
+        183
+      ],
+      "capInsets": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "texture": "47c84404-0b4e-4fd7-9deb-0fea88b8a675"
+    }
+  }
+]

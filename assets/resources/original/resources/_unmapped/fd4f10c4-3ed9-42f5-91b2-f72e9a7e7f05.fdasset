@@ -1,0 +1,30 @@
+[
+  {
+    "__type__": "cc.SpriteFrame",
+    "content": {
+      "name": "ib_vfx_f_mw_normal_15",
+      "rect": [
+        911,
+        1,
+        454,
+        103
+      ],
+      "offset": [
+        0,
+        -16
+      ],
+      "originalSize": [
+        454,
+        153
+      ],
+      "rotated": 1,
+      "capInsets": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "texture": "5bde401a-78f2-4f3f-8379-5ddd62e70e42"
+    }
+  }
+]

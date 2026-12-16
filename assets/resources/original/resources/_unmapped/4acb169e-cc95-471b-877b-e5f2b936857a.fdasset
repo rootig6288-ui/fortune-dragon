@@ -1,0 +1,30 @@
+[
+  {
+    "__type__": "cc.SpriteFrame",
+    "content": {
+      "name": "sb_arrow_grey_blur",
+      "rect": [
+        173,
+        349,
+        144,
+        150
+      ],
+      "offset": [
+        -1,
+        -1
+      ],
+      "originalSize": [
+        210,
+        210
+      ],
+      "rotated": 1,
+      "capInsets": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "texture": "3a1ca6d7-dbf2-43a6-8675-92cfbeb8396c"
+    }
+  }
+]

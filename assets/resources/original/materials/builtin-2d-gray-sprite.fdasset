@@ -1,0 +1,10 @@
+[
+  {
+    "__type__": "cc.Material",
+    "_name": "builtin-2d-gray-sprite",
+    "_techniqueData": {},
+    "_effectAsset": {
+      "__uuid__": "af9c6558-a287-46d6-821e-e691fbb53d59"
+    }
+  }
+]

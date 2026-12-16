@@ -1,0 +1,30 @@
+[
+  {
+    "__type__": "cc.SpriteFrame",
+    "content": {
+      "name": "h4_lantern",
+      "rect": [
+        1,
+        1,
+        306,
+        300
+      ],
+      "offset": [
+        -1,
+        15
+      ],
+      "originalSize": [
+        400,
+        400
+      ],
+      "rotated": 1,
+      "capInsets": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "texture": "561f2128-463d-4ee1-b1cc-f88000bcf273"
+    }
+  }
+]

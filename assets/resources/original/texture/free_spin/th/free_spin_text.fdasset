@@ -1,0 +1,17 @@
+[
+  {
+    "__type__": "cc.SpriteAtlas",
+    "_name": "free_spin_text.plist",
+    "_spriteFrames": {
+      "fs": {
+        "__uuid__": "de34f30f-fe2a-48b3-81ce-aabbc11a9ad7"
+      },
+      "lfs": {
+        "__uuid__": "2aff4b90-8d95-471e-a5b7-2d6e2b1a2a5b"
+      },
+      "rfs": {
+        "__uuid__": "d11fee71-025b-4d3b-9257-fa16bcb75197"
+      }
+    }
+  }
+]

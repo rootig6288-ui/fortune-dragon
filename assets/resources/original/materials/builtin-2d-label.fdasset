@@ -1,0 +1,16 @@
+[
+  {
+    "__type__": "cc.Material",
+    "_name": "builtin-2d-label",
+    "_techniqueData": {
+      "0": {
+        "defines": {
+          "USE_TEXTURE": true
+        }
+      }
+    },
+    "_effectAsset": {
+      "__uuid__": "97f58a7e-35f2-49c8-8990-ac449760f089"
+    }
+  }
+]

@@ -1,0 +1,10 @@
+[
+  {
+    "__type__": "cc.Material",
+    "_name": "builtin-2d-base",
+    "_techniqueData": {},
+    "_effectAsset": {
+      "__uuid__": "33ebe51c-c4ae-4568-86d4-e3fac19bd254"
+    }
+  }
+]

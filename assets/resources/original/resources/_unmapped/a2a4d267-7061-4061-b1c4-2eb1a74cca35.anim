@@ -1,0 +1,57 @@
+[
+  {
+    "__type__": "cc.AnimationClip",
+    "_name": "disco_ball_surface_glow",
+    "_duration": 0.3888888888888889,
+    "sample": 18,
+    "speed": 0.5,
+    "curveData": {
+      "comps": {
+        "cc.Sprite": {
+          "spriteFrame": [
+            {
+              "frame": 0,
+              "value": {
+                "__uuid__": "d70d28b1-df86-4e59-85a6-d61ac031201d"
+              }
+            },
+            {
+              "frame": 0.05555555555555555,
+              "value": {
+                "__uuid__": "39216101-807c-48d1-a525-c3b79681ab0e"
+              }
+            },
+            {
+              "frame": 0.1111111111111111,
+              "value": {
+                "__uuid__": "9f9acf54-e659-4215-af20-9d3265fc6407"
+              }
+            },
+            {
+              "frame": 0.16666666666666666,
+              "value": {
+                "__uuid__": "9cc34f75-83c8-4c71-946c-888cdb146fce"
+              }
+            },
+            {
+              "frame": 0.2222222222222222,
+              "value": {
+                "__uuid__": "9fc689fe-c435-463b-9696-0062a8097cb2"
+              }
+            },
+            {
+              "frame": 0.2777777777777778,
+              "value": {
+                "__uuid__": "90111b2d-48c3-4c98-8a96-cb1d836d056b"
+              }
+            },
+            {
+              "frame": 0.3333333333333333,
+              "value": null
+            }
+          ]
+        }
+      }
+    }
+  }
+]

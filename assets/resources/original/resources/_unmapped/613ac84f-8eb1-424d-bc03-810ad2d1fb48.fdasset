@@ -1,0 +1,30 @@
+[
+  {
+    "__type__": "cc.SpriteFrame",
+    "content": {
+      "name": "wsm",
+      "rect": [
+        1,
+        509,
+        592,
+        370
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "originalSize": [
+        592,
+        370
+      ],
+      "rotated": 1,
+      "capInsets": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "texture": "cafa1961-52e0-4724-895e-4d938dcc99fb"
+    }
+  }
+]

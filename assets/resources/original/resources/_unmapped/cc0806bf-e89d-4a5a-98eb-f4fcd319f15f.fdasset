@@ -1,0 +1,29 @@
+[
+  {
+    "__type__": "cc.SpriteFrame",
+    "content": {
+      "name": "h4_lantern_blur",
+      "rect": [
+        1,
+        1,
+        154,
+        160
+      ],
+      "offset": [
+        0,
+        5
+      ],
+      "originalSize": [
+        200,
+        200
+      ],
+      "capInsets": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "texture": "ac878fce-7752-4937-a073-13aa65a34a61"
+    }
+  }
+]

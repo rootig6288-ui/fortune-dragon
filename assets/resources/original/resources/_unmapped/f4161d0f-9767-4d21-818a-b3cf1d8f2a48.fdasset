@@ -1,0 +1,29 @@
+[
+  {
+    "__type__": "cc.SpriteFrame",
+    "content": {
+      "name": "ps_vfx_f_screen",
+      "rect": [
+        1,
+        398,
+        351,
+        350
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "originalSize": [
+        351,
+        350
+      ],
+      "capInsets": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "texture": "38c8787c-6c3c-4611-bd0f-33a687d3b206"
+    }
+  }
+]

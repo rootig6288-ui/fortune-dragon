@@ -1,0 +1,89 @@
+[
+  {
+    "__type__": "cc.AnimationClip",
+    "_name": "background_discoball",
+    "_duration": 0.6666666666666666,
+    "sample": 18,
+    "wrapMode": 2,
+    "curveData": {
+      "comps": {
+        "cc.Sprite": {
+          "spriteFrame": [
+            {
+              "frame": 0,
+              "value": {
+                "__uuid__": "7410ae20-5df1-44ae-b470-6aac3f3b2aaf"
+              }
+            },
+            {
+              "frame": 0.05555555555555555,
+              "value": {
+                "__uuid__": "4142b954-85df-489f-87ef-a9b66c58664f"
+              }
+            },
+            {
+              "frame": 0.1111111111111111,
+              "value": {
+                "__uuid__": "c7fa625d-233d-48d5-9748-44907c36c7eb"
+              }
+            },
+            {
+              "frame": 0.16666666666666666,
+              "value": {
+                "__uuid__": "2da35259-2135-44b2-9262-d6f209fd2d32"
+              }
+            },
+            {
+              "frame": 0.2222222222222222,
+              "value": {
+                "__uuid__": "9a5e22d7-ca69-49b9-bdd7-15ef9474127d"
+              }
+            },
+            {
+              "frame": 0.2777777777777778,
+              "value": {
+                "__uuid__": "6f3abd8d-aa6d-4918-97f3-8682631b9956"
+              }
+            },
+            {
+              "frame": 0.3333333333333333,
+              "value": {
+                "__uuid__": "eacf9b14-a90a-41ac-819c-9f381b1d1c4d"
+              }
+            },
+            {
+              "frame": 0.3888888888888889,
+              "value": {
+                "__uuid__": "4843fb51-9f27-4ba2-8ca6-35280344a045"
+              }
+            },
+            {
+              "frame": 0.4444444444444444,
+              "value": {
+                "__uuid__": "efddd5f2-e3ae-41f7-8237-ad935adda733"
+              }
+            },
+            {
+              "frame": 0.5,
+              "value": {
+                "__uuid__": "7440d885-0924-4624-962d-dac9bbdf3942"
+              }
+            },
+            {
+              "frame": 0.5555555555555556,
+              "value": {
+                "__uuid__": "ae174bd3-7337-49c6-bc72-f26f169c8280"
+              }
+            },
+            {
+              "frame": 0.6111111111111112,
+              "value": {
+                "__uuid__": "93484347-bb3e-4f54-8db1-e8445fb8dc11"
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+]

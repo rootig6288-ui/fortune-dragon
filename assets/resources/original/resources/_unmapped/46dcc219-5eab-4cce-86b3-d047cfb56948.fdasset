@@ -1,0 +1,29 @@
+[
+  {
+    "__type__": "cc.SpriteFrame",
+    "content": {
+      "name": "sw_wallet_prize3",
+      "rect": [
+        0,
+        0,
+        301,
+        92
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "originalSize": [
+        301,
+        92
+      ],
+      "capInsets": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "texture": "260c9eaf-2c51-42bb-bf3d-226ba8c41fa9"
+    }
+  }
+]

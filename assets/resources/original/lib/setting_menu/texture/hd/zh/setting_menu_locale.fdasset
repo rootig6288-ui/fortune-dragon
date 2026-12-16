@@ -1,0 +1,20 @@
+[
+  {
+    "__type__": "cc.SpriteAtlas",
+    "_name": "setting_menu_locale.plist",
+    "_spriteFrames": {
+      "bet_options": {
+        "__uuid__": "eb74f4ad-9049-448a-9ebe-8561087d2913"
+      },
+      "bet_options_grey": {
+        "__uuid__": "10899f57-7357-4949-a3be-bac4483448a6"
+      },
+      "win_shape_zh": {
+        "__uuid__": "25366635-07cb-4c76-aaea-d116d54e427b"
+      },
+      "win": {
+        "__uuid__": "a992fb03-a169-499f-9c43-903fee366b3f"
+      }
+    }
+  }
+]

@@ -1,0 +1,264 @@
+[
+  {
+    "__type__": "cc.Prefab",
+    "_name": "pay_line_number_item",
+    "data": {
+      "__id__": 1
+    }
+  },
+  {
+    "__type__": "cc.Node",
+    "_name": "pay_line_number_item",
+    "_children": [
+      {
+        "__id__": 2
+      },
+      {
+        "__id__": 5
+      },
+      {
+        "__id__": 8
+      }
+    ],
+    "_components": [
+      {
+        "__id__": 11
+      }
+    ],
+    "_prefab": {
+      "__id__": 12
+    },
+    "_trs": {
+      "__type__": "TypedArray",
+      "ctor": "Float64Array",
+      "array": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  {
+    "__type__": "cc.Node",
+    "_name": "active_number_display",
+    "_parent": {
+      "__id__": 1
+    },
+    "_components": [
+      {
+        "__id__": 3
+      }
+    ],
+    "_prefab": {
+      "__id__": 4
+    },
+    "_trs": {
+      "__type__": "TypedArray",
+      "ctor": "Float64Array",
+      "array": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  {
+    "__type__": "e13cc9FLShL66GevrFVSv5p",
+    "maxContainerSize": 100,
+    "enableComma": false,
+    "enableDecimal": false,
+    "kSprite": null,
+    "nodeNumberWidth": 0,
+    "nodeNumberScale": 4,
+    "decimalNumberY": 0,
+    "spriteColor": "#FFFFFF",
+    "numberSpriteAtlas": {
+      "__uuid__": "1e7dcb82-6247-46f3-b7c2-23863944ed69"
+    },
+    "numberBlurSpriteAtlas": {
+      "__uuid__": "1e7dcb82-6247-46f3-b7c2-23863944ed69"
+    },
+    "numberContainer": {
+      "__id__": 2
+    },
+    "node": {
+      "__id__": 2
+    }
+  },
+  {
+    "__type__": "cc.PrefabInfo",
+    "fileId": "d1mLvRI+JAmoQ2KQIgfCZN",
+    "root": {
+      "__id__": 1
+    },
+    "asset": {
+      "__id__": 0
+    }
+  },
+  {
+    "__type__": "cc.Node",
+    "_name": "inactive_number_display",
+    "_parent": {
+      "__id__": 1
+    },
+    "_components": [
+      {
+        "__id__": 6
+      }
+    ],
+    "_prefab": {
+      "__id__": 7
+    },
+    "_trs": {
+      "__type__": "TypedArray",
+      "ctor": "Float64Array",
+      "array": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  {
+    "__type__": "e13cc9FLShL66GevrFVSv5p",
+    "maxContainerSize": 100,
+    "enableComma": false,
+    "enableDecimal": false,
+    "kSprite": null,
+    "nodeNumberWidth": 0,
+    "nodeNumberScale": 4,
+    "decimalNumberY": 0,
+    "spriteColor": "#B077FE",
+    "numberSpriteAtlas": {
+      "__uuid__": "63ef3098-7d04-4188-8c37-ede539c2a1d4"
+    },
+    "numberBlurSpriteAtlas": {
+      "__uuid__": "63ef3098-7d04-4188-8c37-ede539c2a1d4"
+    },
+    "numberContainer": {
+      "__id__": 5
+    },
+    "node": {
+      "__id__": 5
+    }
+  },
+  {
+    "__type__": "cc.PrefabInfo",
+    "fileId": "dbQyXIc3NCobGruSmtRbz3",
+    "root": {
+      "__id__": 1
+    },
+    "asset": {
+      "__id__": 0
+    }
+  },
+  {
+    "__type__": "cc.Node",
+    "_name": "inactive_fs_number_display",
+    "_parent": {
+      "__id__": 1
+    },
+    "_components": [
+      {
+        "__id__": 9
+      }
+    ],
+    "_prefab": {
+      "__id__": 10
+    },
+    "_trs": {
+      "__type__": "TypedArray",
+      "ctor": "Float64Array",
+      "array": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  {
+    "__type__": "e13cc9FLShL66GevrFVSv5p",
+    "maxContainerSize": 100,
+    "enableComma": false,
+    "enableDecimal": false,
+    "kSprite": null,
+    "nodeNumberWidth": 0,
+    "nodeNumberScale": 4,
+    "decimalNumberY": 0,
+    "spriteColor": "#FE43B1",
+    "numberSpriteAtlas": {
+      "__uuid__": "63ef3098-7d04-4188-8c37-ede539c2a1d4"
+    },
+    "numberBlurSpriteAtlas": {
+      "__uuid__": "63ef3098-7d04-4188-8c37-ede539c2a1d4"
+    },
+    "numberContainer": {
+      "__id__": 8
+    },
+    "node": {
+      "__id__": 8
+    }
+  },
+  {
+    "__type__": "cc.PrefabInfo",
+    "fileId": "67KkQQZnxPdJ4p5dEa//0B",
+    "root": {
+      "__id__": 1
+    },
+    "asset": {
+      "__id__": 0
+    }
+  },
+  {
+    "__type__": "00a2bJ5bOlBYanzJ6AcEI2E",
+    "inactiveFSNumberDisplayNode": {
+      "__id__": 8
+    },
+    "inactiveNumberDisplayNode": {
+      "__id__": 5
+    },
+    "activeNumberDisplayNode": {
+      "__id__": 2
+    },
+    "node": {
+      "__id__": 1
+    }
+  },
+  {
+    "__type__": "cc.PrefabInfo",
+    "asset": {
+      "__id__": 0
+    },
+    "root": {
+      "__id__": 1
+    }
+  }
+]

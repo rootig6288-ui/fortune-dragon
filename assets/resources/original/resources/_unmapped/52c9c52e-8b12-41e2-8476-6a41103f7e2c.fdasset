@@ -1,0 +1,29 @@
+[
+  {
+    "__type__": "cc.SpriteFrame",
+    "content": {
+      "name": "ui_reel_mask",
+      "rect": [
+        0,
+        0,
+        540,
+        539
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "originalSize": [
+        540,
+        539
+      ],
+      "capInsets": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "texture": "4045038d-11fd-4392-8b09-2269797f4b74"
+    }
+  }
+]

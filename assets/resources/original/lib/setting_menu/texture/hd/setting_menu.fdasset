@@ -1,0 +1,221 @@
+[
+  {
+    "__type__": "cc.SpriteAtlas",
+    "_name": "setting_menu.plist",
+    "_spriteFrames": {
+      "auto_spin_count_normal_btn": {
+        "__uuid__": "4c3120b2-f879-4b6c-b8d9-ea1f75cdf928"
+      },
+      "auto_spin_count_normal_btn_2": {
+        "__uuid__": "6bff8a96-c3d4-406d-8b52-7595c7cfb7eb"
+      },
+      "autospin-arrow_grey": {
+        "__uuid__": "1e072086-bc9a-4f68-b28a-3ff5c2fc8ed5"
+      },
+      "autospin-arrow_white": {
+        "__uuid__": "53b68c49-d809-4dcb-89cb-be2ff808afcf"
+      },
+      "autospin-circle_grey": {
+        "__uuid__": "d5bcfe0a-0420-44c3-9e29-8da8f76b63af"
+      },
+      "autospin-circle_white": {
+        "__uuid__": "9555efae-5236-4304-9a73-bbcf4996d6a5"
+      },
+      "bg_round_border": {
+        "__uuid__": "f49c513c-8050-4ef4-8feb-d6e3e566a480"
+      },
+      "bg_round_solid": {
+        "__uuid__": "737c1669-527b-4983-8a4d-939123f22433"
+      },
+      "bg_tooltip_arrow": {
+        "__uuid__": "d80896fa-1f98-4176-8089-c43802449f11"
+      },
+      "bg_tooltip_box": {
+        "__uuid__": "f1cc5e06-8307-44b9-b049-6c3740d1495f"
+      },
+      "bonus_default": {
+        "__uuid__": "905edff4-2c2e-44b4-b5d1-2551020d8709"
+      },
+      "bonus_default_grey": {
+        "__uuid__": "2f0b2080-f414-4fcb-9a4c-b1010d2a2ddf"
+      },
+      "bonus_sound_off": {
+        "__uuid__": "a7de2b76-c0f0-494b-a4fd-26aadea0f6e1"
+      },
+      "bonus_sound_off_grey": {
+        "__uuid__": "c951cd46-9310-4c6f-b90a-7506c9a8b7db"
+      },
+      "btn_turbo_bg": {
+        "__uuid__": "96f9be15-3809-4edb-b1a0-a3407aa72b1f"
+      },
+      "button_minus": {
+        "__uuid__": "83ef04ed-bf78-4046-8bc2-42e5ecfb4fb1"
+      },
+      "button_minus_grey": {
+        "__uuid__": "65b07d8f-cb77-4b10-9d86-0bf12460673c"
+      },
+      "button_plus": {
+        "__uuid__": "51833c64-68a8-4111-a637-9b6a76a25a73"
+      },
+      "button_plus_grey": {
+        "__uuid__": "bb2aeef3-0aa4-4894-8b0d-7ee209c9a880"
+      },
+      "center_turbo_off": {
+        "__uuid__": "24f7a66c-ef3d-46c4-a065-3b5fd5c58573"
+      },
+      "center_turbo_on": {
+        "__uuid__": "a3c3aea7-220c-4ad9-ba39-8fe31218fa33"
+      },
+      "circle": {
+        "__uuid__": "abb6fedd-7efe-4ec0-b8cd-804d4598a733"
+      },
+      "free_game_default": {
+        "__uuid__": "cd74ac5f-0bad-45ac-915d-25748494a223"
+      },
+      "free_game_default_grey": {
+        "__uuid__": "4bd192c1-366c-4315-a91b-51e1d48ac4f4"
+      },
+      "free_game_sound_off": {
+        "__uuid__": "4ae793c9-e072-4823-adb3-a7563c082406"
+      },
+      "free_game_sound_off_grey": {
+        "__uuid__": "59aba579-ba39-4f78-b379-56c2fcfaf491"
+      },
+      "gradient_bar_long": {
+        "__uuid__": "08f5dafb-6042-4253-b4b3-f309349ebc24"
+      },
+      "gradient_bar_short": {
+        "__uuid__": "8aa910e1-a440-4030-9f8f-c5cdd83f3522"
+      },
+      "ic_exit": {
+        "__uuid__": "1db6d776-2605-4c3a-ab80-7ed6f9a1c199"
+      },
+      "ic_rollover": {
+        "__uuid__": "89d6ada7-e06a-438a-a680-9279a4bc46bc"
+      },
+      "ic_spin": {
+        "__uuid__": "4dac80ec-8d9c-46e2-9884-fc1a26e43160"
+      },
+      "ic_toast_turbo_off": {
+        "__uuid__": "6252d1b4-3c0b-4cfd-9e31-7e44be46e697"
+      },
+      "ic_toast_turbo_on": {
+        "__uuid__": "b498e86a-9673-467d-bbaa-d5b166d403b7"
+      },
+      "icon_gift_white": {
+        "__uuid__": "d09f7c14-ff80-4250-a3b4-33e7203270dd"
+      },
+      "icon_tick-circle_white": {
+        "__uuid__": "63279b4e-bc94-49f4-b75d-aae9240a8689"
+      },
+      "mark_tick white": {
+        "__uuid__": "146cd2fb-ea6b-470b-ab69-26668ab39143"
+      },
+      "menu-center_grey": {
+        "__uuid__": "4020e6a1-773c-4157-9467-4c53620037d9"
+      },
+      "menu-center_white": {
+        "__uuid__": "652deb26-92b5-42e4-bcb7-e78750f2a177"
+      },
+      "menu-topright_grey": {
+        "__uuid__": "ed53d809-8ec7-48bb-9459-32fc650edbf6"
+      },
+      "menu-topright_white": {
+        "__uuid__": "6df9f24c-5998-42cf-a8b9-ab96d42bcb98"
+      },
+      "mission bar_long": {
+        "__uuid__": "bb551f91-7842-48b2-9d26-779dca2f9145"
+      },
+      "mission_bar_white": {
+        "__uuid__": "f3b4448f-ad33-4217-8cbf-279d491ddd19"
+      },
+      "offer-reminder_red_dot": {
+        "__uuid__": "64bd5bc3-593f-435f-a67c-45a089135b75"
+      },
+      "offer_reminder_red _dot": {
+        "__uuid__": "0ee8cde9-fadc-468d-852b-9c42b8c6be57"
+      },
+      "outline": {
+        "__uuid__": "0a568413-63db-4c8e-8a8a-cb2eb46f623f"
+      },
+      "pg_logo_bg": {
+        "__uuid__": "67124da9-1d48-412f-bb9f-ac8f609edc54"
+      },
+      "pg_logo_white": {
+        "__uuid__": "81a27bd6-8f31-4732-bb94-fee58a8901ed"
+      },
+      "round_bg": {
+        "__uuid__": "ec053452-9ab5-4fb7-93e7-d8402213bf82"
+      },
+      "round_bg_half": {
+        "__uuid__": "34e49522-1165-46c3-8f45-f33177e61273"
+      },
+      "setting_info_footer_bg": {
+        "__uuid__": "4b7fbe6d-5525-492d-b42b-91dd992b600c"
+      },
+      "shield_grey": {
+        "__uuid__": "34911fc2-e720-4aa3-85fc-1fec41c0f766"
+      },
+      "sound off icon": {
+        "__uuid__": "e7f5db6e-09e0-4423-852e-00c6f21b0a8d"
+      },
+      "sound_off": {
+        "__uuid__": "643a7630-1929-4f2f-9809-29ae08734476"
+      },
+      "sound_off_grey": {
+        "__uuid__": "0d48255a-e41f-4f41-a405-f02dd2416ad1"
+      },
+      "sound_on": {
+        "__uuid__": "fac68b76-2f22-467f-b988-9691ea6af8a9"
+      },
+      "turbo_off": {
+        "__uuid__": "881500c8-2a75-47a9-a4e4-ecde1575d008"
+      },
+      "turbo_on": {
+        "__uuid__": "548e8d8c-33be-425c-b821-2bf4cf764299"
+      },
+      "user top right": {
+        "__uuid__": "631fe052-7363-463c-aa5e-f0a344abb8ad"
+      },
+      "user-profile_menu-6x_white": {
+        "__uuid__": "48766643-35d0-4ccb-bb14-2a1de0183dbd"
+      },
+      "user_offer": {
+        "__uuid__": "5d5e97f9-b978-4169-954c-daee883644f2"
+      },
+      "user_offer_grey": {
+        "__uuid__": "6db4ea16-c998-4a70-96aa-1579645ed480"
+      },
+      "user_offer_sound off": {
+        "__uuid__": "d0d0e854-8458-4f58-a044-761a322856bd"
+      },
+      "user_offer_sound off_grey": {
+        "__uuid__": "31516891-778f-43cf-8e9d-7c8ae48963e1"
+      },
+      "user_profile_sound off": {
+        "__uuid__": "a4b88828-2c3a-4770-a8e5-07e13e678848"
+      },
+      "user_profile_sound_on": {
+        "__uuid__": "10063076-cde0-40b4-a314-776892aa1aff"
+      },
+      "user_profile_sound_on_grey": {
+        "__uuid__": "a65ab33a-e978-41e3-bb4c-02986e057b58"
+      },
+      "user_profile_top_right_corner": {
+        "__uuid__": "e5b5cf84-99ed-431b-badc-29ba1568819d"
+      },
+      "user_sound off": {
+        "__uuid__": "72c7f22c-670c-4b71-b70e-b15b0735e30d"
+      },
+      "user_sound off_grey": {
+        "__uuid__": "e135e558-68fa-460b-bd03-194fe15cf99f"
+      },
+      "user_sound_mute": {
+        "__uuid__": "7d1ecab6-3d9c-45d5-ad14-9eea83fa52cb"
+      },
+      "white gradient-shine effect": {
+        "__uuid__": "eb7f35e2-245b-422c-bbea-bc5f3ad4de64"
+      }
+    }
+  }
+]

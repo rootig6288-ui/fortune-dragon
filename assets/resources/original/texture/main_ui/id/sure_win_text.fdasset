@@ -1,0 +1,26 @@
+[
+  {
+    "__type__": "cc.SpriteAtlas",
+    "_name": "sure_win_text.plist",
+    "_spriteFrames": {
+      "sw_bet": {
+        "__uuid__": "bb4dfd82-a631-45d0-9737-48b48027135f"
+      },
+      "sw_desc": {
+        "__uuid__": "7621c583-6fed-4f98-a7d3-2e2f309f0f18"
+      },
+      "sw_off": {
+        "__uuid__": "9d21eab4-7387-4080-afc7-f495fc3c8397"
+      },
+      "sw_on": {
+        "__uuid__": "e77aef6f-5d4c-4b28-83a6-c89a96bc2e4f"
+      },
+      "sw_title_off": {
+        "__uuid__": "7d5a5e59-8c80-4583-9fa8-44cab6d62533"
+      },
+      "sw_title_on": {
+        "__uuid__": "9192b538-7894-4f2e-99b9-ec9b4502f48e"
+      }
+    }
+  }
+]

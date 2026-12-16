@@ -1,0 +1,18 @@
+[
+  {
+    "__type__": "cc.Material",
+    "_name": "builtin-3d-trail",
+    "_techniqueData": {
+      "0": {
+        "props": {
+          "mainTexture": {
+            "__uuid__": "5c52096b-d009-4c15-887d-fa53dd923391"
+          }
+        }
+      }
+    },
+    "_effectAsset": {
+      "__uuid__": "d8accf79-07d6-4aeb-8b92-27a435ca7498"
+    }
+  }
+]

@@ -1,0 +1,11 @@
+[
+  {
+    "__type__": "cc.SpriteAtlas",
+    "_name": "special_symbol.plist",
+    "_spriteFrames": {
+      "s_wild": {
+        "__uuid__": "ad931f95-f886-44ca-b3f3-72b34a076c53"
+      }
+    }
+  }
+]

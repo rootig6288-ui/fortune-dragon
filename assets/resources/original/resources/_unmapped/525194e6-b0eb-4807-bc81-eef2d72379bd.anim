@@ -1,0 +1,52 @@
+[
+  {
+    "__type__": "cc.AnimationClip",
+    "_name": "coin_anim",
+    "_duration": 0.3333333333333333,
+    "sample": 18,
+    "curveData": {
+      "comps": {
+        "cc.Sprite": {
+          "spriteFrame": [
+            {
+              "frame": 0,
+              "value": {
+                "__uuid__": "5c477251-53b8-4e7d-a2b2-b15be88124de"
+              }
+            },
+            {
+              "frame": 0.05555555555555555,
+              "value": {
+                "__uuid__": "482d3485-a6bb-4f12-b920-c3862fba690a"
+              }
+            },
+            {
+              "frame": 0.1111111111111111,
+              "value": {
+                "__uuid__": "137ad71d-153c-414d-9ebd-8cfca37018f5"
+              }
+            },
+            {
+              "frame": 0.16666666666666666,
+              "value": {
+                "__uuid__": "a1c8017f-e7c9-4f46-b63e-033bf9ceb676"
+              }
+            },
+            {
+              "frame": 0.2222222222222222,
+              "value": {
+                "__uuid__": "a14e2fd2-e413-486e-8956-91cc7fd75ac9"
+              }
+            },
+            {
+              "frame": 0.2777777777777778,
+              "value": {
+                "__uuid__": "54759fcb-901d-46ce-8761-029fb1c71b8d"
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+]

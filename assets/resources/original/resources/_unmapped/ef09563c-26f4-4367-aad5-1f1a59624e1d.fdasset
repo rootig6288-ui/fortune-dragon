@@ -1,0 +1,30 @@
+[
+  {
+    "__type__": "cc.SpriteFrame",
+    "content": {
+      "name": "bns_vfx_d_add_04",
+      "rect": [
+        858,
+        1,
+        337,
+        163
+      ],
+      "offset": [
+        0,
+        -4
+      ],
+      "originalSize": [
+        367,
+        175
+      ],
+      "rotated": 1,
+      "capInsets": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "texture": "f01c69ec-2bf6-4c3b-88e2-3f29bb6888f8"
+    }
+  }
+]

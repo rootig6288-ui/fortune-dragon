@@ -1,0 +1,29 @@
+[
+  {
+    "__type__": "cc.SpriteFrame",
+    "content": {
+      "name": "s_wild_blur",
+      "rect": [
+        1,
+        1,
+        154,
+        152
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "originalSize": [
+        200,
+        200
+      ],
+      "capInsets": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "texture": "362f6ccb-f315-4f06-8b5b-5d27b66f19d1"
+    }
+  }
+]

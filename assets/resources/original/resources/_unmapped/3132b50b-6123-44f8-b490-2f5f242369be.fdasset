@@ -1,0 +1,29 @@
+[
+  {
+    "__type__": "cc.SpriteFrame",
+    "content": {
+      "name": "bi_drag_vfx_a_screen_19",
+      "rect": [
+        1637,
+        925,
+        410,
+        327
+      ],
+      "offset": [
+        0,
+        106
+      ],
+      "originalSize": [
+        410,
+        563
+      ],
+      "capInsets": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "texture": "e0992a51-9b48-4f77-80aa-930f6bbaeb36"
+    }
+  }
+]
