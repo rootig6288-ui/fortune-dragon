@@ -1,0 +1,603 @@
+运营工作台
+游戏管理
+游戏配置
+币种管理
+试玩管理
+商户管理
+运营查询
+资金对账
+商务结算
+经营报表
+操作日志
+导出中心
+运维中心
+系统权限
+导出中心
+超级管理员
+账号安全
+退出
+运营工作台
+游戏管理
+游戏接口文档
+发财龙客户端接口文档
+返回游戏列表
+返回该游戏管理
+
+正式与试玩共用的发财龙 3×3 盘面客户端协议。
+
+1.0
+下载完整HTML
+接入指南
+协议文件下载
+客户端联调与试玩
+启动和投注
+免费过程和收取
+资金状态和查单
+版本更新记录
+发财龙
+查询配置
+查询活动局与余额
+开始旋转
+逐屏推进或收取
+按局号查询
+按原请求查询
+核对原请求
+历史回合
+公共资源
+获取 Game100 品牌动图
+参考
+数据结构
+错误与处理
+代码样例
+协议文件下载
+fortune-dragon-v1.proto
+
+发财龙正式与试玩客户端 Protobuf v1 协议。
+
+SHA-256：4da5eab537a7e4ce306dfd3f8f555cc3598d15ce9a8d3bd6766bb09a5fbd9bc7
+
+下载协议文件
+查看协议源文件
+复制
+syntax = "proto3";
+
+package game100.fortunedragon.v1;
+
+option go_package = "github.com/rootig6288-ui/game100/contracts/games/fortune-dragon/v1;fortunedragonv1";
+
+import "google/protobuf/struct.proto";
+
+// SpinRequest 冻结本局请求标识、十万刻度投注额、当前运行版本与结算版本。
+message SpinRequest {
+  string request_id = 1;
+  string bet = 2;
+  string runtime_epoch = 3;
+  string settlement_version = 4;
+  string mode = 5; // basic 或 sure_win，bet 始终为基础押注。
+}
+
+// NextRequest 指定要播放或收取的目标位置，可按同一位置重放。
+message NextRequest {
+  int64 cursor = 1;
+}
+
+// ResponseEnvelope 的 data 与发财龙 JSON 接口共用公开业务字段。outcome.board 按行返回 三行三列共九格。
+message ResponseEnvelope {
+  uint32 protocol_version = 1;
+  string code = 2;
+  string message = 3;
+  google.protobuf.Value data = 4;
+}
+
+客户端联调与试玩
+刷新试玩链接
+
+客户端可使用以下链接试玩。每次会话使用虚拟余额，按本文调用玩家和游戏接口。
+
+Fortune Dragon试玩链接-20261222-032438（fortune-dragon）
+
+每次会话最多 3000 局，会话有效期 43200 秒；以先达到的限制为准。
+
+复制试玩链接
+http://192.168.1.3:8188/api/v1/player/trial-game/<redacted>
+新窗口试玩
+总条数未统计 · 本页 1 条 · 可前往第 1 页
+20条/页
+上一页
+1
+下一页
+前往
+页
+
+商户签名、钱包扣款、派奖与回滚请通过服务端接口联调。
+
+启动和投注
+
+正式玩家使用商户启动地址提供的 Bearer 会话。启动时读取 config 和 state。每笔新投注使用 requestIdPrefix 拼接 32 位小写十六进制随机串，并保存原 requestId、bet、runtimeEpoch 和 settlementVersion。
+
+二进制客户端用 Content-Type 指定请求格式，用 Accept 指定返回格式，媒体类型为 application/octet-stream。JSON 与二进制共用业务字段。
+
+正式账户每分钟最多发起 120 次 Spin，含同请求重发。新局受理前实时核对玩家、商户、游戏授权和固定币种。已有局使用受理时的账户和投注参数。更换会话或请求窗口失效后，使用原 requestId 查询。
+
+免费过程和收取
+
+每次开局从 config.betAmounts 选择基础投注 bet。正常模式 basic 实扣 bet，必胜模式 sure_win 实扣 bet × 5。切换模式时使用新请求号。两种模式都按 bet × score ÷ 5 计算返奖，整局最多返还基础投注的 2500 倍。必胜模式的原始牌有奖，返奖可能低于实扣。必胜正式局超过商户或玩家按实扣金额设置的奖倍上限时，使用同子期最低正分必胜牌。限额至少为所有可用子期最低必胜分数分别除以 25 向上取整后的最大值。
+
+普通零奖自动关局。金龙免费首屏随 Spin 返回，按 nextAction.cursor 逐屏推进，共 8 屏或达封顶提前结束。免费屏不另扣款，末尾收取一次。重试保持原局和原游标。
+
+金龙每屏取两个或三个倍率，相加得到 multiplier。即使本屏零奖也保留有序 multipliers。当前 win 为已揭晓的累计奖金。
+
+资金状态和查单
+
+正式 Spin 首次成功返回本次扣款或结算后的余额。再次提交同一请求返回原局的当前播放位置及钱包当前余额。转人工时返回原局保存的余额和 manualReviewAt。
+
+Spin、next 或按原编号查询返回 round.backgroundRecovery=true 时，核对原局身份，自动释放该次投注占位；玩家可主动再点 Spin。manualReviewAt 仅影响这笔资金的后台处理。未取得原局的超时或 503 按原编号查询。
+
+正式 Spin 或按局号查询遇到明确拒付时返回 HTTP 409，code 使用钱包拒付原因，data.round 提供原局。按 requestId 查询同一笔拒付返回 HTTP 200，data 直接提供原局及 rejectionCode。核对账户、游戏、币种、金额与请求编号后，canDiscardPending 为 true 即可清除对应请求。
+
+两条 GET 查单成功时 data 直接给出原局。查询余额使用 state。需要核对丢失的请求时，将完整原参数提交至 recover-request，按 requestClosed、round 和 canStartNewRound 判断能否开始下一局。
+
+版本更新记录
+1.0（2026-12-12）：首次提供双模式正式与试玩接口，客户端使用公共品牌动图 GET /api/v1/resources/game100.webp。
+发财龙
+查询配置
+GET
+/api/v1/games/fortune-dragon/config
+
+下注大小 × 等级 × 基础注数，金额须在 betAmounts 中。
+
+玩家 → 游戏服务 · 游戏会话 Bearer
+
+请求参数
+
+无额外业务参数。
+
+返回参数（data）
+字段	类型	必填	说明
+amountScale	integer	是	金额刻度
+baseBet	integer	是	基础注数 5，基础投注等于投注大小乘以投注等级再乘以 5。
+betAmounts	string[]	是	当前开放投注金额
+betLevels	integer[]	是	可选投注等级
+betSizes	string[]	是	可选投注大小
+canStartNewRound	boolean	是	能否开始新局
+columnHeights	integer[]	否	每列格数从左到右为 [3,4,3]。
+currency	string	是	会话币种
+gameCode	string	是	游戏编码
+modes	string[]	否	可用投注模式。
+requestExpiresAt	string	是	编号有效期
+requestIdPrefix	string	是	本会话新请求前缀
+ruleVersion	string	否	配置对应的玩法版本。
+runtimeEpoch	string	是	运行世代
+settlementVersion	string	是	固定 deferred-v1
+查看完整JSON Schema
+查询活动局与余额
+GET
+/api/v1/games/fortune-dragon/state
+
+读取当前余额。activeRound 是需要继续播放的原局，backgroundRound 是后台核对资金的原局。只有前者占用播放位置。
+
+玩家 → 游戏服务 · 游戏会话 Bearer
+
+请求参数
+
+无额外业务参数。
+
+返回参数（data）
+字段	类型	必填	说明
+activeRound	Round | null	是	未完成播放回合，没有时为null
+backgroundRound	Round | null	是	正式旧资金责任提示，不作为当前需继续播放的过程
+balance	string	是	钱包当前可用余额的十万刻度整数字符串。试玩返回当前试玩余额。
+canStartNewRound	boolean	是	正式当前是否没有需继续的游戏过程；新投注仍由服务端事务和钱包决定是否受理
+expiresAt	string	是	UTC RFC3339 会话期限。正式返回当前活动期限；试玩返回固定会话期限。
+requestExpiresAt	string	是	新投注请求范围的 UTC 刷新时间。到期时先刷新 config/state，再提交尚未发出的新投注。旧请求只按原编号核对与恢复。
+requestIdPrefix	string	是	当前会话新投注的不透明前缀；原样拼接32位小写十六进制随机nonce，不自行解析或续期，不替换旧pending中的前缀。
+runtimeEpoch	string	是	当前持久运行世代，原请求不可改写为新值
+spinLimit	integer	否	试玩会话根回合总局数上限；试玩时返回
+spinsRemaining	integer	否	试玩剩余根回合数；试玩时返回
+spinsUsed	integer	否	试玩已成功提交根回合数；试玩时返回
+查看完整JSON Schema
+开始旋转
+POST
+/api/v1/games/fortune-dragon/spins
+
+正式新局扣款受理后固定结果。普通单屏零奖在等待钱包结算及结算完成时均附原盘面，演出局返回 playing 及 nextAction。
+
+玩家 → 游戏服务 · 游戏会话 Bearer
+
+请求参数
+字段	类型	必填	说明
+bet	string	是	基础投注，十万刻度整数字符串。
+mode	string	是	basic 为正常模式，sure_win 为必胜模式。
+requestId	string	是	本次配置的 requestIdPrefix 加 32 位小写十六进制随机串。查询、恢复时保留原编号。
+runtimeEpoch	string	是	配置返回的运行世代
+settlementVersion	string	是	固定 deferred-v1
+返回参数（data）
+字段	类型	必填	说明
+balance	string	否	仅在余额已确认时返回。后台处理的回包可省略 balance，保留页面当前余额。
+round	Round	是	见类型定义
+round.amountScale	integer	否	金额刻度 100000
+round.backgroundRecovery	boolean	否	正式局仍有后台资金核对责任。
+round.balanceAfter	string	否	该局最近一次资金动作后的余额快照，按十万刻度表示。重放 Spin 或 next 时，外层 balance 可以是钱包当前余额。
+round.bet	string	是	基础投注，十万刻度整数字符串。
+round.canDiscardPending	boolean	否	正式局明确拒付且身份与原请求匹配时，可清除对应本地未决请求。
+round.cashBet	string	否	本局实际扣款，十万刻度整数字符串。
+round.currency	string	否	本局币种
+round.cursor	integer	是	当前揭晓或收取位置
+round.customerId	string	否	正式局受理时的客户编号
+round.freeRemaining	integer	否	当前屏剩余的免费次数
+round.gameAccountId	string	否	正式局受理时的游戏账户编号
+round.gameCode	string	否	游戏代码 fortune-dragon
+round.goldenDragon	boolean	否	是否为金龙免费过程。
+round.id	string	是	游戏局号
+round.manualReviewAt	string	否	正式局转入人工核对的 UTC 时间。
+round.merchantId	string	否	正式局受理时的商户编号
+round.mode	string	否	basic 为正常模式，sure_win 为必胜模式。
+round.nextAction	NextRequest	否	见类型定义
+round.nextAction.cursor	integer	否	目标游标，重试保留原值；父字段存在时必填
+round.outcome	object	否	board 为三行三列，行内从左到右。每格的 symbol 为 0 至 6 的符号编号。lines 给出线号、符号、行号和线奖。multipliers 为有序倍率，multiplier 为总倍率，score 为本屏参考分。
+round.phase	string	否	正式局当前阶段，如 bet_pending、playing、win_pending、rollback_pending、settled 或 rejected。
+round.rejectionCode	string	否	明确拒付时的钱包原因码；缺少具体原因时为 BET_ROLLED_BACK。
+round.requestId	string	是	原请求编号
+round.ruleVersion	string	否	发出牌面后返回，标识该局冻结的盘面、符号和计分规则。
+round.settledAt	string	否	正式局结案的 UTC 时间。
+round.status	string	是	原局状态 pending、playing、settled 或 rejected
+round.stepCount	integer	否	收取位置，普通为 1，金龙为实际屏数，最多 8
+round.win	string	是	十万刻度整数字符串
+查看完整JSON Schema
+逐屏推进或收取
+POST
+/api/v1/games/fortune-dragon/rounds/{id}/next
+
+按 nextAction.cursor 推进，已结算局重复确认时返回当前可用余额。正式局尚无可播放结果时返回 409 ROUND_NOT_READY。
+
+玩家 → 游戏服务 · 游戏会话 Bearer
+
+请求参数
+字段	类型	必填	说明
+cursor	integer	是	目标游标，重试保留原值
+返回参数（data）
+字段	类型	必填	说明
+balance	string	否	仅在余额已确认时返回。后台处理的回包可省略 balance，保留页面当前余额。
+round	Round	是	见类型定义
+round.amountScale	integer	否	金额刻度 100000
+round.backgroundRecovery	boolean	否	正式局仍有后台资金核对责任。
+round.balanceAfter	string	否	该局最近一次资金动作后的余额快照，按十万刻度表示。重放 Spin 或 next 时，外层 balance 可以是钱包当前余额。
+round.bet	string	是	基础投注，十万刻度整数字符串。
+round.canDiscardPending	boolean	否	正式局明确拒付且身份与原请求匹配时，可清除对应本地未决请求。
+round.cashBet	string	否	本局实际扣款，十万刻度整数字符串。
+round.currency	string	否	本局币种
+round.cursor	integer	是	当前揭晓或收取位置
+round.customerId	string	否	正式局受理时的客户编号
+round.freeRemaining	integer	否	当前屏剩余的免费次数
+round.gameAccountId	string	否	正式局受理时的游戏账户编号
+round.gameCode	string	否	游戏代码 fortune-dragon
+round.goldenDragon	boolean	否	是否为金龙免费过程。
+round.id	string	是	游戏局号
+round.manualReviewAt	string	否	正式局转入人工核对的 UTC 时间。
+round.merchantId	string	否	正式局受理时的商户编号
+round.mode	string	否	basic 为正常模式，sure_win 为必胜模式。
+round.nextAction	NextRequest	否	见类型定义
+round.nextAction.cursor	integer	否	目标游标，重试保留原值；父字段存在时必填
+round.outcome	object	否	board 为三行三列，行内从左到右。每格的 symbol 为 0 至 6 的符号编号。lines 给出线号、符号、行号和线奖。multipliers 为有序倍率，multiplier 为总倍率，score 为本屏参考分。
+round.phase	string	否	正式局当前阶段，如 bet_pending、playing、win_pending、rollback_pending、settled 或 rejected。
+round.rejectionCode	string	否	明确拒付时的钱包原因码；缺少具体原因时为 BET_ROLLED_BACK。
+round.requestId	string	是	原请求编号
+round.ruleVersion	string	否	发出牌面后返回，标识该局冻结的盘面、符号和计分规则。
+round.settledAt	string	否	正式局结案的 UTC 时间。
+round.status	string	是	原局状态 pending、playing、settled 或 rejected
+round.stepCount	integer	否	收取位置，普通为 1，金龙为实际屏数，最多 8
+round.win	string	是	十万刻度整数字符串
+查看完整JSON Schema
+按局号查询
+GET
+/api/v1/games/fortune-dragon/rounds/{id}
+
+成功时 data 直接返回已揭晓的原局。正式局明确拒付时返回 409、钱包拒付码及 data.round。
+
+玩家 → 游戏服务 · 游戏会话 Bearer
+
+请求参数
+字段	类型	必填	说明
+id	string	是	游戏局号
+返回参数（data）
+字段	类型	必填	说明
+amountScale	integer	否	金额刻度 100000
+backgroundRecovery	boolean	否	正式局仍有后台资金核对责任。
+balanceAfter	string	否	该局最近一次资金动作后的余额快照，按十万刻度表示。重放 Spin 或 next 时，外层 balance 可以是钱包当前余额。
+bet	string	是	基础投注，十万刻度整数字符串。
+canDiscardPending	boolean	否	正式局明确拒付且身份与原请求匹配时，可清除对应本地未决请求。
+cashBet	string	否	本局实际扣款，十万刻度整数字符串。
+currency	string	否	本局币种
+cursor	integer	是	当前揭晓或收取位置
+customerId	string	否	正式局受理时的客户编号
+freeRemaining	integer	否	当前屏剩余的免费次数
+gameAccountId	string	否	正式局受理时的游戏账户编号
+gameCode	string	否	游戏代码 fortune-dragon
+goldenDragon	boolean	否	是否为金龙免费过程。
+id	string	是	游戏局号
+manualReviewAt	string	否	正式局转入人工核对的 UTC 时间。
+merchantId	string	否	正式局受理时的商户编号
+mode	string	否	basic 为正常模式，sure_win 为必胜模式。
+nextAction	NextRequest	否	见类型定义
+nextAction.cursor	integer	否	目标游标，重试保留原值；父字段存在时必填
+outcome	object	否	board 为三行三列，行内从左到右。每格的 symbol 为 0 至 6 的符号编号。lines 给出线号、符号、行号和线奖。multipliers 为有序倍率，multiplier 为总倍率，score 为本屏参考分。
+phase	string	否	正式局当前阶段，如 bet_pending、playing、win_pending、rollback_pending、settled 或 rejected。
+rejectionCode	string	否	明确拒付时的钱包原因码；缺少具体原因时为 BET_ROLLED_BACK。
+requestId	string	是	原请求编号
+ruleVersion	string	否	发出牌面后返回，标识该局冻结的盘面、符号和计分规则。
+settledAt	string	否	正式局结案的 UTC 时间。
+status	string	是	原局状态 pending、playing、settled 或 rejected
+stepCount	integer	否	收取位置，普通为 1，金龙为实际屏数，最多 8
+win	string	是	十万刻度整数字符串
+查看完整JSON Schema
+按原请求查询
+GET
+/api/v1/games/fortune-dragon/rounds/by-request
+
+使用原请求编号只读查单。成功时 data 直接返回原局，明确拒付的正式局含 rejectionCode。
+
+玩家 → 游戏服务 · 游戏会话 Bearer
+
+请求参数
+字段	类型	必填	说明
+requestId	string	是	原始请求编号
+返回参数（data）
+字段	类型	必填	说明
+amountScale	integer	否	金额刻度 100000
+backgroundRecovery	boolean	否	正式局仍有后台资金核对责任。
+balanceAfter	string	否	该局最近一次资金动作后的余额快照，按十万刻度表示。重放 Spin 或 next 时，外层 balance 可以是钱包当前余额。
+bet	string	是	基础投注，十万刻度整数字符串。
+canDiscardPending	boolean	否	正式局明确拒付且身份与原请求匹配时，可清除对应本地未决请求。
+cashBet	string	否	本局实际扣款，十万刻度整数字符串。
+currency	string	否	本局币种
+cursor	integer	是	当前揭晓或收取位置
+customerId	string	否	正式局受理时的客户编号
+freeRemaining	integer	否	当前屏剩余的免费次数
+gameAccountId	string	否	正式局受理时的游戏账户编号
+gameCode	string	否	游戏代码 fortune-dragon
+goldenDragon	boolean	否	是否为金龙免费过程。
+id	string	是	游戏局号
+manualReviewAt	string	否	正式局转入人工核对的 UTC 时间。
+merchantId	string	否	正式局受理时的商户编号
+mode	string	否	basic 为正常模式，sure_win 为必胜模式。
+nextAction	NextRequest	否	见类型定义
+nextAction.cursor	integer	否	目标游标，重试保留原值；父字段存在时必填
+outcome	object	否	board 为三行三列，行内从左到右。每格的 symbol 为 0 至 6 的符号编号。lines 给出线号、符号、行号和线奖。multipliers 为有序倍率，multiplier 为总倍率，score 为本屏参考分。
+phase	string	否	正式局当前阶段，如 bet_pending、playing、win_pending、rollback_pending、settled 或 rejected。
+rejectionCode	string	否	明确拒付时的钱包原因码；缺少具体原因时为 BET_ROLLED_BACK。
+requestId	string	是	原请求编号
+ruleVersion	string	否	发出牌面后返回，标识该局冻结的盘面、符号和计分规则。
+settledAt	string	否	正式局结案的 UTC 时间。
+status	string	是	原局状态 pending、playing、settled 或 rejected
+stepCount	integer	否	收取位置，普通为 1，金龙为实际屏数，最多 8
+win	string	是	十万刻度整数字符串
+查看完整JSON Schema
+核对原请求
+POST
+/api/v1/games/fortune-dragon/rounds/recover-request
+
+使用完整原始参数核对原局或关闭凭证。
+
+玩家 → 游戏服务 · 游戏会话 Bearer
+
+请求参数
+字段	类型	必填	说明
+bet	string	是	基础投注，十万刻度整数字符串。
+mode	string	是	basic 为正常模式，sure_win 为必胜模式。
+requestId	string	是	本次配置的 requestIdPrefix 加 32 位小写十六进制随机串。查询、恢复时保留原编号。
+runtimeEpoch	string	是	配置返回的运行世代
+settlementVersion	string	是	固定 deferred-v1
+返回参数（data）
+字段	类型	必填	说明
+bet	string	是	基础投注，十万刻度整数字符串。
+canStartNewRound	boolean	是	原账户能否开始新局
+mode	string	否	basic 为正常模式，sure_win 为必胜模式。
+requestClosed	boolean	是	是否已有关闭凭证
+requestId	string	是	原请求编号
+round	Round	否	见类型定义
+round.amountScale	integer	否	金额刻度 100000
+round.backgroundRecovery	boolean	否	正式局仍有后台资金核对责任。
+round.balanceAfter	string	否	该局最近一次资金动作后的余额快照，按十万刻度表示。重放 Spin 或 next 时，外层 balance 可以是钱包当前余额。
+round.bet	string	否	基础投注，十万刻度整数字符串。；父字段存在时必填
+round.canDiscardPending	boolean	否	正式局明确拒付且身份与原请求匹配时，可清除对应本地未决请求。
+round.cashBet	string	否	本局实际扣款，十万刻度整数字符串。
+round.currency	string	否	本局币种
+round.cursor	integer	否	当前揭晓或收取位置；父字段存在时必填
+round.customerId	string	否	正式局受理时的客户编号
+round.freeRemaining	integer	否	当前屏剩余的免费次数
+round.gameAccountId	string	否	正式局受理时的游戏账户编号
+round.gameCode	string	否	游戏代码 fortune-dragon
+round.goldenDragon	boolean	否	是否为金龙免费过程。
+round.id	string	否	游戏局号；父字段存在时必填
+round.manualReviewAt	string	否	正式局转入人工核对的 UTC 时间。
+round.merchantId	string	否	正式局受理时的商户编号
+round.mode	string	否	basic 为正常模式，sure_win 为必胜模式。
+round.nextAction	NextRequest	否	见类型定义
+round.nextAction.cursor	integer	否	目标游标，重试保留原值；父字段存在时必填
+round.outcome	object	否	board 为三行三列，行内从左到右。每格的 symbol 为 0 至 6 的符号编号。lines 给出线号、符号、行号和线奖。multipliers 为有序倍率，multiplier 为总倍率，score 为本屏参考分。
+round.phase	string	否	正式局当前阶段，如 bet_pending、playing、win_pending、rollback_pending、settled 或 rejected。
+round.rejectionCode	string	否	明确拒付时的钱包原因码；缺少具体原因时为 BET_ROLLED_BACK。
+round.requestId	string	否	原请求编号；父字段存在时必填
+round.ruleVersion	string	否	发出牌面后返回，标识该局冻结的盘面、符号和计分规则。
+round.settledAt	string	否	正式局结案的 UTC 时间。
+round.status	string	否	原局状态 pending、playing、settled 或 rejected；父字段存在时必填
+round.stepCount	integer	否	收取位置，普通为 1，金龙为实际屏数，最多 8
+round.win	string	否	十万刻度整数字符串；父字段存在时必填
+runtimeEpoch	string	是	原运行世代
+查看完整JSON Schema
+历史回合
+GET
+/api/v1/games/fortune-dragon/history
+
+后续分页传上一页的 nextBeforeId。
+
+玩家 → 游戏服务 · 游戏会话 Bearer
+
+请求参数
+字段	类型	必填	说明
+beforeId	string	否	查询该局号之前的历史
+返回参数（data）
+字段	类型	必填	说明
+hasMore	boolean	是	是否还有记录
+items	Round[]	是	见类型定义
+items[].amountScale	integer	否	金额刻度 100000
+items[].backgroundRecovery	boolean	否	正式局仍有后台资金核对责任。
+items[].balanceAfter	string	否	该局最近一次资金动作后的余额快照，按十万刻度表示。重放 Spin 或 next 时，外层 balance 可以是钱包当前余额。
+items[].bet	string	是	基础投注，十万刻度整数字符串。
+items[].canDiscardPending	boolean	否	正式局明确拒付且身份与原请求匹配时，可清除对应本地未决请求。
+items[].cashBet	string	否	本局实际扣款，十万刻度整数字符串。
+items[].currency	string	否	本局币种
+items[].cursor	integer	是	当前揭晓或收取位置
+items[].customerId	string	否	正式局受理时的客户编号
+items[].freeRemaining	integer	否	当前屏剩余的免费次数
+items[].gameAccountId	string	否	正式局受理时的游戏账户编号
+items[].gameCode	string	否	游戏代码 fortune-dragon
+items[].goldenDragon	boolean	否	是否为金龙免费过程。
+items[].id	string	是	游戏局号
+items[].manualReviewAt	string	否	正式局转入人工核对的 UTC 时间。
+items[].merchantId	string	否	正式局受理时的商户编号
+items[].mode	string	否	basic 为正常模式，sure_win 为必胜模式。
+items[].nextAction	NextRequest	否	见类型定义
+items[].nextAction.cursor	integer	否	目标游标，重试保留原值；父字段存在时必填
+items[].outcome	object	否	board 为三行三列，行内从左到右。每格的 symbol 为 0 至 6 的符号编号。lines 给出线号、符号、行号和线奖。multipliers 为有序倍率，multiplier 为总倍率，score 为本屏参考分。
+items[].phase	string	否	正式局当前阶段，如 bet_pending、playing、win_pending、rollback_pending、settled 或 rejected。
+items[].rejectionCode	string	否	明确拒付时的钱包原因码；缺少具体原因时为 BET_ROLLED_BACK。
+items[].requestId	string	是	原请求编号
+items[].ruleVersion	string	否	发出牌面后返回，标识该局冻结的盘面、符号和计分规则。
+items[].settledAt	string	否	正式局结案的 UTC 时间。
+items[].status	string	是	原局状态 pending、playing、settled 或 rejected
+items[].stepCount	integer	否	收取位置，普通为 1，金龙为实际屏数，最多 8
+items[].win	string	是	十万刻度整数字符串
+nextBeforeId	string	是	下一页的 beforeId
+查看完整JSON Schema
+公共资源
+获取 Game100 品牌动图
+GET
+/api/v1/resources/game100.webp
+
+正式和试玩共用。直接用图片地址加载，无需令牌、签名、请求参数或 Protobuf。
+
+玩家 → 游戏服务 · 无需认证
+
+请求参数
+
+无额外业务参数。
+
+返回参数（data）
+
+返回null或二进制资源，见示例。
+
+HTTP 200 直接返回透明 WebP 动图（2172×724，72 帧，2 秒循环），不含 JSON 外层。
+
+支持跨域加载和 ETag 缓存。建议启动时加载一次，后续复用，勿在每次旋转时请求。
+
+查看完整JSON Schema
+数据结构
+History
+字段	类型	必填	说明
+hasMore	boolean	是	是否还有记录
+items	Round[]	是	见类型定义
+nextBeforeId	string	是	下一页的 beforeId
+查看JSON Schema
+NextRequest
+字段	类型	必填	说明
+cursor	integer	是	目标游标，重试保留原值
+查看JSON Schema
+PlayerConfig
+字段	类型	必填	说明
+amountScale	integer	是	金额刻度
+baseBet	integer	是	基础注数 5，基础投注等于投注大小乘以投注等级再乘以 5。
+betAmounts	string[]	是	当前开放投注金额
+betLevels	integer[]	是	可选投注等级
+betSizes	string[]	是	可选投注大小
+canStartNewRound	boolean	是	能否开始新局
+columnHeights	integer[]	否	每列格数从左到右为 [3,4,3]。
+currency	string	是	会话币种
+gameCode	string	是	游戏编码
+modes	string[]	否	可用投注模式。
+requestExpiresAt	string	是	编号有效期
+requestIdPrefix	string	是	本会话新请求前缀
+ruleVersion	string	否	配置对应的玩法版本。
+runtimeEpoch	string	是	运行世代
+settlementVersion	string	是	固定 deferred-v1
+查看JSON Schema
+Recovery
+字段	类型	必填	说明
+bet	string	是	基础投注，十万刻度整数字符串。
+canStartNewRound	boolean	是	原账户能否开始新局
+mode	string	否	basic 为正常模式，sure_win 为必胜模式。
+requestClosed	boolean	是	是否已有关闭凭证
+requestId	string	是	原请求编号
+round	Round	否	见类型定义
+runtimeEpoch	string	是	原运行世代
+查看JSON Schema
+Round
+字段	类型	必填	说明
+amountScale	integer	否	金额刻度 100000
+backgroundRecovery	boolean	否	正式局仍有后台资金核对责任。
+balanceAfter	string	否	该局最近一次资金动作后的余额快照，按十万刻度表示。重放 Spin 或 next 时，外层 balance 可以是钱包当前余额。
+bet	string	是	基础投注，十万刻度整数字符串。
+canDiscardPending	boolean	否	正式局明确拒付且身份与原请求匹配时，可清除对应本地未决请求。
+cashBet	string	否	本局实际扣款，十万刻度整数字符串。
+currency	string	否	本局币种
+cursor	integer	是	当前揭晓或收取位置
+customerId	string	否	正式局受理时的客户编号
+freeRemaining	integer	否	当前屏剩余的免费次数
+gameAccountId	string	否	正式局受理时的游戏账户编号
+gameCode	string	否	游戏代码 fortune-dragon
+goldenDragon	boolean	否	是否为金龙免费过程。
+id	string	是	游戏局号
+manualReviewAt	string	否	正式局转入人工核对的 UTC 时间。
+merchantId	string	否	正式局受理时的商户编号
+mode	string	否	basic 为正常模式，sure_win 为必胜模式。
+nextAction	NextRequest	否	见类型定义
+outcome	object	否	board 为三行三列，行内从左到右。每格的 symbol 为 0 至 6 的符号编号。lines 给出线号、符号、行号和线奖。multipliers 为有序倍率，multiplier 为总倍率，score 为本屏参考分。
+phase	string	否	正式局当前阶段，如 bet_pending、playing、win_pending、rollback_pending、settled 或 rejected。
+rejectionCode	string	否	明确拒付时的钱包原因码；缺少具体原因时为 BET_ROLLED_BACK。
+requestId	string	是	原请求编号
+ruleVersion	string	否	发出牌面后返回，标识该局冻结的盘面、符号和计分规则。
+settledAt	string	否	正式局结案的 UTC 时间。
+status	string	是	原局状态 pending、playing、settled 或 rejected
+stepCount	integer	否	收取位置，普通为 1，金龙为实际屏数，最多 8
+win	string	是	十万刻度整数字符串
+查看JSON Schema
+RoundResponse
+字段	类型	必填	说明
+balance	string	否	仅在余额已确认时返回。后台处理的回包可省略 balance，保留页面当前余额。
+round	Round	是	见类型定义
+查看JSON Schema
+SpinRequest
+字段	类型	必填	说明
+bet	string	是	基础投注，十万刻度整数字符串。
+mode	string	是	basic 为正常模式，sure_win 为必胜模式。
+requestId	string	是	本次配置的 requestIdPrefix 加 32 位小写十六进制随机串。查询、恢复时保留原编号。
+runtimeEpoch	string	是	配置返回的运行世代
+settlementVersion	string	是	固定 deferred-v1
+查看JSON Schema
+State
+字段	类型	必填	说明
+activeRound	Round | null	是	未完成播放回合，没有时为null
+backgroundRound	Round | null	是	正式旧资金责任提示，不作为当前需继续播放的过程
+balance	string	是	钱包当前可用余额的十万刻度整数字符串。试玩返回当前试玩余额。
+canStartNewRound	boolean	是	正式当前是否没有需继续的游戏过程；新投注仍由服务端事务和钱包决定是否受理
+expiresAt	string	是	UTC RFC3339 会话期限。正式返回当前活动期限；试玩返回固定会话期限。
+requestExpiresAt	string	是	新投注请求范围的 UTC 刷新时间。到期时先刷新 config/state，再提交尚未发出的新投注。旧请求只按原编号核对与恢复。
+requestIdPrefix	string	是	当前会话新投注的不透明前缀；原样拼接32位小写十六进制随机nonce，不自行解析或续期，不替换旧pending中的前缀。
+runtimeEpoch	string	是	当前持久运行世代，原请求不可改写为新值
+spinLimit	integer	否	试玩会话根回合总局数上限；试玩时返回
+spinsRemaining	integer	否	试玩剩余根回合数；试玩时返回
+spinsUsed	integer	否	试玩已成功提交根回合数；试玩时返回
+查看JSON Schema
+错误与处理
+HTTP	错误码	英文报错	中文对照	处理建议
+409	SETTLEMENT_VERSION_REQUIRED	Upgrade the client and submit settlementVersion=deferred-v1 before placing a new bet.	请升级客户端阶段收取流程，并在新开局提交settlementVersion=deferred-v1；本次在扣款前拒绝。	使用 config 返回的结算版本，已有请求按原编号查询。
+409	REQUEST_SESSION_REQUIRED	The request identifier does not belong to this session. Preserve it and query the original round.	原请求不属于当前会话。保留原请求编号并查询原局，不得换编号重投。	按原编号查局。下一笔新投注使用当前配置中的 requestIdPrefix。
+409	SESSION_EPOCH_REQUIRED	The game runtime has changed. Preserve the original request and obtain a new session from the lobby.	游戏运行世代已切换。保留原请求，先恢复原局，再由大厅重新建立会话。	重新进入游戏并读取 config 和 state，按原编号核对未决投注。
+429	RATE_LIMITED	Too many requests. Please try again later.	请求过于频繁，请稍后重试。	减少请求频率。恢复接口返回 Retry-After 时按该值等待。
+403	MERCHANT_DISABLED	The merchant or its game authorization is disabled.	商户或其游戏授权已停用。	联系商户核对玩家、商户和游戏的启用状态。
+409	ACCOUNT_CURRENCY_REQUIRED	A game session with a fixed account currency is required.	需要建立固定账户币种的游戏会话。	重新建立固定币种的游戏会话。
+503	ROUND_RECOVERING	The round is being recovered. Retry later with the original request identifier.	该局正在恢复，请稍后使用原请求标识重试。	保留原参数，稍后按原请求编号查询资金结果。
+409	ROUND_NOT_READY	The original round result is not ready. Recover the original request before advancing playback.	原局结果尚未准备好，请先恢复原请求，再推进阶段。	按原请求编号读取资金和盘面状态。
+409	BET_ROLLED_BACK	The bet has been rolled back and was not settled.	投注已回滚，未完成结算。	原投注已回滚，核对 data.round 的身份和请求编号后清除对应未决请求。
+代码样例
+Copyright ©2026-present Game100 管理后台

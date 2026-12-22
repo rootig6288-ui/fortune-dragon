@@ -1,0 +1,29 @@
+syntax = "proto3";
+
+package game100.fortunedragon.v1;
+
+option go_package = "github.com/rootig6288-ui/game100/contracts/games/fortune-dragon/v1;fortunedragonv1";
+
+import "google/protobuf/struct.proto";
+
+// SpinRequest 冻结本局请求标识、十万刻度投注额、当前运行版本与结算版本。
+message SpinRequest {
+  string request_id = 1;
+  string bet = 2;
+  string runtime_epoch = 3;
+  string settlement_version = 4;
+  string mode = 5; // basic 或 sure_win，bet 始终为基础押注。
+}
+
+// NextRequest 指定要播放或收取的目标位置，可按同一位置重放。
+message NextRequest {
+  int64 cursor = 1;
+}
+
+// ResponseEnvelope 的 data 与发财龙 JSON 接口共用公开业务字段。outcome.board 按行返回 三行三列共九格。
+message ResponseEnvelope {
+  uint32 protocol_version = 1;
+  string code = 2;
+  string message = 3;
+  google.protobuf.Value data = 4;
+}

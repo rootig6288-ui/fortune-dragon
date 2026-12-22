@@ -6,6 +6,7 @@
     "test:editor": "node tools/test-editor-warnings.cjs",
     "test:startup": "node tools/test-local-startup.cjs",
     "test:build-hook": "node tools/test-build-hook.cjs",
-    "deploy:local": "node tools/deploy-local.cjs"
+    "deploy:local": "node tools/deploy-local.cjs",
+    "test:server": "node tools/test-server-state.cjs"
   }
 }

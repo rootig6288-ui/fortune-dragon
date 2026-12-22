@@ -19,7 +19,7 @@ function start(project,port,options){
       let html=fs.readFileSync(path.join(web,'index.html'),'utf8');const version=crypto.createHash('sha256').update(sourceBundle(project)).update(fs.readFileSync(path.join(web,'local-transport.js'))).digest('hex').slice(0,12);
       html=html.replace('<head>','<head><script>window.__LOCAL_BUILD_VERSION__='+JSON.stringify(version)+';</script>');res.setHeader('Content-Type','text/html');res.end(html);return;
     }
-    const live=['/local-transport.js','/fixtures.js','/creator-host.js'].includes(pathname)||pathname.startsWith('/fixtures/');const base=live?web:root;
+    const live=['/local-transport.js','/fixtures.js','/creator-host.js','/server-config.js','/server-protocol.js','/server-client.js'].includes(pathname)||pathname.startsWith('/fixtures/');const base=live?web:root;
     if(!base){res.writeHead(503);res.end('Build local resources first.');return;}file=path.resolve(base,'.'+pathname);
     if(!file.startsWith(path.resolve(base)+path.sep)){res.writeHead(403);res.end();return;}
     if(!fs.existsSync(file)||!fs.statSync(file).isFile()){res.writeHead(404);res.end('Missing preview resource: '+pathname);return;}

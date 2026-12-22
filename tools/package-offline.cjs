@@ -28,7 +28,7 @@ const nativeDir=path.join(project,'source/native');if(fs.existsSync(nativeDir))f
 // Keep the original shared shell, but omit authoring and diagnostic files.
 for(const host of fs.readdirSync(path.join(web,'mirror'))){const hostSrc=path.join(web,'mirror',host),hostDst=path.join(dest,'mirror',host);for(const entry of fs.readdirSync(hostSrc,{withFileTypes:true})){const from=path.join(hostSrc,entry.name),to=path.join(hostDst,entry.name);if(host==='static2.pgsoft-games-demo.cc'&&entry.name==='1695365'){fs.mkdirSync(to,{recursive:true});for(const item of fs.readdirSync(from,{withFileTypes:true})){if(item.name==='assets')continue;const a=path.join(from,item.name),b=path.join(to,item.name);if(item.isDirectory())copyTree(a,b);else fs.copyFileSync(a,b);}}else if(entry.isDirectory())copyTree(from,to);else{fs.mkdirSync(hostDst,{recursive:true});fs.copyFileSync(from,to);}}}
 for(const name of ['1695365','fixtures'])copyTree(path.join(web,name),path.join(dest,name));
-for(const name of ['creator-host.js','fixtures.js','local-transport.js'])fs.copyFileSync(path.join(web,name),path.join(dest,name));
+for(const name of ['creator-host.js','fixtures.js','local-transport.js','server-config.js','server-protocol.js','server-client.js'])fs.copyFileSync(path.join(web,name),path.join(dest,name));
 // The host loads the one bundle under mirror. Creator's original resource copy
 // is no longer referenced; the next Creator build recreates it before packaging.
 if(resource===canonical)removeOutput(dest,canonical);

@@ -40,9 +40,11 @@ npm run preview:creator
 
 31 个 UUID 冲突已统一映射；5530 个对象引用、54 种自定义组件均已核对。发布模块实际导出 false 的 GTweaksConfig 不再作为场景组件挂载，源码仍保留。通用序列化对象使用 `.fdasset`，以保留 Spine、SpriteFrame、Material 等真实资产类型；不要改回普通原始 `.asset` 导入器。
 
-## 本地数据
+## 服务器与本地开发数据
 
-没有游戏服务端。静态 HTTP 只传输文件，Spin、钱包、历史、重试和续局数据在浏览器中处理；余额及历史保存在该本地地址的 localStorage。初始余额 100000；默认每三个请求中的第二个中奖。Sure Win 使用原配置的 5 倍费用；免费旋转不扣费。
+当前默认接入服务器，使用 Protobuf 二进制请求。会话启动、配置、余额、投注、免费过程、收取及构建说明见 [SERVER_INTEGRATION.md](restoration/SERVER_INTEGRATION.md)。离线开发须明确将 offline-preview/server-config.js 的 mode 改为 local；以下本地数据说明仅适用于 local 模式。
+
+local 模式的 Spin、钱包、历史、重试和续局数据在浏览器中处理，余额及历史保存在 localStorage。初始余额 100000；默认每三个请求中的第二个中奖。Sure Win 使用原配置的 5 倍费用；免费旋转不扣费。
 
 这是可重复的前端验证数据，不是服务端 RNG/概率算法。规则和赔率表使用原客户端资源。未知 API 显式返回未实现错误，不冒充成功；外部请求及验证跳转被本地适配器拦截，本地记录不能在官方站验证。
 
