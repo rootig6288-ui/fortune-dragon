@@ -1,0 +1,38 @@
+{
+  "passed": true,
+  "source": "live public platform catalog; browser-origin CORS checked",
+  "calls": [
+    {
+      "url": "http://192.168.1.3:8188/api/v1/resources/currencies",
+      "method": "GET",
+      "headers": {
+        "Accept": "application/json"
+      },
+      "credentials": "omit"
+    }
+  ],
+  "items": [
+    {
+      "id": "2",
+      "code": "USD",
+      "nameZh": "美元",
+      "nameEn": "US Dollar",
+      "symbol": "$"
+    },
+    {
+      "id": "7",
+      "code": "BRL",
+      "nameZh": "巴西雷亚尔",
+      "nameEn": "Brazilian Real",
+      "symbol": "R$"
+    },
+    {
+      "id": "8",
+      "code": "BDT",
+      "nameZh": "孟加拉塔卡",
+      "nameEn": "Bangladeshi Taka",
+      "symbol": "৳"
+    }
+  ],
+  "unknown": "UNLISTED"
+}

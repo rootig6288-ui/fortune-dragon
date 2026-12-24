@@ -1,0 +1,26 @@
+{
+  "source": "User-provided real regression case, API v1.1",
+  "roundId": "2208090000020259",
+  "awardedAmount": "3.60",
+  "outcome": {
+    "board": [
+      [{"symbol":6},{"symbol":4},{"symbol":4}],
+      [{"symbol":6},{"symbol":4},{"symbol":4}],
+      [{"symbol":4},{"symbol":6},{"symbol":5}]
+    ],
+    "lines": [
+      {"line":0,"rows":[1,1,1],"symbol":4},
+      {"line":1,"rows":[0,0,0],"symbol":4},
+      {"line":4,"rows":[2,1,0],"symbol":4}
+    ],
+    "multipliers": [2],
+    "multiplier": 2
+  },
+  "expectedSymbols": [
+    ["WILD（百搭）","中国结","中国结"],
+    ["WILD（百搭）","中国结","中国结"],
+    ["中国结","WILD（百搭）","铜钱"]
+  ],
+  "expectedDisplayLines": [1,2,5],
+  "note": "Only the case facts provided by the user are stored here; a complete authenticated round response and original bet were not supplied."
+}

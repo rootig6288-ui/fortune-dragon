@@ -217,11 +217,12 @@ var M=exports;
       }
       ,k["prototype"]["postSetMustEmptySlot"]=function(){
         var po=p6;
-        H["gameDataSource"]["transactionModel"]["multiplierTrain"]["length"]%0x2==0x0?this['Vc']=!0x1:this['Vc']=!0x0;
+        var train=H["gameDataSource"]["transactionModel"]["multiplierTrain"];
+        this['Vc']=!isBlankMultiplierTrain(train)&&train["length"]%0x2!==0x0;
       }
       ,k["prototype"]["preSetMustEmptySlot"]=function(T){
         var pM=p6;
-        T["length"]%0x2==0x0?this["slotHelper"]["setIsOddItemEmptySlot"](!0x1):this["slotHelper"]["setIsOddItemEmptySlot"](!0x0);
+        this["slotHelper"]["setIsOddItemEmptySlot"](!isBlankMultiplierTrain(T)&&T["length"]%0x2!==0x0);
       }
       ,k["prototype"]["reloadData"]=function(T){
         var ps=p6;
@@ -276,6 +277,9 @@ var M=exports;
       ,k["prototype"]['Yc']=function(T){
         var pH=p6;
         if(0x0===T["length"])return T;
+        // A blank result still occupies the center of the nine-slot display.
+        // Neighbor multipliers decorate the sphere; the selected result stays NONE.
+        if(isBlankMultiplierTrain(T))return [N["SLOT_INDEX"]["NONE"],N["SLOT_INDEX"]["MULTIPLIER_TWO"],N["SLOT_INDEX"]["NONE"],N["SLOT_INDEX"]["MULTIPLIER_TWO"],N["SLOT_INDEX"]["NONE"],N["SLOT_INDEX"]["MULTIPLIER_TWO"],N["SLOT_INDEX"]["NONE"],N["SLOT_INDEX"]["MULTIPLIER_TWO"],N["SLOT_INDEX"]["NONE"]];
         var P=T,L=P["slice"](0x0,P["length"]);
         L["reverse"]();
         for(var v0=0x0;
@@ -338,6 +342,9 @@ var M=exports;
       ,k;
     }
     ())();
+    function isBlankMultiplierTrain(train){
+      return train["length"]===0x1&&train[0x0]===N["SLOT_INDEX"]["NONE"];
+    }
     M["horizontalMultiplierHandler"]=j,cc["_RF"]["pop"]();
   }
 

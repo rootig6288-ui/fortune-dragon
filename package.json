@@ -7,6 +7,9 @@
     "test:startup": "node tools/test-local-startup.cjs",
     "test:build-hook": "node tools/test-build-hook.cjs",
     "deploy:local": "node tools/deploy-local.cjs",
-    "test:server": "node tools/test-server-state.cjs"
+    "test:server": "node tools/test-server-state.cjs && node tools/test-server-bridge.cjs",
+    "test:multiplier-strip": "node tools/test-multiplier-strip.cjs",
+    "test:presentation": "node tools/test-server-presentation.cjs",
+    "test:currencies": "node tools/test-currency-catalog.cjs"
   }
 }

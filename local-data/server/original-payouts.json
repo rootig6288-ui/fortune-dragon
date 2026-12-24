@@ -1,0 +1,51 @@
+{
+  "source": "Original Cocos client base scores; server symbols aligned with API v1.1",
+  "baseBet": 5,
+  "amountScale": 100000,
+  "symbols": [
+    {
+      "serverSymbol": 0,
+      "cocosSymbol": 2,
+      "name": "金元宝",
+      "threeMatchBaseScore": 50
+    },
+    {
+      "serverSymbol": 1,
+      "cocosSymbol": 3,
+      "name": "红包",
+      "threeMatchBaseScore": 25
+    },
+    {
+      "serverSymbol": 2,
+      "cocosSymbol": 4,
+      "name": "灯笼",
+      "threeMatchBaseScore": 10
+    },
+    {
+      "serverSymbol": 3,
+      "cocosSymbol": 5,
+      "name": "炮竹",
+      "threeMatchBaseScore": 5
+    },
+    {
+      "serverSymbol": 4,
+      "cocosSymbol": 6,
+      "name": "中国结",
+      "threeMatchBaseScore": 3
+    },
+    {
+      "serverSymbol": 5,
+      "cocosSymbol": 7,
+      "name": "铜钱",
+      "threeMatchBaseScore": 2
+    },
+    {
+      "serverSymbol": 6,
+      "cocosSymbol": 0,
+      "name": "WILD（百搭）",
+      "threeMatchBaseScore": 100
+    }
+  ],
+  "lineAmountBeforeMultiplier": "baseBetAmount * threeMatchBaseScore / 5",
+  "note": "Backend scoring must use these base scores. This file does not authorize replacing confirmed server balances or awards in the browser."
+}
